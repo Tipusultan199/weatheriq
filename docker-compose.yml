@@ -1,0 +1,35 @@
+# docker compose up --build   then open http://localhost:8000
+services:
+  db:
+    image: postgres:19-alpine
+    environment:
+      POSTGRES_USER: weatheriq
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-weatheriq}
+      POSTGRES_DB: weatheriq
+    volumes:
+      - database:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "--host", "127.0.0.1", "--username", "weatheriq"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://weatheriq:${DB_PASSWORD:-weatheriq}@db:5432/weatheriq
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    ports:
+      - "127.0.0.1:${PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"]
+      interval: 5s
+      timeout: 5s
+      start_period: 300s
+      retries: 6
+
+volumes:
+  database:

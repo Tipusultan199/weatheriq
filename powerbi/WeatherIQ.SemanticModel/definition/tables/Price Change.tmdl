@@ -1,0 +1,24 @@
+/// Values for the price slicer: -10% to +10% in steps of half a percent.
+table 'Price Change'
+	lineageTag: 94c1fefc-eaf3-52af-90c5-14c380961ac1
+
+	column 'Price Change'
+		dataType: double
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: 7359cee9-1124-5cb3-a7ab-2e5d3b875aab
+		summarizeBy: none
+		sourceColumn: Price Change
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Price Change' = m
+		mode: import
+		source =
+				// Values for the price slicer: -10% to +10% in steps of half a percent.
+				let
+				    Steps = List.Transform({-20..20}, each Number.Round(_ * 0.005, 3)),
+				    Source = Table.FromColumns({Steps}, type table [Price Change = Percentage.Type])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,15 @@
+.git
+.github
+.env
+.venv
+**/__pycache__
+**/node_modules
+frontend/dist
+frontend/dist-demo
+data/raw
+data/generated
+docs
+notebooks
+powerbi
+tests
+tools

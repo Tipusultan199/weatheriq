@@ -1,0 +1,158 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "rebates-key-figures",
+  "position": {
+    "x": 24,
+    "y": 80,
+    "width": 1232,
+    "height": 92,
+    "z": 500,
+    "tabOrder": 500
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Rebates Accrued"
+                }
+              },
+              "queryRef": "Key Figures.Rebates Accrued",
+              "nativeQueryRef": "Rebates Accrued",
+              "displayName": "Accrued"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Rebates Earned"
+                }
+              },
+              "queryRef": "Key Figures.Rebates Earned",
+              "nativeQueryRef": "Rebates Earned",
+              "displayName": "Earned"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Rebates Paid"
+                }
+              },
+              "queryRef": "Key Figures.Rebates Paid",
+              "nativeQueryRef": "Rebates Paid",
+              "displayName": "Paid"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Rebates Due"
+                }
+              },
+              "queryRef": "Key Figures.Rebates Due",
+              "nativeQueryRef": "Rebates Due",
+              "displayName": "Due"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Rebates Overpaid"
+                }
+              },
+              "queryRef": "Key Figures.Rebates Overpaid",
+              "nativeQueryRef": "Rebates Overpaid",
+              "displayName": "Overpaid"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Unapproved Discounts"
+                }
+              },
+              "queryRef": "Key Figures.Unapproved Discounts",
+              "nativeQueryRef": "Unapproved Discounts",
+              "displayName": "Unapproved discounts"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "layout": [
+        {
+          "properties": {
+            "orientation": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "columnCount": {
+              "expr": {
+                "Literal": {
+                  "Value": "6L"
+                }
+              }
+            },
+            "cellPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "8L"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Key figures: Accrued, Earned, Paid, Due, Overpaid, Unapproved discounts'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

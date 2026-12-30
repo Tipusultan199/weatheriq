@@ -1,0 +1,196 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "rebates-statements",
+  "position": {
+    "x": 24,
+    "y": 436,
+    "width": 1232,
+    "height": 252,
+    "z": 800,
+    "tabOrder": 800
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Partner"
+                    }
+                  },
+                  "Property": "Partner"
+                }
+              },
+              "queryRef": "Partner.Partner",
+              "nativeQueryRef": "Partner",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Partner"
+                    }
+                  },
+                  "Property": "Partner Type"
+                }
+              },
+              "queryRef": "Partner.Partner Type",
+              "nativeQueryRef": "Partner Type",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Eligible Sales"
+                }
+              },
+              "queryRef": "Key Figures.Eligible Sales",
+              "nativeQueryRef": "Eligible Sales"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Rebates Accrued"
+                }
+              },
+              "queryRef": "Key Figures.Rebates Accrued",
+              "nativeQueryRef": "Rebates Accrued",
+              "displayName": "Accrued"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Rebates Earned"
+                }
+              },
+              "queryRef": "Key Figures.Rebates Earned",
+              "nativeQueryRef": "Rebates Earned",
+              "displayName": "Earned"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Rebates Paid"
+                }
+              },
+              "queryRef": "Key Figures.Rebates Paid",
+              "nativeQueryRef": "Rebates Paid",
+              "displayName": "Paid"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Rebates Due"
+                }
+              },
+              "queryRef": "Key Figures.Rebates Due",
+              "nativeQueryRef": "Rebates Due",
+              "displayName": "Due"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Rebates Overpaid"
+                }
+              },
+              "queryRef": "Key Figures.Rebates Overpaid",
+              "nativeQueryRef": "Rebates Overpaid",
+              "displayName": "Overpaid"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Key Figures"
+                  }
+                },
+                "Property": "Eligible Sales"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rebate statements by partner'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rebate statements by partner'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

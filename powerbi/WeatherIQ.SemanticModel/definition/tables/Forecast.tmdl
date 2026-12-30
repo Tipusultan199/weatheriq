@@ -1,0 +1,83 @@
+/// Unit forecast for the next 12 months by product family, with 80% and 95% intervals.
+table Forecast
+	isHidden
+	lineageTag: c447b9f0-5632-57f5-98ff-c897faabdee3
+
+	column month
+		dataType: dateTime
+		isHidden
+		lineageTag: 4b0ebbc8-8de9-5ca9-8255-c224b6a548ba
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column family_id
+		dataType: int64
+		isHidden
+		lineageTag: bfb80986-074f-5db1-8582-81f52166bf10
+		summarizeBy: none
+		sourceColumn: family_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column units
+		dataType: int64
+		isHidden
+		lineageTag: a1e44fab-794b-5bb6-86e3-c6117cc11206
+		summarizeBy: none
+		sourceColumn: units
+
+		annotation SummarizationSetBy = Automatic
+
+	column low_80
+		dataType: int64
+		isHidden
+		lineageTag: 569db460-0f03-5cb3-b44e-9055029634f4
+		summarizeBy: none
+		sourceColumn: low_80
+
+		annotation SummarizationSetBy = Automatic
+
+	column high_80
+		dataType: int64
+		isHidden
+		lineageTag: 2ff27d40-7a5e-52c6-bce3-9cc765b1347d
+		summarizeBy: none
+		sourceColumn: high_80
+
+		annotation SummarizationSetBy = Automatic
+
+	column low_95
+		dataType: int64
+		isHidden
+		lineageTag: 3defcca5-c23b-559c-af77-858848c0d0a6
+		summarizeBy: none
+		sourceColumn: low_95
+
+		annotation SummarizationSetBy = Automatic
+
+	column high_95
+		dataType: int64
+		isHidden
+		lineageTag: 578dd837-2bad-57cf-8647-5bbd9643be1e
+		summarizeBy: none
+		sourceColumn: high_95
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Forecast = m
+		mode: import
+		source =
+				// Unit forecast for the next 12 months by product family, with 80% and 95% intervals.
+				let
+				    Source = ReadCsv("forecast.csv", {
+				        {"month", type date}, {"family_id", Int64.Type}, {"units", Int64.Type},
+				        {"low_80", Int64.Type}, {"high_80", Int64.Type}, {"low_95", Int64.Type}, {"high_95", Int64.Type}
+				    })
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

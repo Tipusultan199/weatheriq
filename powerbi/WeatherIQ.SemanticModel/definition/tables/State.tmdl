@@ -1,0 +1,126 @@
+/// States: building permits are real Census Bureau data, sales are synthetic. Both cover the last 12 months.
+table State
+	lineageTag: 732f57ec-00cf-50f9-a04d-de89e536d242
+
+	column 'State Code'
+		dataType: string
+		isKey
+		lineageTag: 64ee877c-8a54-540e-ae0d-7fdaef138d85
+		summarizeBy: none
+		sourceColumn: State Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column State
+		dataType: string
+		lineageTag: 7f4107d3-2fbc-57e9-beb3-b1750f27ebc8
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = Automatic
+
+	column region_id
+		dataType: int64
+		isHidden
+		lineageTag: 64c4fffd-e6f9-5bda-b83a-a44f6f8135bd
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Division
+		dataType: string
+		lineageTag: 840dd391-778d-54eb-8790-ec90d03847d5
+		summarizeBy: none
+		sourceColumn: Division
+
+		annotation SummarizationSetBy = Automatic
+
+	column permits_12m
+		dataType: int64
+		isHidden
+		lineageTag: e3debc1c-d72d-55d9-b9b2-3b5944323596
+		summarizeBy: none
+		sourceColumn: permits_12m
+
+		annotation SummarizationSetBy = Automatic
+
+	column permits_prior_12m
+		dataType: int64
+		isHidden
+		lineageTag: 14ab517c-6e30-5b9e-980a-959e8a73ba15
+		summarizeBy: none
+		sourceColumn: permits_prior_12m
+
+		annotation SummarizationSetBy = Automatic
+
+	column distributors
+		dataType: int64
+		isHidden
+		lineageTag: b5608426-47d0-5d89-bea3-25d5b7e6ba88
+		summarizeBy: none
+		sourceColumn: distributors
+
+		annotation SummarizationSetBy = Automatic
+
+	column net_sales_12m
+		dataType: double
+		isHidden
+		lineageTag: f6d23d5a-7537-53da-bbb8-dafe58552a46
+		summarizeBy: none
+		sourceColumn: net_sales_12m
+
+		annotation SummarizationSetBy = Automatic
+
+	column average_sales_12m
+		dataType: double
+		isHidden
+		lineageTag: c6ef903f-6d61-527f-b9d4-847c3ace15a5
+		summarizeBy: none
+		sourceColumn: average_sales_12m
+
+		annotation SummarizationSetBy = Automatic
+
+	column headroom
+		dataType: double
+		isHidden
+		lineageTag: a5ea2cde-efd0-586f-8ab8-a826f4555595
+		summarizeBy: none
+		sourceColumn: headroom
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Rank'
+		dataType: int64
+		lineageTag: 3dff06ee-7c52-5777-9a9d-0fc47fd6db9f
+		summarizeBy: none
+		sourceColumn: Market Rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Position'
+		dataType: string
+		lineageTag: 2559dd71-234a-5bd4-b207-4f3d9f4d958d
+		summarizeBy: none
+		sourceColumn: Market Position
+
+		annotation SummarizationSetBy = Automatic
+
+	partition State = m
+		mode: import
+		source =
+				// States: building permits are real Census Bureau data, sales are synthetic. Both cover the last 12 months.
+				let
+				    Source = ReadCsv("states.csv", {
+				        {"state", type text}, {"state_name", type text}, {"region_id", Int64.Type}, {"division", type text}, {"permits_12m", Int64.Type},
+				        {"permits_prior_12m", Int64.Type}, {"distributors", Int64.Type}, {"net_sales_12m", type number}, {"average_sales_12m", type number},
+				        {"headroom", type number}, {"rank", Int64.Type}, {"position", type text}
+				    }),
+				    Renamed = Table.RenameColumns(Source, {
+				        {"state", "State Code"}, {"state_name", "State"}, {"division", "Division"}, {"rank", "Market Rank"}, {"position", "Market Position"}
+				    })
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table

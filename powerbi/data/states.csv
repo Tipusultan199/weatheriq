@@ -1,0 +1,51 @@
+state,state_name,region_id,division,permits_12m,permits_prior_12m,distributors,net_sales_12m,average_sales_12m,headroom,rank,position
+AK,Alaska,4,Pacific,769,892,1,171810.09,109725.21,0,50,Maintain
+AL,Alabama,3,East South Central,20661,18416,3,3384784.57,3401904,17119.43,13,Defend and grow
+AR,Arkansas,3,West South Central,13459,15133,2,2083987.59,2050410.59,0,29,Maintain
+AZ,Arizona,4,Mountain,43959,48430,2,4021102.57,6451663.8,2430561.23,6,Invest: close the gap
+CA,California,4,Pacific,109521,100011,9,13593476.76,14016655.81,423179.05,10,Defend and grow
+CO,Colorado,4,Mountain,29627,32933,4,4922087.82,3996495.37,0,31,Maintain
+CT,Connecticut,2,New England,5707,7051,1,700354.7,651740.5,0,45,Maintain
+DE,Delaware,3,South Atlantic,6693,6197,0,724953.3,1119694.8,394741.5,11,Selective
+FL,Florida,3,South Atlantic,157576,172867,14,24212906.8,23516745.99,0,7,Defend and grow
+GA,Georgia,3,South Atlantic,58620,61099,7,13054535.8,8945623.4,0,22,Defend and grow
+HI,Hawaii,4,Pacific,3547,3431,1,376411.95,499618.26,123206.31,38,Selective
+IA,Iowa,1,West North Central,12453,13104,2,1828302.26,1717328.62,0,39,Maintain
+ID,Idaho,4,Mountain,19100,17734,1,1725855.07,3021419.99,1295564.92,3,Invest: close the gap
+IL,Illinois,1,East North Central,18624,19454,2,3029107.2,2531022.96,0,36,Maintain
+IN,Indiana,1,East North Central,27922,29612,4,3675015.13,4255779.28,580764.15,17,Defend and grow
+KS,Kansas,1,West North Central,13784,9590,2,1285675.24,1798188.16,512512.92,14,Invest: close the gap
+KY,Kentucky,3,East South Central,13712,14475,2,1687619.11,1960179.57,272560.46,26,Maintain
+LA,Louisiana,3,West South Central,13725,14360,3,2674385.91,2333564.54,0,33,Maintain
+MA,Massachusetts,2,New England,14397,12428,2,1560490.39,1615754.16,55263.77,23,Maintain
+MD,Maryland,3,South Atlantic,12413,14257,2,2581305.73,1778797.27,0,46,Maintain
+ME,Maine,2,New England,6894,6616,1,655401.05,1013012.04,357610.99,20,Selective
+MI,Michigan,1,East North Central,21450,23520,3,2980913.94,3265961.18,285047.24,28,Maintain
+MN,Minnesota,1,West North Central,23156,20215,3,3721936.51,3081743.03,0,25,Defend and grow
+MO,Missouri,1,West North Central,18935,16919,3,3643236.58,2667106.64,0,35,Defend and grow
+MS,Mississippi,3,East South Central,8492,7935,2,1170187.32,1490581.97,320394.65,24,Selective
+MT,Montana,4,Mountain,5624,5495,1,673444.49,711612.81,38168.32,37,Maintain
+NC,North Carolina,3,South Atlantic,87706,84364,9,14052780.98,13280863.07,0,4,Defend and grow
+ND,North Dakota,1,West North Central,2592,2398,1,319922.38,361741.05,41818.67,41,Maintain
+NE,Nebraska,1,West North Central,10511,10676,2,1257351.34,1401243.02,143891.68,30,Maintain
+NH,New Hampshire,2,New England,4921,4341,1,909599.17,726524.55,0,42,Maintain
+NJ,New Jersey,2,Middle Atlantic,30231,32494,4,4052780.73,3486829.53,0,27,Defend and grow
+NM,New Mexico,4,Mountain,7644,7648,2,1434704.44,1241439.55,0,44,Maintain
+NV,Nevada,4,Mountain,13518,17603,3,2678534.33,2014070.28,0,47,Maintain
+NY,New York,2,Middle Atlantic,49882,35323,3,3983150.29,4566014.74,582864.45,5,Defend and grow
+OH,Ohio,1,East North Central,30452,33879,4,2971139.81,4149659.93,1178520.12,19,Selective
+OK,Oklahoma,3,West South Central,15324,14658,2,1802895.95,2410987.25,608091.3,15,Selective
+OR,Oregon,4,Pacific,14565,14435,2,2810867.07,2073998.93,0,40,Maintain
+PA,Pennsylvania,2,Middle Atlantic,26251,25288,3,1851001.01,3449287.26,1598286.25,8,Invest: close the gap
+RI,Rhode Island,2,New England,2146,1585,1,212735.23,255875.24,43140.01,32,Selective
+SC,South Carolina,3,South Atlantic,45601,45851,2,4362824.52,7789456.82,3426632.3,1,Invest: close the gap
+SD,South Dakota,1,West North Central,6452,5196,1,943678.59,812436.05,0,34,Maintain
+TN,Tennessee,3,East South Central,41545,43632,2,4453338.52,6493619.49,2040280.97,2,Invest: close the gap
+TX,Texas,3,West South Central,187003,211264,16,32171968.47,28668159.04,0,16,Defend and grow
+UT,Utah,4,Mountain,23182,25133,1,2492927.26,3376043.22,883115.96,12,Selective
+VA,Virginia,3,South Atlantic,38720,32317,4,5387127.44,5054486.77,0,9,Defend and grow
+VT,Vermont,2,New England,1655,2768,1,321890,257095.97,0,49,Maintain
+WA,Washington,4,Pacific,37273,34699,4,5657938.75,4589499.79,0,18,Defend and grow
+WI,Wisconsin,1,East North Central,25184,25122,3,3357626.97,3312677.74,0,21,Defend and grow
+WV,West Virginia,3,South Atlantic,3809,3863,1,756908.67,674690.3,0,43,Maintain
+WY,Wyoming,4,Mountain,1841,2118,1,371308.37,305258.63,0,48,Maintain

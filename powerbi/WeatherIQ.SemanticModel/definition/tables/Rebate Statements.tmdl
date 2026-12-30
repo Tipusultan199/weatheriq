@@ -1,0 +1,98 @@
+/// Rebate statements by partner and quarter.
+table 'Rebate Statements'
+	lineageTag: ee3a9764-0105-5753-af2c-67a47cb0602f
+
+	column quarter_start
+		dataType: dateTime
+		isHidden
+		lineageTag: 01909f59-eab7-56b5-ad76-07284366cdcb
+		summarizeBy: none
+		sourceColumn: quarter_start
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column partner_id
+		dataType: string
+		isHidden
+		lineageTag: a91e2acf-37d8-5c6d-a47e-40ae5d9c5e31
+		summarizeBy: none
+		sourceColumn: partner_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Agreed Tier'
+		dataType: string
+		lineageTag: 1ff019b3-ce2b-5d4f-a79a-68c1503da01b
+		summarizeBy: none
+		sourceColumn: Agreed Tier
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Reached Tier'
+		dataType: string
+		lineageTag: 775f2990-b445-5c9c-8864-b94fc3084865
+		summarizeBy: none
+		sourceColumn: Reached Tier
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		lineageTag: a40affdf-9ae9-5e13-ac44-21b787902472
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column eligible_sales
+		dataType: double
+		isHidden
+		lineageTag: 2bb64292-be4d-5917-bc6f-7e6406cf1c40
+		summarizeBy: none
+		sourceColumn: eligible_sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column accrued
+		dataType: double
+		isHidden
+		lineageTag: 51ad5543-6420-5a54-af11-d1462e802ea5
+		summarizeBy: none
+		sourceColumn: accrued
+
+		annotation SummarizationSetBy = Automatic
+
+	column earned
+		dataType: double
+		isHidden
+		lineageTag: dad75b47-67e2-55e9-ba3f-9d04c67c6359
+		summarizeBy: none
+		sourceColumn: earned
+
+		annotation SummarizationSetBy = Automatic
+
+	column paid
+		dataType: double
+		isHidden
+		lineageTag: 545a2774-cb7b-576c-bf82-3529fc2ca51b
+		summarizeBy: none
+		sourceColumn: paid
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Rebate Statements' = m
+		mode: import
+		source =
+				// Rebate statements by partner and quarter.
+				let
+				    Source = ReadCsv("rebates.csv", {
+				        {"quarter_start", type date}, {"partner_id", type text}, {"agreement_tier", type text}, {"earned_tier", type text}, {"status", type text},
+				        {"eligible_sales", type number}, {"accrued", type number}, {"earned", type number}, {"paid", type number}
+				    }),
+				    Renamed = Table.RenameColumns(Source, {{"agreement_tier", "Agreed Tier"}, {"earned_tier", "Reached Tier"}, {"status", "Status"}})
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table

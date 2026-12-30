@@ -1,0 +1,42 @@
+/// Product families with the estimated price elasticity: the change in volume, in percent, when the price rises 1%.
+table Family
+	lineageTag: 3473bfd0-eb2c-56e5-8c89-3e4b07a2cfb6
+
+	column family_id
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: 617ffd4c-79e8-5f23-a495-d721a90d5ed2
+		summarizeBy: none
+		sourceColumn: family_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Family
+		dataType: string
+		lineageTag: ad43ac7b-708d-5fcd-9b5e-f8ebef9b0956
+		summarizeBy: none
+		sourceColumn: Family
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Price Elasticity'
+		dataType: double
+		formatString: 0.00
+		lineageTag: 67dc3426-0ba2-5b0e-9f53-1f8b29d498b8
+		summarizeBy: none
+		sourceColumn: Price Elasticity
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Family = m
+		mode: import
+		source =
+				// Product families with the estimated price elasticity: the change in volume, in percent, when the price rises 1%.
+				let
+				    Source = ReadCsv("families.csv", {{"family_id", Int64.Type}, {"family", type text}, {"price_elasticity", type number}}),
+				    Renamed = Table.RenameColumns(Source, {{"family", "Family"}, {"price_elasticity", "Price Elasticity"}})
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table

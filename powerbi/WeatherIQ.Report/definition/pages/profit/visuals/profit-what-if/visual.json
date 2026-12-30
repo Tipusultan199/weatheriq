@@ -1,0 +1,128 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "profit-what-if",
+  "position": {
+    "x": 796,
+    "y": 438,
+    "width": 460,
+    "height": 250,
+    "z": 800,
+    "tabOrder": 800
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Simulated Net Sales"
+                }
+              },
+              "queryRef": "Key Figures.Simulated Net Sales",
+              "nativeQueryRef": "Simulated Net Sales",
+              "displayName": "Net sales after the change"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Simulated Contribution"
+                }
+              },
+              "queryRef": "Key Figures.Simulated Contribution",
+              "nativeQueryRef": "Simulated Contribution",
+              "displayName": "Contribution after the change"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Contribution Effect of Price"
+                }
+              },
+              "queryRef": "Key Figures.Contribution Effect of Price",
+              "nativeQueryRef": "Contribution Effect of Price",
+              "displayName": "Effect on contribution"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Simulated Units"
+                }
+              },
+              "queryRef": "Key Figures.Simulated Units",
+              "nativeQueryRef": "Simulated Units",
+              "displayName": "Units after the change"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "layout": [
+        {
+          "properties": {
+            "orientation": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "columnCount": {
+              "expr": {
+                "Literal": {
+                  "Value": "2L"
+                }
+              }
+            },
+            "cellPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "8L"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Key figures: Net sales after the change, Contribution after the change, Effect on contribution, Units after the change'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

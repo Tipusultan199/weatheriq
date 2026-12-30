@@ -1,0 +1,63 @@
+relationship 006b9672-ca02-53a8-9e0d-08e4b320b7e8
+	fromColumn: Sales.month
+	toColumn: Date.Date
+
+relationship 6ff0178c-a659-5af6-adfb-ca1f750d5c8e
+	fromColumn: Sales.sku_id
+	toColumn: Product.sku_id
+
+relationship 2197d47e-5665-54e1-8d90-c2d94eab2d2d
+	fromColumn: Sales.region_id
+	toColumn: Region.region_id
+
+relationship 22814ba0-5b4e-5f82-b461-531cefaa8f38
+	fromColumn: Sales.channel_id
+	toColumn: Channel.channel_id
+
+relationship 9d9c9739-9fe9-58ba-8bba-2f2da99ee8ce
+	fromColumn: Product.family_id
+	toColumn: Family.family_id
+
+relationship 86896ea5-6acd-5e62-aeca-5ac77d197bb3
+	fromColumn: Budget.month
+	toColumn: Date.Date
+
+relationship 985e1472-64e6-5de1-b3f4-8a38f263a22d
+	fromColumn: Budget.family_id
+	toColumn: Family.family_id
+
+relationship 9a1e2680-f908-5039-8102-8c13e15c19ff
+	fromColumn: Budget.region_id
+	toColumn: Region.region_id
+
+relationship c662556e-7626-5faa-a55a-6bfd2557db65
+	fromColumn: Forecast.month
+	toColumn: Date.Date
+
+relationship d94a4206-63c7-5479-94f2-3c9a16240776
+	fromColumn: Forecast.family_id
+	toColumn: Family.family_id
+
+relationship 938b6a79-d716-525a-8616-89edc2227564
+	fromColumn: 'Forecast Total'.month
+	toColumn: Date.Date
+
+relationship ca1f962f-15e2-59ba-991f-7e690ce7b8d1
+	fromColumn: 'Rebate Statements'.quarter_start
+	toColumn: Date.Date
+
+relationship 90f1c182-5e8b-5181-9221-f64eb7007677
+	fromColumn: 'Rebate Statements'.partner_id
+	toColumn: Partner.partner_id
+
+relationship 3025b6dd-2eeb-59c7-aec5-f57c53dcef5e
+	fromColumn: Partner.'State Code'
+	toColumn: State.'State Code'
+
+relationship 2ed36b6b-3eb9-5548-ab2b-78787b4caad0
+	fromColumn: State.region_id
+	toColumn: Region.region_id
+
+relationship 8294bc78-d4af-59e6-b0f6-1a1d8011e580
+	fromColumn: 'Price Actions'.sku_id
+	toColumn: Product.sku_id

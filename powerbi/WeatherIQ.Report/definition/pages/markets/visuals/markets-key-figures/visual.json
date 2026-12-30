@@ -1,0 +1,141 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "markets-key-figures",
+  "position": {
+    "x": 24,
+    "y": 80,
+    "width": 1232,
+    "height": 92,
+    "z": 200,
+    "tabOrder": 200
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Permits"
+                }
+              },
+              "queryRef": "Key Figures.Permits",
+              "nativeQueryRef": "Permits"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Permit Growth"
+                }
+              },
+              "queryRef": "Key Figures.Permit Growth",
+              "nativeQueryRef": "Permit Growth",
+              "displayName": "Permits vs. prior 12 months"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Distributors"
+                }
+              },
+              "queryRef": "Key Figures.Distributors",
+              "nativeQueryRef": "Distributors"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Permits per Distributor"
+                }
+              },
+              "queryRef": "Key Figures.Permits per Distributor",
+              "nativeQueryRef": "Permits per Distributor",
+              "displayName": "Permits per distributor"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Sales Potential"
+                }
+              },
+              "queryRef": "Key Figures.Sales Potential",
+              "nativeQueryRef": "Sales Potential",
+              "displayName": "Sales potential"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "layout": [
+        {
+          "properties": {
+            "orientation": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "columnCount": {
+              "expr": {
+                "Literal": {
+                  "Value": "5L"
+                }
+              }
+            },
+            "cellPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "8L"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Key figures: Permits, Permits vs. prior 12 months, Distributors, Permits per distributor, Sales potential'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

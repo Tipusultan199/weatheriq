@@ -1,0 +1,589 @@
+split,origin,family,month,horizon,forecast
+validation,2023-11-01,Commercial Wraps,2023-12-01,1,13385.1
+validation,2023-11-01,Commercial Wraps,2024-01-01,2,12917.4
+validation,2023-11-01,Commercial Wraps,2024-02-01,3,12889.5
+validation,2023-11-01,Commercial Wraps,2024-03-01,4,13664.1
+validation,2023-11-01,Commercial Wraps,2024-04-01,5,15693.6
+validation,2023-11-01,Commercial Wraps,2024-05-01,6,16514.8
+validation,2023-11-01,Commercial Wraps,2024-06-01,7,18482.2
+validation,2023-11-01,Commercial Wraps,2024-07-01,8,18924.2
+validation,2023-11-01,Commercial Wraps,2024-08-01,9,19064.5
+validation,2023-11-01,Commercial Wraps,2024-09-01,10,18690.4
+validation,2023-11-01,Commercial Wraps,2024-10-01,11,19256.9
+validation,2023-11-01,Commercial Wraps,2024-11-01,12,18312.7
+validation,2023-11-01,Flexible Flashing,2023-12-01,1,20419.0
+validation,2023-11-01,Flexible Flashing,2024-01-01,2,18006.2
+validation,2023-11-01,Flexible Flashing,2024-02-01,3,17152.8
+validation,2023-11-01,Flexible Flashing,2024-03-01,4,18114.1
+validation,2023-11-01,Flexible Flashing,2024-04-01,5,22031.1
+validation,2023-11-01,Flexible Flashing,2024-05-01,6,24399.4
+validation,2023-11-01,Flexible Flashing,2024-06-01,7,28385.5
+validation,2023-11-01,Flexible Flashing,2024-07-01,8,28682.2
+validation,2023-11-01,Flexible Flashing,2024-08-01,9,27069.3
+validation,2023-11-01,Flexible Flashing,2024-09-01,10,27443.3
+validation,2023-11-01,Flexible Flashing,2024-10-01,11,25853.3
+validation,2023-11-01,Flexible Flashing,2024-11-01,12,25151.8
+validation,2023-11-01,Fluid-Applied & Accessories,2023-12-01,1,25525.6
+validation,2023-11-01,Fluid-Applied & Accessories,2024-01-01,2,25112.9
+validation,2023-11-01,Fluid-Applied & Accessories,2024-02-01,3,21977.8
+validation,2023-11-01,Fluid-Applied & Accessories,2024-03-01,4,20897.7
+validation,2023-11-01,Fluid-Applied & Accessories,2024-04-01,5,26549.8
+validation,2023-11-01,Fluid-Applied & Accessories,2024-05-01,6,29217.7
+validation,2023-11-01,Fluid-Applied & Accessories,2024-06-01,7,29664.9
+validation,2023-11-01,Fluid-Applied & Accessories,2024-07-01,8,30846.8
+validation,2023-11-01,Fluid-Applied & Accessories,2024-08-01,9,32030.8
+validation,2023-11-01,Fluid-Applied & Accessories,2024-09-01,10,28397.4
+validation,2023-11-01,Fluid-Applied & Accessories,2024-10-01,11,29919.5
+validation,2023-11-01,Fluid-Applied & Accessories,2024-11-01,12,29716.1
+validation,2023-11-01,Residential Wraps,2023-12-01,1,50535.5
+validation,2023-11-01,Residential Wraps,2024-01-01,2,46873.2
+validation,2023-11-01,Residential Wraps,2024-02-01,3,44097.9
+validation,2023-11-01,Residential Wraps,2024-03-01,4,45112.1
+validation,2023-11-01,Residential Wraps,2024-04-01,5,53605.6
+validation,2023-11-01,Residential Wraps,2024-05-01,6,60945.9
+validation,2023-11-01,Residential Wraps,2024-06-01,7,68344.8
+validation,2023-11-01,Residential Wraps,2024-07-01,8,70866.2
+validation,2023-11-01,Residential Wraps,2024-08-01,9,70482.1
+validation,2023-11-01,Residential Wraps,2024-09-01,10,69128.0
+validation,2023-11-01,Residential Wraps,2024-10-01,11,65658.8
+validation,2023-11-01,Residential Wraps,2024-11-01,12,64975.6
+validation,2023-11-01,Roofing Underlayments,2023-12-01,1,19002.8
+validation,2023-11-01,Roofing Underlayments,2024-01-01,2,18941.1
+validation,2023-11-01,Roofing Underlayments,2024-02-01,3,16966.3
+validation,2023-11-01,Roofing Underlayments,2024-03-01,4,16784.3
+validation,2023-11-01,Roofing Underlayments,2024-04-01,5,21613.1
+validation,2023-11-01,Roofing Underlayments,2024-05-01,6,23232.2
+validation,2023-11-01,Roofing Underlayments,2024-06-01,7,24757.2
+validation,2023-11-01,Roofing Underlayments,2024-07-01,8,24367.7
+validation,2023-11-01,Roofing Underlayments,2024-08-01,9,24813.1
+validation,2023-11-01,Roofing Underlayments,2024-09-01,10,25103.0
+validation,2023-11-01,Roofing Underlayments,2024-10-01,11,23219.9
+validation,2023-11-01,Roofing Underlayments,2024-11-01,12,22992.8
+validation,2023-11-01,Seam Tapes,2023-12-01,1,74257.5
+validation,2023-11-01,Seam Tapes,2024-01-01,2,69294.6
+validation,2023-11-01,Seam Tapes,2024-02-01,3,65617.8
+validation,2023-11-01,Seam Tapes,2024-03-01,4,60347.3
+validation,2023-11-01,Seam Tapes,2024-04-01,5,78853.8
+validation,2023-11-01,Seam Tapes,2024-05-01,6,86029.8
+validation,2023-11-01,Seam Tapes,2024-06-01,7,97601.9
+validation,2023-11-01,Seam Tapes,2024-07-01,8,104305.8
+validation,2023-11-01,Seam Tapes,2024-08-01,9,103729.7
+validation,2023-11-01,Seam Tapes,2024-09-01,10,102468.3
+validation,2023-11-01,Seam Tapes,2024-10-01,11,87805.7
+validation,2023-11-01,Seam Tapes,2024-11-01,12,87340.0
+validation,2023-11-01,Straight Flashing,2023-12-01,1,37473.8
+validation,2023-11-01,Straight Flashing,2024-01-01,2,35853.9
+validation,2023-11-01,Straight Flashing,2024-02-01,3,34160.7
+validation,2023-11-01,Straight Flashing,2024-03-01,4,34519.7
+validation,2023-11-01,Straight Flashing,2024-04-01,5,45371.9
+validation,2023-11-01,Straight Flashing,2024-05-01,6,48748.5
+validation,2023-11-01,Straight Flashing,2024-06-01,7,51830.3
+validation,2023-11-01,Straight Flashing,2024-07-01,8,53418.4
+validation,2023-11-01,Straight Flashing,2024-08-01,9,53111.8
+validation,2023-11-01,Straight Flashing,2024-09-01,10,52994.4
+validation,2023-11-01,Straight Flashing,2024-10-01,11,50722.2
+validation,2023-11-01,Straight Flashing,2024-11-01,12,48977.0
+validation,2024-02-01,Commercial Wraps,2024-03-01,1,14084.3
+validation,2024-02-01,Commercial Wraps,2024-04-01,2,15532.5
+validation,2024-02-01,Commercial Wraps,2024-05-01,3,16176.7
+validation,2024-02-01,Commercial Wraps,2024-06-01,4,17728.5
+validation,2024-02-01,Commercial Wraps,2024-07-01,5,18037.3
+validation,2024-02-01,Commercial Wraps,2024-08-01,6,18381.5
+validation,2024-02-01,Commercial Wraps,2024-09-01,7,18655.3
+validation,2024-02-01,Commercial Wraps,2024-10-01,8,18806.5
+validation,2024-02-01,Commercial Wraps,2024-11-01,9,18161.0
+validation,2024-02-01,Commercial Wraps,2024-12-01,10,17403.2
+validation,2024-02-01,Commercial Wraps,2025-01-01,11,16024.3
+validation,2024-02-01,Commercial Wraps,2025-02-01,12,16995.7
+validation,2024-02-01,Flexible Flashing,2024-03-01,1,22089.2
+validation,2024-02-01,Flexible Flashing,2024-04-01,2,24453.0
+validation,2024-02-01,Flexible Flashing,2024-05-01,3,28126.5
+validation,2024-02-01,Flexible Flashing,2024-06-01,4,30660.6
+validation,2024-02-01,Flexible Flashing,2024-07-01,5,29598.1
+validation,2024-02-01,Flexible Flashing,2024-08-01,6,29693.3
+validation,2024-02-01,Flexible Flashing,2024-09-01,7,29283.1
+validation,2024-02-01,Flexible Flashing,2024-10-01,8,28731.9
+validation,2024-02-01,Flexible Flashing,2024-11-01,9,27577.1
+validation,2024-02-01,Flexible Flashing,2024-12-01,10,26471.7
+validation,2024-02-01,Flexible Flashing,2025-01-01,11,23177.0
+validation,2024-02-01,Flexible Flashing,2025-02-01,12,24195.3
+validation,2024-02-01,Fluid-Applied & Accessories,2024-03-01,1,23695.7
+validation,2024-02-01,Fluid-Applied & Accessories,2024-04-01,2,27939.9
+validation,2024-02-01,Fluid-Applied & Accessories,2024-05-01,3,30339.4
+validation,2024-02-01,Fluid-Applied & Accessories,2024-06-01,4,31990.8
+validation,2024-02-01,Fluid-Applied & Accessories,2024-07-01,5,31393.2
+validation,2024-02-01,Fluid-Applied & Accessories,2024-08-01,6,32679.6
+validation,2024-02-01,Fluid-Applied & Accessories,2024-09-01,7,31998.8
+validation,2024-02-01,Fluid-Applied & Accessories,2024-10-01,8,32862.1
+validation,2024-02-01,Fluid-Applied & Accessories,2024-11-01,9,32687.8
+validation,2024-02-01,Fluid-Applied & Accessories,2024-12-01,10,32660.1
+validation,2024-02-01,Fluid-Applied & Accessories,2025-01-01,11,33808.5
+validation,2024-02-01,Fluid-Applied & Accessories,2025-02-01,12,29469.9
+validation,2024-02-01,Residential Wraps,2024-03-01,1,49788.1
+validation,2024-02-01,Residential Wraps,2024-04-01,2,58875.8
+validation,2024-02-01,Residential Wraps,2024-05-01,3,64290.1
+validation,2024-02-01,Residential Wraps,2024-06-01,4,68874.9
+validation,2024-02-01,Residential Wraps,2024-07-01,5,70749.0
+validation,2024-02-01,Residential Wraps,2024-08-01,6,70989.7
+validation,2024-02-01,Residential Wraps,2024-09-01,7,69923.4
+validation,2024-02-01,Residential Wraps,2024-10-01,8,64466.8
+validation,2024-02-01,Residential Wraps,2024-11-01,9,64704.5
+validation,2024-02-01,Residential Wraps,2024-12-01,10,57313.9
+validation,2024-02-01,Residential Wraps,2025-01-01,11,48077.8
+validation,2024-02-01,Residential Wraps,2025-02-01,12,47007.8
+validation,2024-02-01,Roofing Underlayments,2024-03-01,1,18755.3
+validation,2024-02-01,Roofing Underlayments,2024-04-01,2,22071.5
+validation,2024-02-01,Roofing Underlayments,2024-05-01,3,23176.9
+validation,2024-02-01,Roofing Underlayments,2024-06-01,4,24771.8
+validation,2024-02-01,Roofing Underlayments,2024-07-01,5,24306.4
+validation,2024-02-01,Roofing Underlayments,2024-08-01,6,24805.2
+validation,2024-02-01,Roofing Underlayments,2024-09-01,7,24705.7
+validation,2024-02-01,Roofing Underlayments,2024-10-01,8,23230.8
+validation,2024-02-01,Roofing Underlayments,2024-11-01,9,22855.4
+validation,2024-02-01,Roofing Underlayments,2024-12-01,10,21761.6
+validation,2024-02-01,Roofing Underlayments,2025-01-01,11,19875.3
+validation,2024-02-01,Roofing Underlayments,2025-02-01,12,20047.1
+validation,2024-02-01,Seam Tapes,2024-03-01,1,76151.9
+validation,2024-02-01,Seam Tapes,2024-04-01,2,80559.1
+validation,2024-02-01,Seam Tapes,2024-05-01,3,89896.4
+validation,2024-02-01,Seam Tapes,2024-06-01,4,96022.4
+validation,2024-02-01,Seam Tapes,2024-07-01,5,102401.2
+validation,2024-02-01,Seam Tapes,2024-08-01,6,105516.8
+validation,2024-02-01,Seam Tapes,2024-09-01,7,105036.8
+validation,2024-02-01,Seam Tapes,2024-10-01,8,98472.5
+validation,2024-02-01,Seam Tapes,2024-11-01,9,90911.3
+validation,2024-02-01,Seam Tapes,2024-12-01,10,76718.2
+validation,2024-02-01,Seam Tapes,2025-01-01,11,70416.3
+validation,2024-02-01,Seam Tapes,2025-02-01,12,70227.1
+validation,2024-02-01,Straight Flashing,2024-03-01,1,41593.8
+validation,2024-02-01,Straight Flashing,2024-04-01,2,48110.1
+validation,2024-02-01,Straight Flashing,2024-05-01,3,51943.2
+validation,2024-02-01,Straight Flashing,2024-06-01,4,54169.8
+validation,2024-02-01,Straight Flashing,2024-07-01,5,55806.3
+validation,2024-02-01,Straight Flashing,2024-08-01,6,55721.9
+validation,2024-02-01,Straight Flashing,2024-09-01,7,55475.3
+validation,2024-02-01,Straight Flashing,2024-10-01,8,53038.3
+validation,2024-02-01,Straight Flashing,2024-11-01,9,51939.7
+validation,2024-02-01,Straight Flashing,2024-12-01,10,50511.9
+validation,2024-02-01,Straight Flashing,2025-01-01,11,44323.1
+validation,2024-02-01,Straight Flashing,2025-02-01,12,42741.7
+validation,2024-05-01,Commercial Wraps,2024-06-01,1,18707.2
+validation,2024-05-01,Commercial Wraps,2024-07-01,2,18931.1
+validation,2024-05-01,Commercial Wraps,2024-08-01,3,19081.6
+validation,2024-05-01,Commercial Wraps,2024-09-01,4,18884.4
+validation,2024-05-01,Commercial Wraps,2024-10-01,5,18859.9
+validation,2024-05-01,Commercial Wraps,2024-11-01,6,18233.2
+validation,2024-05-01,Commercial Wraps,2024-12-01,7,17638.0
+validation,2024-05-01,Commercial Wraps,2025-01-01,8,15876.9
+validation,2024-05-01,Commercial Wraps,2025-02-01,9,16988.3
+validation,2024-05-01,Commercial Wraps,2025-03-01,10,18925.5
+validation,2024-05-01,Commercial Wraps,2025-04-01,11,19643.4
+validation,2024-05-01,Commercial Wraps,2025-05-01,12,20404.1
+validation,2024-05-01,Flexible Flashing,2024-06-01,1,30928.1
+validation,2024-05-01,Flexible Flashing,2024-07-01,2,31423.8
+validation,2024-05-01,Flexible Flashing,2024-08-01,3,30879.5
+validation,2024-05-01,Flexible Flashing,2024-09-01,4,29588.2
+validation,2024-05-01,Flexible Flashing,2024-10-01,5,29027.9
+validation,2024-05-01,Flexible Flashing,2024-11-01,6,28183.3
+validation,2024-05-01,Flexible Flashing,2024-12-01,7,27341.7
+validation,2024-05-01,Flexible Flashing,2025-01-01,8,24202.1
+validation,2024-05-01,Flexible Flashing,2025-02-01,9,25338.0
+validation,2024-05-01,Flexible Flashing,2025-03-01,10,26245.7
+validation,2024-05-01,Flexible Flashing,2025-04-01,11,27817.0
+validation,2024-05-01,Flexible Flashing,2025-05-01,12,30864.4
+validation,2024-05-01,Fluid-Applied & Accessories,2024-06-01,1,31123.3
+validation,2024-05-01,Fluid-Applied & Accessories,2024-07-01,2,30661.1
+validation,2024-05-01,Fluid-Applied & Accessories,2024-08-01,3,31942.3
+validation,2024-05-01,Fluid-Applied & Accessories,2024-09-01,4,31043.3
+validation,2024-05-01,Fluid-Applied & Accessories,2024-10-01,5,31191.1
+validation,2024-05-01,Fluid-Applied & Accessories,2024-11-01,6,31810.5
+validation,2024-05-01,Fluid-Applied & Accessories,2024-12-01,7,31083.8
+validation,2024-05-01,Fluid-Applied & Accessories,2025-01-01,8,32515.3
+validation,2024-05-01,Fluid-Applied & Accessories,2025-02-01,9,29813.1
+validation,2024-05-01,Fluid-Applied & Accessories,2025-03-01,10,28959.5
+validation,2024-05-01,Fluid-Applied & Accessories,2025-04-01,11,31524.8
+validation,2024-05-01,Fluid-Applied & Accessories,2025-05-01,12,33262.2
+validation,2024-05-01,Residential Wraps,2024-06-01,1,73752.6
+validation,2024-05-01,Residential Wraps,2024-07-01,2,73947.7
+validation,2024-05-01,Residential Wraps,2024-08-01,3,73420.4
+validation,2024-05-01,Residential Wraps,2024-09-01,4,70899.2
+validation,2024-05-01,Residential Wraps,2024-10-01,5,69584.8
+validation,2024-05-01,Residential Wraps,2024-11-01,6,67982.0
+validation,2024-05-01,Residential Wraps,2024-12-01,7,65549.3
+validation,2024-05-01,Residential Wraps,2025-01-01,8,54650.2
+validation,2024-05-01,Residential Wraps,2025-02-01,9,55136.6
+validation,2024-05-01,Residential Wraps,2025-03-01,10,57287.1
+validation,2024-05-01,Residential Wraps,2025-04-01,11,65837.3
+validation,2024-05-01,Residential Wraps,2025-05-01,12,71593.7
+validation,2024-05-01,Roofing Underlayments,2024-06-01,1,24943.1
+validation,2024-05-01,Roofing Underlayments,2024-07-01,2,24867.6
+validation,2024-05-01,Roofing Underlayments,2024-08-01,3,24589.7
+validation,2024-05-01,Roofing Underlayments,2024-09-01,4,24895.3
+validation,2024-05-01,Roofing Underlayments,2024-10-01,5,23294.7
+validation,2024-05-01,Roofing Underlayments,2024-11-01,6,22904.2
+validation,2024-05-01,Roofing Underlayments,2024-12-01,7,21272.0
+validation,2024-05-01,Roofing Underlayments,2025-01-01,8,20252.5
+validation,2024-05-01,Roofing Underlayments,2025-02-01,9,21302.2
+validation,2024-05-01,Roofing Underlayments,2025-03-01,10,21121.1
+validation,2024-05-01,Roofing Underlayments,2025-04-01,11,23963.0
+validation,2024-05-01,Roofing Underlayments,2025-05-01,12,24584.7
+validation,2024-05-01,Seam Tapes,2024-06-01,1,102851.0
+validation,2024-05-01,Seam Tapes,2024-07-01,2,107531.1
+validation,2024-05-01,Seam Tapes,2024-08-01,3,105816.1
+validation,2024-05-01,Seam Tapes,2024-09-01,4,108348.2
+validation,2024-05-01,Seam Tapes,2024-10-01,5,101991.0
+validation,2024-05-01,Seam Tapes,2024-11-01,6,98528.0
+validation,2024-05-01,Seam Tapes,2024-12-01,7,86448.3
+validation,2024-05-01,Seam Tapes,2025-01-01,8,82199.5
+validation,2024-05-01,Seam Tapes,2025-02-01,9,83894.9
+validation,2024-05-01,Seam Tapes,2025-03-01,10,90109.7
+validation,2024-05-01,Seam Tapes,2025-04-01,11,96956.1
+validation,2024-05-01,Seam Tapes,2025-05-01,12,102827.5
+validation,2024-05-01,Straight Flashing,2024-06-01,1,58756.8
+validation,2024-05-01,Straight Flashing,2024-07-01,2,60263.5
+validation,2024-05-01,Straight Flashing,2024-08-01,3,58699.8
+validation,2024-05-01,Straight Flashing,2024-09-01,4,58645.6
+validation,2024-05-01,Straight Flashing,2024-10-01,5,56276.5
+validation,2024-05-01,Straight Flashing,2024-11-01,6,55006.9
+validation,2024-05-01,Straight Flashing,2024-12-01,7,52594.4
+validation,2024-05-01,Straight Flashing,2025-01-01,8,47824.9
+validation,2024-05-01,Straight Flashing,2025-02-01,9,47510.2
+validation,2024-05-01,Straight Flashing,2025-03-01,10,51017.6
+validation,2024-05-01,Straight Flashing,2025-04-01,11,56775.6
+validation,2024-05-01,Straight Flashing,2025-05-01,12,58556.2
+validation,2024-08-01,Commercial Wraps,2024-09-01,1,16063.2
+validation,2024-08-01,Commercial Wraps,2024-10-01,2,16456.4
+validation,2024-08-01,Commercial Wraps,2024-11-01,3,16572.3
+validation,2024-08-01,Commercial Wraps,2024-12-01,4,15784.5
+validation,2024-08-01,Commercial Wraps,2025-01-01,5,15315.1
+validation,2024-08-01,Commercial Wraps,2025-02-01,6,15276.8
+validation,2024-08-01,Commercial Wraps,2025-03-01,7,15595.5
+validation,2024-08-01,Commercial Wraps,2025-04-01,8,15797.9
+validation,2024-08-01,Commercial Wraps,2025-05-01,9,16674.0
+validation,2024-08-01,Commercial Wraps,2025-06-01,10,18125.8
+validation,2024-08-01,Commercial Wraps,2025-07-01,11,18081.3
+validation,2024-08-01,Commercial Wraps,2025-08-01,12,17853.2
+validation,2024-08-01,Flexible Flashing,2024-09-01,1,27248.1
+validation,2024-08-01,Flexible Flashing,2024-10-01,2,26513.5
+validation,2024-08-01,Flexible Flashing,2024-11-01,3,26279.6
+validation,2024-08-01,Flexible Flashing,2024-12-01,4,24787.3
+validation,2024-08-01,Flexible Flashing,2025-01-01,5,22888.0
+validation,2024-08-01,Flexible Flashing,2025-02-01,6,21675.7
+validation,2024-08-01,Flexible Flashing,2025-03-01,7,22203.8
+validation,2024-08-01,Flexible Flashing,2025-04-01,8,23520.4
+validation,2024-08-01,Flexible Flashing,2025-05-01,9,27187.1
+validation,2024-08-01,Flexible Flashing,2025-06-01,10,29112.5
+validation,2024-08-01,Flexible Flashing,2025-07-01,11,28734.8
+validation,2024-08-01,Flexible Flashing,2025-08-01,12,28602.1
+validation,2024-08-01,Fluid-Applied & Accessories,2024-09-01,1,32412.5
+validation,2024-08-01,Fluid-Applied & Accessories,2024-10-01,2,30684.9
+validation,2024-08-01,Fluid-Applied & Accessories,2024-11-01,3,30276.9
+validation,2024-08-01,Fluid-Applied & Accessories,2024-12-01,4,29543.2
+validation,2024-08-01,Fluid-Applied & Accessories,2025-01-01,5,30430.0
+validation,2024-08-01,Fluid-Applied & Accessories,2025-02-01,6,28306.2
+validation,2024-08-01,Fluid-Applied & Accessories,2025-03-01,7,27355.6
+validation,2024-08-01,Fluid-Applied & Accessories,2025-04-01,8,30044.6
+validation,2024-08-01,Fluid-Applied & Accessories,2025-05-01,9,31382.5
+validation,2024-08-01,Fluid-Applied & Accessories,2025-06-01,10,35043.3
+validation,2024-08-01,Fluid-Applied & Accessories,2025-07-01,11,33909.4
+validation,2024-08-01,Fluid-Applied & Accessories,2025-08-01,12,33599.3
+validation,2024-08-01,Residential Wraps,2024-09-01,1,66005.9
+validation,2024-08-01,Residential Wraps,2024-10-01,2,62897.4
+validation,2024-08-01,Residential Wraps,2024-11-01,3,62782.1
+validation,2024-08-01,Residential Wraps,2024-12-01,4,59496.6
+validation,2024-08-01,Residential Wraps,2025-01-01,5,52402.3
+validation,2024-08-01,Residential Wraps,2025-02-01,6,51557.2
+validation,2024-08-01,Residential Wraps,2025-03-01,7,52927.2
+validation,2024-08-01,Residential Wraps,2025-04-01,8,57178.9
+validation,2024-08-01,Residential Wraps,2025-05-01,9,64727.7
+validation,2024-08-01,Residential Wraps,2025-06-01,10,71157.0
+validation,2024-08-01,Residential Wraps,2025-07-01,11,69895.0
+validation,2024-08-01,Residential Wraps,2025-08-01,12,68858.9
+validation,2024-08-01,Roofing Underlayments,2024-09-01,1,23522.4
+validation,2024-08-01,Roofing Underlayments,2024-10-01,2,22368.7
+validation,2024-08-01,Roofing Underlayments,2024-11-01,3,22175.1
+validation,2024-08-01,Roofing Underlayments,2024-12-01,4,20828.4
+validation,2024-08-01,Roofing Underlayments,2025-01-01,5,20189.7
+validation,2024-08-01,Roofing Underlayments,2025-02-01,6,19940.3
+validation,2024-08-01,Roofing Underlayments,2025-03-01,7,20239.5
+validation,2024-08-01,Roofing Underlayments,2025-04-01,8,22483.6
+validation,2024-08-01,Roofing Underlayments,2025-05-01,9,23287.1
+validation,2024-08-01,Roofing Underlayments,2025-06-01,10,24160.6
+validation,2024-08-01,Roofing Underlayments,2025-07-01,11,24350.9
+validation,2024-08-01,Roofing Underlayments,2025-08-01,12,24218.2
+validation,2024-08-01,Seam Tapes,2024-09-01,1,95409.8
+validation,2024-08-01,Seam Tapes,2024-10-01,2,90431.9
+validation,2024-08-01,Seam Tapes,2024-11-01,3,89951.4
+validation,2024-08-01,Seam Tapes,2024-12-01,4,81267.9
+validation,2024-08-01,Seam Tapes,2025-01-01,5,79023.2
+validation,2024-08-01,Seam Tapes,2025-02-01,6,76739.6
+validation,2024-08-01,Seam Tapes,2025-03-01,7,76715.5
+validation,2024-08-01,Seam Tapes,2025-04-01,8,82385.7
+validation,2024-08-01,Seam Tapes,2025-05-01,9,90888.2
+validation,2024-08-01,Seam Tapes,2025-06-01,10,97037.2
+validation,2024-08-01,Seam Tapes,2025-07-01,11,97422.2
+validation,2024-08-01,Seam Tapes,2025-08-01,12,95802.2
+validation,2024-08-01,Straight Flashing,2024-09-01,1,57641.1
+validation,2024-08-01,Straight Flashing,2024-10-01,2,54234.1
+validation,2024-08-01,Straight Flashing,2024-11-01,3,53174.5
+validation,2024-08-01,Straight Flashing,2024-12-01,4,51267.9
+validation,2024-08-01,Straight Flashing,2025-01-01,5,47777.4
+validation,2024-08-01,Straight Flashing,2025-02-01,6,45670.5
+validation,2024-08-01,Straight Flashing,2025-03-01,7,48921.4
+validation,2024-08-01,Straight Flashing,2025-04-01,8,54534.1
+validation,2024-08-01,Straight Flashing,2025-05-01,9,58368.9
+validation,2024-08-01,Straight Flashing,2025-06-01,10,62046.2
+validation,2024-08-01,Straight Flashing,2025-07-01,11,60267.2
+validation,2024-08-01,Straight Flashing,2025-08-01,12,59064.9
+validation,2024-11-01,Commercial Wraps,2024-12-01,1,15132.2
+validation,2024-11-01,Commercial Wraps,2025-01-01,2,14449.4
+validation,2024-11-01,Commercial Wraps,2025-02-01,3,14859.6
+validation,2024-11-01,Commercial Wraps,2025-03-01,4,15333.4
+validation,2024-11-01,Commercial Wraps,2025-04-01,5,15670.9
+validation,2024-11-01,Commercial Wraps,2025-05-01,6,16461.4
+validation,2024-11-01,Commercial Wraps,2025-06-01,7,17718.9
+validation,2024-11-01,Commercial Wraps,2025-07-01,8,17542.2
+validation,2024-11-01,Commercial Wraps,2025-08-01,9,17432.4
+validation,2024-11-01,Commercial Wraps,2025-09-01,10,17517.2
+validation,2024-11-01,Commercial Wraps,2025-10-01,11,18114.0
+validation,2024-11-01,Commercial Wraps,2025-11-01,12,16642.6
+validation,2024-11-01,Flexible Flashing,2024-12-01,1,25669.9
+validation,2024-11-01,Flexible Flashing,2025-01-01,2,24056.2
+validation,2024-11-01,Flexible Flashing,2025-02-01,3,24879.5
+validation,2024-11-01,Flexible Flashing,2025-03-01,4,25222.8
+validation,2024-11-01,Flexible Flashing,2025-04-01,5,27270.4
+validation,2024-11-01,Flexible Flashing,2025-05-01,6,30237.6
+validation,2024-11-01,Flexible Flashing,2025-06-01,7,31974.0
+validation,2024-11-01,Flexible Flashing,2025-07-01,8,31071.8
+validation,2024-11-01,Flexible Flashing,2025-08-01,9,30467.1
+validation,2024-11-01,Flexible Flashing,2025-09-01,10,30703.0
+validation,2024-11-01,Flexible Flashing,2025-10-01,11,28081.6
+validation,2024-11-01,Flexible Flashing,2025-11-01,12,26783.2
+validation,2024-11-01,Fluid-Applied & Accessories,2024-12-01,1,27381.3
+validation,2024-11-01,Fluid-Applied & Accessories,2025-01-01,2,28568.1
+validation,2024-11-01,Fluid-Applied & Accessories,2025-02-01,3,27615.1
+validation,2024-11-01,Fluid-Applied & Accessories,2025-03-01,4,26892.0
+validation,2024-11-01,Fluid-Applied & Accessories,2025-04-01,5,28374.9
+validation,2024-11-01,Fluid-Applied & Accessories,2025-05-01,6,29174.0
+validation,2024-11-01,Fluid-Applied & Accessories,2025-06-01,7,32469.2
+validation,2024-11-01,Fluid-Applied & Accessories,2025-07-01,8,31219.8
+validation,2024-11-01,Fluid-Applied & Accessories,2025-08-01,9,31971.6
+validation,2024-11-01,Fluid-Applied & Accessories,2025-09-01,10,31331.5
+validation,2024-11-01,Fluid-Applied & Accessories,2025-10-01,11,31293.6
+validation,2024-11-01,Fluid-Applied & Accessories,2025-11-01,12,28861.2
+validation,2024-11-01,Residential Wraps,2024-12-01,1,56726.7
+validation,2024-11-01,Residential Wraps,2025-01-01,2,52030.1
+validation,2024-11-01,Residential Wraps,2025-02-01,3,51752.0
+validation,2024-11-01,Residential Wraps,2025-03-01,4,52953.0
+validation,2024-11-01,Residential Wraps,2025-04-01,5,56404.2
+validation,2024-11-01,Residential Wraps,2025-05-01,6,63233.6
+validation,2024-11-01,Residential Wraps,2025-06-01,7,69808.9
+validation,2024-11-01,Residential Wraps,2025-07-01,8,69470.2
+validation,2024-11-01,Residential Wraps,2025-08-01,9,68090.6
+validation,2024-11-01,Residential Wraps,2025-09-01,10,68620.8
+validation,2024-11-01,Residential Wraps,2025-10-01,11,67321.9
+validation,2024-11-01,Residential Wraps,2025-11-01,12,67756.0
+validation,2024-11-01,Roofing Underlayments,2024-12-01,1,20173.4
+validation,2024-11-01,Roofing Underlayments,2025-01-01,2,18766.4
+validation,2024-11-01,Roofing Underlayments,2025-02-01,3,18774.8
+validation,2024-11-01,Roofing Underlayments,2025-03-01,4,19096.3
+validation,2024-11-01,Roofing Underlayments,2025-04-01,5,20695.1
+validation,2024-11-01,Roofing Underlayments,2025-05-01,6,21872.1
+validation,2024-11-01,Roofing Underlayments,2025-06-01,7,22915.3
+validation,2024-11-01,Roofing Underlayments,2025-07-01,8,23746.9
+validation,2024-11-01,Roofing Underlayments,2025-08-01,9,23169.3
+validation,2024-11-01,Roofing Underlayments,2025-09-01,10,23652.7
+validation,2024-11-01,Roofing Underlayments,2025-10-01,11,21934.2
+validation,2024-11-01,Roofing Underlayments,2025-11-01,12,21265.7
+validation,2024-11-01,Seam Tapes,2024-12-01,1,80912.2
+validation,2024-11-01,Seam Tapes,2025-01-01,2,78305.8
+validation,2024-11-01,Seam Tapes,2025-02-01,3,77655.5
+validation,2024-11-01,Seam Tapes,2025-03-01,4,78997.4
+validation,2024-11-01,Seam Tapes,2025-04-01,5,80065.5
+validation,2024-11-01,Seam Tapes,2025-05-01,6,89253.3
+validation,2024-11-01,Seam Tapes,2025-06-01,7,95469.7
+validation,2024-11-01,Seam Tapes,2025-07-01,8,97523.9
+validation,2024-11-01,Seam Tapes,2025-08-01,9,96034.0
+validation,2024-11-01,Seam Tapes,2025-09-01,10,97657.9
+validation,2024-11-01,Seam Tapes,2025-10-01,11,95802.5
+validation,2024-11-01,Seam Tapes,2025-11-01,12,94960.4
+validation,2024-11-01,Straight Flashing,2024-12-01,1,48590.6
+validation,2024-11-01,Straight Flashing,2025-01-01,2,45753.4
+validation,2024-11-01,Straight Flashing,2025-02-01,3,45211.5
+validation,2024-11-01,Straight Flashing,2025-03-01,4,46589.6
+validation,2024-11-01,Straight Flashing,2025-04-01,5,48967.8
+validation,2024-11-01,Straight Flashing,2025-05-01,6,53428.8
+validation,2024-11-01,Straight Flashing,2025-06-01,7,58785.6
+validation,2024-11-01,Straight Flashing,2025-07-01,8,57833.9
+validation,2024-11-01,Straight Flashing,2025-08-01,9,56519.3
+validation,2024-11-01,Straight Flashing,2025-09-01,10,57091.0
+validation,2024-11-01,Straight Flashing,2025-10-01,11,56698.3
+validation,2024-11-01,Straight Flashing,2025-11-01,12,51748.2
+test,2025-11-01,Commercial Wraps,2025-12-01,1,14021.5
+test,2025-11-01,Commercial Wraps,2026-01-01,2,13485.3
+test,2025-11-01,Commercial Wraps,2026-02-01,3,13575.4
+test,2025-11-01,Commercial Wraps,2026-03-01,4,14434.7
+test,2025-11-01,Commercial Wraps,2026-04-01,5,15244.1
+test,2025-11-01,Commercial Wraps,2026-05-01,6,15851.7
+test,2025-11-01,Commercial Wraps,2026-06-01,7,16521.4
+test,2025-11-01,Commercial Wraps,2026-07-01,8,16462.4
+test,2025-11-01,Commercial Wraps,2026-08-01,9,15724.4
+test,2025-11-01,Commercial Wraps,2026-09-01,10,15773.8
+test,2025-11-01,Commercial Wraps,2026-10-01,11,15326.5
+test,2025-11-01,Commercial Wraps,2026-11-01,12,15353.9
+test,2025-11-01,Flexible Flashing,2025-12-01,1,22522.7
+test,2025-11-01,Flexible Flashing,2026-01-01,2,21366.4
+test,2025-11-01,Flexible Flashing,2026-02-01,3,21134.1
+test,2025-11-01,Flexible Flashing,2026-03-01,4,22453.8
+test,2025-11-01,Flexible Flashing,2026-04-01,5,22909.2
+test,2025-11-01,Flexible Flashing,2026-05-01,6,25239.2
+test,2025-11-01,Flexible Flashing,2026-06-01,7,27972.3
+test,2025-11-01,Flexible Flashing,2026-07-01,8,28199.5
+test,2025-11-01,Flexible Flashing,2026-08-01,9,27123.8
+test,2025-11-01,Flexible Flashing,2026-09-01,10,27380.5
+test,2025-11-01,Flexible Flashing,2026-10-01,11,25485.7
+test,2025-11-01,Flexible Flashing,2026-11-01,12,24521.9
+test,2025-11-01,Fluid-Applied & Accessories,2025-12-01,1,28809.9
+test,2025-11-01,Fluid-Applied & Accessories,2026-01-01,2,28419.6
+test,2025-11-01,Fluid-Applied & Accessories,2026-02-01,3,27294.6
+test,2025-11-01,Fluid-Applied & Accessories,2026-03-01,4,27136.1
+test,2025-11-01,Fluid-Applied & Accessories,2026-04-01,5,30129.5
+test,2025-11-01,Fluid-Applied & Accessories,2026-05-01,6,30775.5
+test,2025-11-01,Fluid-Applied & Accessories,2026-06-01,7,34110.1
+test,2025-11-01,Fluid-Applied & Accessories,2026-07-01,8,35093.2
+test,2025-11-01,Fluid-Applied & Accessories,2026-08-01,9,32647.0
+test,2025-11-01,Fluid-Applied & Accessories,2026-09-01,10,32854.7
+test,2025-11-01,Fluid-Applied & Accessories,2026-10-01,11,29687.1
+test,2025-11-01,Fluid-Applied & Accessories,2026-11-01,12,29579.3
+test,2025-11-01,Residential Wraps,2025-12-01,1,57276.3
+test,2025-11-01,Residential Wraps,2026-01-01,2,53033.0
+test,2025-11-01,Residential Wraps,2026-02-01,3,52554.0
+test,2025-11-01,Residential Wraps,2026-03-01,4,53445.8
+test,2025-11-01,Residential Wraps,2026-04-01,5,61058.0
+test,2025-11-01,Residential Wraps,2026-05-01,6,63757.7
+test,2025-11-01,Residential Wraps,2026-06-01,7,68251.6
+test,2025-11-01,Residential Wraps,2026-07-01,8,68852.6
+test,2025-11-01,Residential Wraps,2026-08-01,9,65203.8
+test,2025-11-01,Residential Wraps,2026-09-01,10,65167.8
+test,2025-11-01,Residential Wraps,2026-10-01,11,60665.4
+test,2025-11-01,Residential Wraps,2026-11-01,12,61015.5
+test,2025-11-01,Roofing Underlayments,2025-12-01,1,19395.0
+test,2025-11-01,Roofing Underlayments,2026-01-01,2,18885.1
+test,2025-11-01,Roofing Underlayments,2026-02-01,3,19129.3
+test,2025-11-01,Roofing Underlayments,2026-03-01,4,18727.2
+test,2025-11-01,Roofing Underlayments,2026-04-01,5,20902.6
+test,2025-11-01,Roofing Underlayments,2026-05-01,6,22057.9
+test,2025-11-01,Roofing Underlayments,2026-06-01,7,23588.9
+test,2025-11-01,Roofing Underlayments,2026-07-01,8,23869.0
+test,2025-11-01,Roofing Underlayments,2026-08-01,9,22909.3
+test,2025-11-01,Roofing Underlayments,2026-09-01,10,22445.3
+test,2025-11-01,Roofing Underlayments,2026-10-01,11,21312.6
+test,2025-11-01,Roofing Underlayments,2026-11-01,12,21039.8
+test,2025-11-01,Seam Tapes,2025-12-01,1,76483.8
+test,2025-11-01,Seam Tapes,2026-01-01,2,71992.5
+test,2025-11-01,Seam Tapes,2026-02-01,3,71669.9
+test,2025-11-01,Seam Tapes,2026-03-01,4,75193.4
+test,2025-11-01,Seam Tapes,2026-04-01,5,79581.4
+test,2025-11-01,Seam Tapes,2026-05-01,6,84428.2
+test,2025-11-01,Seam Tapes,2026-06-01,7,91311.1
+test,2025-11-01,Seam Tapes,2026-07-01,8,93890.9
+test,2025-11-01,Seam Tapes,2026-08-01,9,89790.9
+test,2025-11-01,Seam Tapes,2026-09-01,10,89855.7
+test,2025-11-01,Seam Tapes,2026-10-01,11,84145.1
+test,2025-11-01,Seam Tapes,2026-11-01,12,84217.7
+test,2025-11-01,Straight Flashing,2025-12-01,1,45066.2
+test,2025-11-01,Straight Flashing,2026-01-01,2,42645.4
+test,2025-11-01,Straight Flashing,2026-02-01,3,41796.8
+test,2025-11-01,Straight Flashing,2026-03-01,4,42981.0
+test,2025-11-01,Straight Flashing,2026-04-01,5,48811.5
+test,2025-11-01,Straight Flashing,2026-05-01,6,52109.7
+test,2025-11-01,Straight Flashing,2026-06-01,7,55477.1
+test,2025-11-01,Straight Flashing,2026-07-01,8,55518.2
+test,2025-11-01,Straight Flashing,2026-08-01,9,52924.4
+test,2025-11-01,Straight Flashing,2026-09-01,10,51875.8
+test,2025-11-01,Straight Flashing,2026-10-01,11,47063.7
+test,2025-11-01,Straight Flashing,2026-11-01,12,48800.1
+future,2026-11-01,Commercial Wraps,2026-12-01,1,14441.1
+future,2026-11-01,Commercial Wraps,2027-01-01,2,14221.0
+future,2026-11-01,Commercial Wraps,2027-02-01,3,13865.9
+future,2026-11-01,Commercial Wraps,2027-03-01,4,14650.0
+future,2026-11-01,Commercial Wraps,2027-04-01,5,14903.3
+future,2026-11-01,Commercial Wraps,2027-05-01,6,15681.7
+future,2026-11-01,Commercial Wraps,2027-06-01,7,16282.5
+future,2026-11-01,Commercial Wraps,2027-07-01,8,16562.6
+future,2026-11-01,Commercial Wraps,2027-08-01,9,16100.9
+future,2026-11-01,Commercial Wraps,2027-09-01,10,15972.2
+future,2026-11-01,Commercial Wraps,2027-10-01,11,15326.9
+future,2026-11-01,Commercial Wraps,2027-11-01,12,15149.6
+future,2026-11-01,Flexible Flashing,2026-12-01,1,23725.9
+future,2026-11-01,Flexible Flashing,2027-01-01,2,22841.9
+future,2026-11-01,Flexible Flashing,2027-02-01,3,22790.5
+future,2026-11-01,Flexible Flashing,2027-03-01,4,23040.3
+future,2026-11-01,Flexible Flashing,2027-04-01,5,26034.8
+future,2026-11-01,Flexible Flashing,2027-05-01,6,27900.0
+future,2026-11-01,Flexible Flashing,2027-06-01,7,29004.9
+future,2026-11-01,Flexible Flashing,2027-07-01,8,29331.6
+future,2026-11-01,Flexible Flashing,2027-08-01,9,28374.6
+future,2026-11-01,Flexible Flashing,2027-09-01,10,27766.0
+future,2026-11-01,Flexible Flashing,2027-10-01,11,25371.3
+future,2026-11-01,Flexible Flashing,2027-11-01,12,24958.5
+future,2026-11-01,Fluid-Applied & Accessories,2026-12-01,1,29160.7
+future,2026-11-01,Fluid-Applied & Accessories,2027-01-01,2,28998.0
+future,2026-11-01,Fluid-Applied & Accessories,2027-02-01,3,29404.5
+future,2026-11-01,Fluid-Applied & Accessories,2027-03-01,4,29273.6
+future,2026-11-01,Fluid-Applied & Accessories,2027-04-01,5,30977.0
+future,2026-11-01,Fluid-Applied & Accessories,2027-05-01,6,34442.8
+future,2026-11-01,Fluid-Applied & Accessories,2027-06-01,7,35619.7
+future,2026-11-01,Fluid-Applied & Accessories,2027-07-01,8,35503.2
+future,2026-11-01,Fluid-Applied & Accessories,2027-08-01,9,35003.2
+future,2026-11-01,Fluid-Applied & Accessories,2027-09-01,10,32116.7
+future,2026-11-01,Fluid-Applied & Accessories,2027-10-01,11,30686.1
+future,2026-11-01,Fluid-Applied & Accessories,2027-11-01,12,30270.1
+future,2026-11-01,Residential Wraps,2026-12-01,1,50525.1
+future,2026-11-01,Residential Wraps,2027-01-01,2,49941.0
+future,2026-11-01,Residential Wraps,2027-02-01,3,50302.3
+future,2026-11-01,Residential Wraps,2027-03-01,4,49682.6
+future,2026-11-01,Residential Wraps,2027-04-01,5,54820.3
+future,2026-11-01,Residential Wraps,2027-05-01,6,59783.9
+future,2026-11-01,Residential Wraps,2027-06-01,7,63636.0
+future,2026-11-01,Residential Wraps,2027-07-01,8,64639.9
+future,2026-11-01,Residential Wraps,2027-08-01,9,62012.1
+future,2026-11-01,Residential Wraps,2027-09-01,10,60703.6
+future,2026-11-01,Residential Wraps,2027-10-01,11,55458.7
+future,2026-11-01,Residential Wraps,2027-11-01,12,54029.5
+future,2026-11-01,Roofing Underlayments,2026-12-01,1,18231.6
+future,2026-11-01,Roofing Underlayments,2027-01-01,2,17467.7
+future,2026-11-01,Roofing Underlayments,2027-02-01,3,17101.1
+future,2026-11-01,Roofing Underlayments,2027-03-01,4,17673.9
+future,2026-11-01,Roofing Underlayments,2027-04-01,5,19645.3
+future,2026-11-01,Roofing Underlayments,2027-05-01,6,21222.6
+future,2026-11-01,Roofing Underlayments,2027-06-01,7,22214.7
+future,2026-11-01,Roofing Underlayments,2027-07-01,8,22547.4
+future,2026-11-01,Roofing Underlayments,2027-08-01,9,21723.2
+future,2026-11-01,Roofing Underlayments,2027-09-01,10,21331.8
+future,2026-11-01,Roofing Underlayments,2027-10-01,11,19443.8
+future,2026-11-01,Roofing Underlayments,2027-11-01,12,19310.1
+future,2026-11-01,Seam Tapes,2026-12-01,1,76638.9
+future,2026-11-01,Seam Tapes,2027-01-01,2,74942.1
+future,2026-11-01,Seam Tapes,2027-02-01,3,75142.0
+future,2026-11-01,Seam Tapes,2027-03-01,4,78244.2
+future,2026-11-01,Seam Tapes,2027-04-01,5,85297.4
+future,2026-11-01,Seam Tapes,2027-05-01,6,89766.1
+future,2026-11-01,Seam Tapes,2027-06-01,7,93986.4
+future,2026-11-01,Seam Tapes,2027-07-01,8,95270.0
+future,2026-11-01,Seam Tapes,2027-08-01,9,92677.2
+future,2026-11-01,Seam Tapes,2027-09-01,10,90688.3
+future,2026-11-01,Seam Tapes,2027-10-01,11,84236.5
+future,2026-11-01,Seam Tapes,2027-11-01,12,82247.2
+future,2026-11-01,Straight Flashing,2026-12-01,1,40487.2
+future,2026-11-01,Straight Flashing,2027-01-01,2,39300.4
+future,2026-11-01,Straight Flashing,2027-02-01,3,38911.7
+future,2026-11-01,Straight Flashing,2027-03-01,4,39896.0
+future,2026-11-01,Straight Flashing,2027-04-01,5,44507.2
+future,2026-11-01,Straight Flashing,2027-05-01,6,47814.9
+future,2026-11-01,Straight Flashing,2027-06-01,7,50651.4
+future,2026-11-01,Straight Flashing,2027-07-01,8,50939.3
+future,2026-11-01,Straight Flashing,2027-08-01,9,49167.0
+future,2026-11-01,Straight Flashing,2027-09-01,10,48161.3
+future,2026-11-01,Straight Flashing,2027-10-01,11,43980.2
+future,2026-11-01,Straight Flashing,2027-11-01,12,42756.2

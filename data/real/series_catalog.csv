@@ -1,0 +1,21 @@
+series_id,name,source,unit,seasonally_adjusted,release_lag_months,url,last_month,retrieved
+HOUST,"Housing starts, US total",FRED (Federal Reserve Bank of St. Louis),"thousand units, annual rate",True,1,https://fred.stlouisfed.org/series/HOUST,2026-11-01,2026-12-29
+HOUST1F,"Housing starts, single-family",FRED (Federal Reserve Bank of St. Louis),"thousand units, annual rate",True,1,https://fred.stlouisfed.org/series/HOUST1F,2026-11-01,2026-12-29
+PERMIT,"Building permits, US total",FRED (Federal Reserve Bank of St. Louis),"thousand units, annual rate",True,1,https://fred.stlouisfed.org/series/PERMIT,2026-11-01,2026-12-29
+COMPUTSA,"Housing completions, US total",FRED (Federal Reserve Bank of St. Louis),"thousand units, annual rate",True,1,https://fred.stlouisfed.org/series/COMPUTSA,2026-11-01,2026-12-29
+HOUSTNE,"Housing starts, Northeast",FRED (Federal Reserve Bank of St. Louis),"thousand units, annual rate",True,1,https://fred.stlouisfed.org/series/HOUSTNE,2026-11-01,2026-12-29
+HOUSTMW,"Housing starts, Midwest",FRED (Federal Reserve Bank of St. Louis),"thousand units, annual rate",True,1,https://fred.stlouisfed.org/series/HOUSTMW,2026-11-01,2026-12-29
+HOUSTS,"Housing starts, South",FRED (Federal Reserve Bank of St. Louis),"thousand units, annual rate",True,1,https://fred.stlouisfed.org/series/HOUSTS,2026-11-01,2026-12-29
+HOUSTW,"Housing starts, West",FRED (Federal Reserve Bank of St. Louis),"thousand units, annual rate",True,1,https://fred.stlouisfed.org/series/HOUSTW,2026-11-01,2026-12-29
+MORTGAGE30US,30-year fixed mortgage rate (monthly mean),FRED (Federal Reserve Bank of St. Louis),percent,False,0,https://fred.stlouisfed.org/series/MORTGAGE30US,2026-12-01,2026-12-29
+WPU066,PPI: plastic resins and materials,US Bureau of Labor Statistics,index 1982=100,False,1,https://data.bls.gov/timeseries/WPU066,2026-11-01,2026-12-29
+WPU0721,PPI: plastic construction products,US Bureau of Labor Statistics,index,False,1,https://data.bls.gov/timeseries/WPU0721,2026-11-01,2026-12-29
+WPU0722,PPI: unsupported plastic film and sheet,US Bureau of Labor Statistics,index,False,1,https://data.bls.gov/timeseries/WPU0722,2026-11-01,2026-12-29
+WPU1361,PPI: prepared asphalt roofing and siding,US Bureau of Labor Statistics,index,False,1,https://data.bls.gov/timeseries/WPU1361,2026-11-01,2026-12-29
+WPUSI012011,PPI: construction materials,US Bureau of Labor Statistics,index 1982=100,False,1,https://data.bls.gov/timeseries/WPUSI012011,2026-11-01,2026-12-29
+WPU3012,PPI: truck transportation of freight,US Bureau of Labor Statistics,index,False,1,https://data.bls.gov/timeseries/WPU3012,2026-11-01,2026-12-29
+C30_PRIVATE,"Construction spending, private total","US Census Bureau, Value of Construction Put in Place","million USD, annual rate",True,2,https://www.census.gov/construction/c30/xls/privsatime.xlsx,2026-10-01,2026-12-29
+C30_RES,"Construction spending, private residential","US Census Bureau, Value of Construction Put in Place","million USD, annual rate",True,2,https://www.census.gov/construction/c30/xls/privsatime.xlsx,2026-10-01,2026-12-29
+C30_SF,"Construction spending, new single-family","US Census Bureau, Value of Construction Put in Place","million USD, annual rate",True,2,https://www.census.gov/construction/c30/xls/privsatime.xlsx,2026-10-01,2026-12-29
+C30_MF,"Construction spending, new multifamily","US Census Bureau, Value of Construction Put in Place","million USD, annual rate",True,2,https://www.census.gov/construction/c30/xls/privsatime.xlsx,2026-10-01,2026-12-29
+C30_NONRES,"Construction spending, private nonresidential","US Census Bureau, Value of Construction Put in Place","million USD, annual rate",True,2,https://www.census.gov/construction/c30/xls/privsatime.xlsx,2026-10-01,2026-12-29

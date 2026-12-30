@@ -1,0 +1,115 @@
+{
+  "positioning": "For production builders and architects who must meet green-building targets, WeatherIQ EcoShield is a mechanically attached building wrap with recycled content that installs exactly like the wrap crews already know. Unlike switching to a new wall system, it lowers the footprint of the wall without new tools, training or sequence.",
+  "messages": [
+    {"audience": "Production builders", "message": "Meet green-program points without slowing the crew.", "proof": "Same fasteners, tape and flashing as standard wrap; installer trial on 12 homes"},
+    {"audience": "Architects and specifiers", "message": "Documented recycled content and the air, water and vapor data you already specify.", "proof": "Third-party environmental declaration; ASTM E2178, AATCC 127 and ASTM E96 results"},
+    {"audience": "Pro dealers", "message": "A premium wrap that adds margin, not shelf complexity.", "proof": "Two roll sizes only; opening-order program and sample kit"}
+  ],
+  "segments": [
+    {"name": "Green-program production builders", "need": "Points in green-building programs at low cost", "why": "Buys in volume through a few decision makers", "priority": 1, "channel": "Direct Builder"},
+    {"name": "Sustainable custom builders", "need": "A visible sustainability story for home buyers", "why": "Accepts a higher price", "priority": 2, "channel": "Pro Dealer"},
+    {"name": "Architects of multifamily and light commercial", "need": "Product declarations for project documentation", "why": "One specification covers many units", "priority": 2, "channel": "Wholesale Distributor"},
+    {"name": "Public housing and schools", "need": "Recycled content in public tenders", "why": "Slow to enter, stable once specified", "priority": 3, "channel": "Wholesale Distributor"},
+    {"name": "Value-driven builders", "need": "Lowest installed cost", "why": "Not a target: the premium will not be paid", "priority": 0, "channel": "None"}
+  ],
+  "go_to_market": [
+    {"stage": "Pilot", "when": "Q2 2027", "what": "Trial on 12 homes with three builders in the Carolinas and Tennessee", "goal": "Installation time equal to standard wrap"},
+    {"stage": "Focus states", "when": "Q1 2028", "what": "Launch through 12 dealers in six states with high permit activity and thin coverage", "goal": "{rolls_first} rolls in 2028"},
+    {"stage": "Expansion", "when": "Q2 2028 to 2029", "what": "Add states where the 90-day review confirms price and repeat orders", "goal": "{rolls_second} rolls in 2029"},
+    {"stage": "Specification", "when": "2029 onwards", "what": "Architect program for multifamily and light commercial", "goal": "Two thirds of volume specified by name"}
+  ],
+  "pricing": [
+    "List price 16% above HomeWrap 9 ft x 150 ft, below the shelf-price step to drainable wraps.",
+    "No introductory price cut: sample rolls and an opening-order allowance protect the reference price.",
+    "Special discounts limited to 3% and only with an approval code.",
+    "Rebate tied to stocking both roll sizes and completing training, not to volume alone."
+  ],
+  "campaign": [
+    {"tactic": "Jobsite trials", "share": 0.3, "measure": "Repeat order within 90 days"},
+    {"tactic": "Contractor and dealer training", "share": 0.25, "measure": "Trained crews per dealer"},
+    {"tactic": "Digital lead generation", "share": 0.2, "measure": "Cost per qualified lead"},
+    {"tactic": "Architect education", "share": 0.15, "measure": "Specifications written"},
+    {"tactic": "Trade show", "share": 0.1, "measure": "Meetings with target builders"}
+  ],
+  "departments": ["Product Marketing", "R&D", "Manufacturing", "Supply Chain", "Finance", "Pricing", "Sales", "Technical Service", "Legal & Regulatory", "Marketing Communications"],
+  "raci": [
+    {"deliverable": "Market sizing and positioning", "R": ["Product Marketing"], "A": "Product Marketing", "C": ["Sales", "Technical Service"], "I": ["Finance", "R&D"]},
+    {"deliverable": "Product design and lab tests", "R": ["R&D"], "A": "R&D", "C": ["Technical Service", "Manufacturing"], "I": ["Product Marketing"]},
+    {"deliverable": "Business case", "R": ["Finance", "Product Marketing"], "A": "Finance", "C": ["Pricing", "Manufacturing"], "I": ["Sales"]},
+    {"deliverable": "Line conversion", "R": ["Manufacturing"], "A": "Manufacturing", "C": ["R&D", "Supply Chain"], "I": ["Finance", "Product Marketing"]},
+    {"deliverable": "Recycled feedstock supply", "R": ["Supply Chain"], "A": "Supply Chain", "C": ["R&D", "Legal & Regulatory"], "I": ["Finance"]},
+    {"deliverable": "Price list and rebate terms", "R": ["Pricing"], "A": "Product Marketing", "C": ["Finance", "Sales"], "I": ["Supply Chain"]},
+    {"deliverable": "Environmental claims", "R": ["Legal & Regulatory"], "A": "Legal & Regulatory", "C": ["R&D", "Marketing Communications"], "I": ["Sales"]},
+    {"deliverable": "Product data in all systems", "R": ["Product Marketing"], "A": "Product Marketing", "C": ["Technical Service"], "I": ["Sales", "Marketing Communications"]},
+    {"deliverable": "Sales training and playbook", "R": ["Sales", "Technical Service"], "A": "Sales", "C": ["Product Marketing"], "I": ["Marketing Communications"]},
+    {"deliverable": "Launch campaign", "R": ["Marketing Communications"], "A": "Product Marketing", "C": ["Sales"], "I": ["Finance"]}
+  ],
+  "risks": [
+    {"risk": "Dealers do not accept the 16% premium", "likelihood": 3, "impact": 5, "response": "Price test with dealers before Gate 2; the case needs at least a {premium} premium", "owner": "Pricing"},
+    {"risk": "EcoShield replaces HomeWrap instead of competitors", "likelihood": 3, "impact": 4, "response": "Aim at green-program builders only; measure switching in the pilot", "owner": "Product Marketing"},
+    {"risk": "Recycled feedstock is short or varies in quality", "likelihood": 3, "impact": 4, "response": "Qualify two suppliers and keep a formula with virgin resin as backup", "owner": "Supply Chain"},
+    {"risk": "Environmental claim is challenged", "likelihood": 2, "impact": 5, "response": "Third-party declaration and legal review before any claim is printed", "owner": "Legal & Regulatory"},
+    {"risk": "Certification takes longer than planned", "likelihood": 3, "impact": 3, "response": "Start the evaluation right after Gate 2; launch only in states that accept the test reports", "owner": "Technical Service"},
+    {"risk": "New construction falls further", "likelihood": 3, "impact": 3, "response": "Convert the line in two steps; release the second step after {rolls_second} rolls a year", "owner": "Finance"},
+    {"risk": "Line conversion runs over budget", "likelihood": 2, "impact": 3, "response": "Fixed-price contract and 10% contingency", "owner": "Manufacturing"},
+    {"risk": "Product data is wrong or late on portals", "likelihood": 3, "impact": 2, "response": "Load the item master eight weeks before launch and run the product data checks", "owner": "Product Marketing"}
+  ],
+  "gates": [
+    {"task": 5, "name": "Gate 1: concept approval", "decision": "Release $650,000 for prototypes and trials", "criteria": [
+      {"text": "Builders and dealers confirm the need for recycled content", "evidence": "Interview summary: 20 builders, 10 dealers", "owner": "Product Marketing", "result": "Met"},
+      {"text": "Recycled feedstock is feasible at the weight and strength of standard wrap", "evidence": "Feasibility report", "owner": "R&D", "result": "Open"},
+      {"text": "First business case has a positive net present value", "evidence": "Financial model, expected case", "owner": "Finance", "result": "Met"}
+    ]},
+    {"task": 12, "name": "Gate 2: release capital", "decision": "Release $2.6 million for the line conversion", "criteria": [
+      {"text": "Dealers accept a list price premium of at least {premium}", "evidence": "Dealer price test", "owner": "Pricing", "result": "Open"},
+      {"text": "Installation takes no longer than standard wrap on 12 homes", "evidence": "Installer trial", "owner": "Technical Service", "result": "Open"},
+      {"text": "Air, water and vapor results reach the planned data sheet values", "evidence": "Lab report", "owner": "R&D", "result": "Open"},
+      {"text": "Two feedstock suppliers are qualified", "evidence": "Supplier audits", "owner": "Supply Chain", "result": "Open"},
+      {"text": "Less than half of the volume replaces our own wraps", "evidence": "Dealer price test and pilot orders", "owner": "Product Marketing", "result": "Open"},
+      {"text": "Business case stays positive with the measured price, cost and volume", "evidence": "Financial model, updated inputs", "owner": "Finance", "result": "Open"}
+    ]},
+    {"task": 19, "name": "Gate 3: launch readiness", "decision": "Start opening orders and the campaign", "criteria": [
+      {"text": "Three trial runs in a row meet the quality plan", "evidence": "Trial run records", "owner": "Manufacturing", "result": "Open"},
+      {"text": "Code evaluation report is issued", "evidence": "Evaluation report", "owner": "Technical Service", "result": "Open"},
+      {"text": "Every environmental claim is approved", "evidence": "Legal sign-off", "owner": "Legal & Regulatory", "result": "Open"},
+      {"text": "Item master is complete and the product data checks show no open issue", "evidence": "Product data quality page", "owner": "Product Marketing", "result": "Open"},
+      {"text": "Price list, discount limits and rebate terms are approved", "evidence": "Signed price list", "owner": "Pricing", "result": "Open"},
+      {"text": "Opening stock covers ten weeks of planned sales", "evidence": "Stock plan", "owner": "Supply Chain", "result": "Open"}
+    ]},
+    {"task": 26, "name": "90-day review", "decision": "Expand to further states", "criteria": [
+      {"text": "Net price is at most 2% below plan", "evidence": "Sales report", "owner": "Pricing", "result": "Open"},
+      {"text": "At least 40% of first buyers order again within 90 days", "evidence": "Sales report", "owner": "Sales", "result": "Open"},
+      {"text": "At most 30% of the volume comes from our own wraps", "evidence": "Dealer survey", "owner": "Product Marketing", "result": "Open"}
+    ]}
+  ],
+  "tasks": [
+    {"id": 1, "phase": "Discover", "task": "Opportunity brief and market sizing", "dept": "Product Marketing", "start": "2026-10-05", "due": "2026-11-06", "after": [], "progress": 100},
+    {"id": 2, "phase": "Discover", "task": "Interviews with 20 builders and 10 dealers", "dept": "Product Marketing", "start": "2026-10-19", "due": "2026-12-11", "after": [], "progress": 100},
+    {"id": 3, "phase": "Discover", "task": "Competitor and claims scan", "dept": "Product Marketing", "start": "2026-11-09", "due": "2026-12-04", "after": [1], "progress": 100},
+    {"id": 4, "phase": "Discover", "task": "Recycled feedstock feasibility", "dept": "R&D", "start": "2026-11-09", "due": "2027-01-15", "after": [1], "progress": 70},
+    {"id": 5, "phase": "Discover", "task": "Gate 1: concept approval", "dept": "Product Marketing", "start": "2027-01-22", "due": "2027-01-22", "after": [2, 3, 4], "gate": true, "progress": 0},
+    {"id": 6, "phase": "Validate", "task": "Prototype rolls", "dept": "R&D", "start": "2027-01-25", "due": "2027-03-26", "after": [5], "progress": 0},
+    {"id": 7, "phase": "Validate", "task": "Lab tests for air, water and vapor", "dept": "R&D", "start": "2027-03-29", "due": "2027-05-14", "after": [6], "progress": 0},
+    {"id": 8, "phase": "Validate", "task": "Installer trial on 12 homes", "dept": "Technical Service", "start": "2027-04-05", "due": "2027-06-11", "after": [6], "progress": 0},
+    {"id": 9, "phase": "Validate", "task": "Dealer price test", "dept": "Pricing", "start": "2027-03-01", "due": "2027-05-07", "after": [5], "progress": 0},
+    {"id": 10, "phase": "Validate", "task": "Qualify two feedstock suppliers", "dept": "Supply Chain", "start": "2027-02-15", "due": "2027-06-04", "after": [5], "progress": 0},
+    {"id": 11, "phase": "Validate", "task": "Update the business case with trial results", "dept": "Finance", "start": "2027-06-14", "due": "2027-06-23", "after": [7, 8, 9, 10], "progress": 0},
+    {"id": 12, "phase": "Validate", "task": "Gate 2: release capital", "dept": "Finance", "start": "2027-06-25", "due": "2027-06-25", "after": [11], "gate": true, "progress": 0},
+    {"id": 13, "phase": "Build", "task": "Line conversion and trial runs", "dept": "Manufacturing", "start": "2027-06-28", "due": "2027-10-15", "after": [12], "progress": 0},
+    {"id": 14, "phase": "Build", "task": "Third-party code evaluation report", "dept": "Technical Service", "start": "2027-06-28", "due": "2027-11-12", "after": [7, 12], "progress": 0},
+    {"id": 15, "phase": "Build", "task": "Environmental claims review", "dept": "Legal & Regulatory", "start": "2027-07-12", "due": "2027-10-29", "after": [12], "progress": 0},
+    {"id": 16, "phase": "Build", "task": "Packaging and item master set-up", "dept": "Product Marketing", "start": "2027-08-16", "due": "2027-10-08", "after": [12], "progress": 0},
+    {"id": 17, "phase": "Build", "task": "Price list, discount rules and rebate terms", "dept": "Pricing", "start": "2027-09-06", "due": "2027-10-22", "after": [9, 12], "progress": 0},
+    {"id": 18, "phase": "Build", "task": "Forecast and opening stock plan", "dept": "Supply Chain", "start": "2027-10-25", "due": "2027-11-19", "after": [13, 17], "progress": 0},
+    {"id": 19, "phase": "Build", "task": "Gate 3: launch readiness", "dept": "Product Marketing", "start": "2027-12-03", "due": "2027-12-03", "after": [13, 14, 15, 16, 17, 18], "gate": true, "progress": 0},
+    {"id": 20, "phase": "Launch", "task": "Sales training and playbook", "dept": "Sales", "start": "2027-11-08", "due": "2027-12-17", "after": [17], "progress": 0},
+    {"id": 21, "phase": "Launch", "task": "Installation guide and videos", "dept": "Technical Service", "start": "2027-10-18", "due": "2027-12-10", "after": [8], "progress": 0},
+    {"id": 22, "phase": "Launch", "task": "Website and product data on all portals", "dept": "Marketing Communications", "start": "2027-11-15", "due": "2028-01-07", "after": [15, 16], "progress": 0},
+    {"id": 23, "phase": "Launch", "task": "Opening orders in six focus states", "dept": "Sales", "start": "2027-12-06", "due": "2028-01-28", "after": [19], "progress": 0},
+    {"id": 24, "phase": "Launch", "task": "Launch campaign and trade show", "dept": "Marketing Communications", "start": "2028-01-10", "due": "2028-02-25", "after": [19, 22], "progress": 0},
+    {"id": 25, "phase": "Launch", "task": "First sales", "dept": "Sales", "start": "2028-02-01", "due": "2028-02-01", "after": [23], "gate": true, "progress": 0},
+    {"id": 26, "phase": "Scale", "task": "90-day review of price, volume and switching", "dept": "Product Marketing", "start": "2028-05-01", "due": "2028-05-19", "after": [25], "progress": 0},
+    {"id": 27, "phase": "Scale", "task": "Expand to further states", "dept": "Sales", "start": "2028-05-22", "due": "2028-09-29", "after": [26], "progress": 0},
+    {"id": 28, "phase": "Scale", "task": "One-year review against the business case", "dept": "Finance", "start": "2029-02-05", "due": "2029-02-23", "after": [25], "progress": 0}
+  ]
+}

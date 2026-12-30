@@ -1,0 +1,51 @@
+sku_id,sku_code,product_name,product_line,family_id,unit,width_in,length_ft,coverage_sqft
+1,HW-036-100,Tyvek HomeWrap 3 ft x 100 ft,Tyvek HomeWrap,4,roll,36,100,300
+2,HW-036-165,Tyvek HomeWrap 3 ft x 165 ft,Tyvek HomeWrap,4,roll,36,165,495
+3,HW-060-200,Tyvek HomeWrap 5 ft x 200 ft,Tyvek HomeWrap,4,roll,60,200,1000
+4,HW-108-100,Tyvek HomeWrap 9 ft x 100 ft,Tyvek HomeWrap,4,roll,108,100,900
+5,HW-108-150,Tyvek HomeWrap 9 ft x 150 ft,Tyvek HomeWrap,4,roll,108,150,1350
+6,HW-120-100,Tyvek HomeWrap 10 ft x 100 ft,Tyvek HomeWrap,4,roll,120,100,1000
+7,HW-120-150,Tyvek HomeWrap 10 ft x 150 ft,Tyvek HomeWrap,4,roll,120,150,1500
+8,DW-108-125,Tyvek DrainWrap 9 ft x 125 ft,Tyvek DrainWrap,4,roll,108,125,1125
+9,DW-120-125,Tyvek DrainWrap 10 ft x 125 ft,Tyvek DrainWrap,4,roll,120,125,1250
+10,SW-060-200,Tyvek StuccoWrap 5 ft x 200 ft,Tyvek StuccoWrap,4,roll,60,200,1000
+11,TW-108-100,Tyvek ThermaWrap LE 9 ft x 100 ft,Tyvek ThermaWrap LE,4,roll,108,100,900
+12,WM-108-100,Weathermate Plus 9 ft x 100 ft,Weathermate Plus,4,roll,108,100,900
+13,WM-108-150,Weathermate Plus 9 ft x 150 ft,Weathermate Plus,4,roll,108,150,1350
+14,WM-120-150,Weathermate Plus 10 ft x 150 ft,Weathermate Plus,4,roll,120,150,1500
+15,CW-060-200,Tyvek CommercialWrap 5 ft x 200 ft,Tyvek CommercialWrap,1,roll,60,200,1000
+16,CW-120-125,Tyvek CommercialWrap 10 ft x 125 ft,Tyvek CommercialWrap,1,roll,120,125,1250
+17,CD-060-200,Tyvek CommercialWrap D 5 ft x 200 ft,Tyvek CommercialWrap D,1,roll,60,200,1000
+18,CD-120-125,Tyvek CommercialWrap D 10 ft x 125 ft,Tyvek CommercialWrap D,1,roll,120,125,1250
+19,SF-004-150,StraightFlash 4 in x 150 ft,StraightFlash,7,roll,4,150,50
+20,SF-009-125,StraightFlash 9 in x 125 ft,StraightFlash,7,roll,9,125,93.75
+21,FT-004-075,Flashing Tape 4 in x 75 ft,DuPont Flashing Tape,7,roll,4,75,25
+22,FT-006-075,Flashing Tape 6 in x 75 ft,DuPont Flashing Tape,7,roll,6,75,37.5
+23,FT-009-075,Flashing Tape 9 in x 75 ft,DuPont Flashing Tape,7,roll,9,75,56.25
+24,FT-012-075,Flashing Tape 12 in x 75 ft,DuPont Flashing Tape,7,roll,12,75,75
+25,MT-004-075,MultiTemp Flashing 4 in x 75 ft,MultiTemp Flashing,7,roll,4,75,25
+26,MT-006-075,MultiTemp Flashing 6 in x 75 ft,MultiTemp Flashing,7,roll,6,75,37.5
+27,MT-009-075,MultiTemp Flashing 9 in x 75 ft,MultiTemp Flashing,7,roll,9,75,56.25
+28,DG-009-075,DuraGard WD Flashing Tape 9 in x 75 ft,DuraGard WD,7,roll,9,75,56.25
+29,DG-012-075,DuraGard WD Flashing Tape 12 in x 75 ft,DuraGard WD,7,roll,12,75,75
+30,DC-012-075,DuraGard CM Transition Flashing 12 in x 75 ft,DuraGard CM,7,roll,12,75,75
+31,DC-018-075,DuraGard CM Transition Flashing 18 in x 75 ft,DuraGard CM,7,roll,18,75,112.5
+32,FW-006-075,FlexWrap 6 in x 75 ft,FlexWrap,2,roll,6,75,37.5
+33,FW-009-075,FlexWrap 9 in x 75 ft,FlexWrap,2,roll,9,75,56.25
+34,FE-275-015,FlexWrap EZ 2.75 in x 15 ft,FlexWrap EZ,2,roll,2.75,15,3.44
+35,TT-188-164,Tyvek Tape 1.88 in x 54.6 yd,Tyvek Tape,6,roll,1.88,163.8,25.66
+36,TT-200-164,Tyvek Tape 2.0 in x 54.6 yd,Tyvek Tape,6,roll,2,163.8,27.3
+37,TT-282-164,Tyvek Tape 2.82 in x 54.6 yd,Tyvek Tape,6,roll,2.82,163.8,38.49
+38,WT-188-165,Weathermate Construction Tape 1.88 in x 165 ft,Weathermate Construction Tape,6,roll,1.88,165,25.85
+39,ST-375-165,Styrofoam Brand Tape 3.75 in x 165 ft,Styrofoam Brand Tape,6,roll,3.75,165,51.56
+40,RP-120-250,Tyvek Protec 120 48 in x 250 ft,Tyvek Protec,5,roll,48,250,1000
+41,RP-160-250,Tyvek Protec 160 48 in x 250 ft,Tyvek Protec,5,roll,48,250,1000
+42,RP-200-250,Tyvek Protec 200 48 in x 250 ft,Tyvek Protec,5,roll,48,250,1000
+43,RU-036-067,Tyvek Protec PSU 36 in x 67 ft,Tyvek Protec PSU,5,roll,36,67,201
+44,RR-042-286,Tyvek Roof Protector 42 in x 286 ft,Tyvek Roof Protector,5,roll,42,286,1001
+45,FA-PAIL-05,Tyvek Fluid Applied WB+ 5 gal pail,Tyvek Fluid Applied,3,pail,,,220
+46,FJ-CART-28,Tyvek Fluid Applied Flashing & Joint Compound+ 28 oz,Tyvek Fluid Applied,3,cartridge,,,12
+47,FJ-PAIL-35,Tyvek Fluid Applied Flashing & Joint Compound+ 3.5 gal,Tyvek Fluid Applied,3,pail,,,154
+48,IW-009-300,Tyvek IntegrationWrap 9 in x 300 ft,Tyvek IntegrationWrap,3,roll,9,300,225
+49,LA-SAUS-20,LiquidArmor LT Flashing & Sealant 20 oz,LiquidArmor,3,sausage,,,9
+50,LQ-PAIL-05,LiquidArmor QS Flashing & Sealant 5 gal,LiquidArmor,3,pail,,,200

@@ -1,0 +1,107 @@
+/// Recommended list price changes. The effects are estimates for one year.
+table 'Price Actions'
+	lineageTag: 9bff3bae-5ad2-5894-8d2d-d71ac94d8b26
+
+	column sku_id
+		dataType: int64
+		isHidden
+		lineageTag: 9564587c-2aee-54bd-ac31-78740735040f
+		summarizeBy: none
+		sourceColumn: sku_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Decision
+		dataType: string
+		lineageTag: e7ca9edd-1f02-5b3d-9878-afec60d84f25
+		summarizeBy: none
+		sourceColumn: Decision
+
+		annotation SummarizationSetBy = Automatic
+
+	column Reason
+		dataType: string
+		lineageTag: 4416cb0f-104f-58ce-b118-b394758b5255
+		summarizeBy: none
+		sourceColumn: Reason
+
+		annotation SummarizationSetBy = Automatic
+
+	column list_price
+		dataType: double
+		isHidden
+		lineageTag: dcc590c4-7eb2-548f-8e86-f07e804095bc
+		summarizeBy: none
+		sourceColumn: list_price
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_change
+		dataType: double
+		isHidden
+		lineageTag: 9cfff077-e7ad-5eee-b6c9-5c3967f6d3b9
+		summarizeBy: none
+		sourceColumn: price_change
+
+		annotation SummarizationSetBy = Automatic
+
+	column new_price
+		dataType: double
+		isHidden
+		lineageTag: b6e92d0e-76a4-5cea-8afb-ec1163878bbf
+		summarizeBy: none
+		sourceColumn: new_price
+
+		annotation SummarizationSetBy = Automatic
+
+	column sales_effect
+		dataType: double
+		isHidden
+		lineageTag: 488b8eb3-a1d3-5382-893b-ea8dc25d6d27
+		summarizeBy: none
+		sourceColumn: sales_effect
+
+		annotation SummarizationSetBy = Automatic
+
+	column contribution_effect
+		dataType: double
+		isHidden
+		lineageTag: e64849ed-fd0b-567b-8265-e68a3cc0c2dd
+		summarizeBy: none
+		sourceColumn: contribution_effect
+
+		annotation SummarizationSetBy = Automatic
+
+	column effect_low
+		dataType: double
+		isHidden
+		lineageTag: 4e670102-13cd-5f42-bd3b-8a6fef97967a
+		summarizeBy: none
+		sourceColumn: effect_low
+
+		annotation SummarizationSetBy = Automatic
+
+	column effect_high
+		dataType: double
+		isHidden
+		lineageTag: d39745be-9e74-572c-8c39-b908c6023dfd
+		summarizeBy: none
+		sourceColumn: effect_high
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Price Actions' = m
+		mode: import
+		source =
+				// Recommended list price changes. The effects are estimates for one year.
+				let
+				    Source = ReadCsv("price_actions.csv", {
+				        {"sku_id", Int64.Type}, {"decision", type text}, {"reason", type text}, {"list_price", type number}, {"price_change", Percentage.Type},
+				        {"new_price", type number}, {"sales_effect", type number}, {"contribution_effect", type number},
+				        {"effect_low", type number}, {"effect_high", type number}
+				    }),
+				    Renamed = Table.RenameColumns(Source, {{"decision", "Decision"}, {"reason", "Reason"}})
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table

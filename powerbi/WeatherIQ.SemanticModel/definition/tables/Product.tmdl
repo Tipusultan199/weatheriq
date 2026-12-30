@@ -1,0 +1,99 @@
+/// 50 products. Names and sizes come from public DuPont product pages.
+table Product
+	lineageTag: 742cb5ae-2955-5e94-b717-af4935f96e48
+
+	column sku_id
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: f692d2d0-3627-51d1-856c-9c2061abd16f
+		summarizeBy: none
+		sourceColumn: sku_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column SKU
+		dataType: string
+		lineageTag: 6ace6656-6b85-56f1-b5d5-1823a8947435
+		summarizeBy: none
+		sourceColumn: SKU
+
+		annotation SummarizationSetBy = Automatic
+
+	column Product
+		dataType: string
+		lineageTag: 22643f7a-4a79-5188-8b89-badd4d33469c
+		summarizeBy: none
+		sourceColumn: Product
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Line'
+		dataType: string
+		lineageTag: 7e979ae1-1539-5b88-8c48-2ccc8a4a19cf
+		summarizeBy: none
+		sourceColumn: Product Line
+
+		annotation SummarizationSetBy = Automatic
+
+	column family_id
+		dataType: int64
+		isHidden
+		lineageTag: 8fc9eb65-61c3-5af8-95e8-50f23afa7c19
+		summarizeBy: none
+		sourceColumn: family_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Unit
+		dataType: string
+		lineageTag: a8653de3-9205-5d75-afe4-3f4b2055bd0e
+		summarizeBy: none
+		sourceColumn: Unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Width (in)'
+		dataType: double
+		formatString: #,0.##
+		lineageTag: 5b3cec61-8c9f-52b2-910e-d0624891e93a
+		summarizeBy: none
+		sourceColumn: Width (in)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Length (ft)'
+		dataType: double
+		formatString: #,0.##
+		lineageTag: 5fce7c61-b970-5e3a-8f40-2f95bf368755
+		summarizeBy: none
+		sourceColumn: Length (ft)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Coverage (sq ft)'
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 939f447a-6b9c-5ecf-b792-b84f8e904347
+		summarizeBy: none
+		sourceColumn: Coverage (sq ft)
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Product = m
+		mode: import
+		source =
+				// 50 products. Names and sizes come from public DuPont product pages.
+				let
+				    Source = ReadCsv("products.csv", {
+				        {"sku_id", Int64.Type}, {"sku_code", type text}, {"product_name", type text}, {"product_line", type text}, {"family_id", Int64.Type},
+				        {"unit", type text}, {"width_in", type number}, {"length_ft", type number}, {"coverage_sqft", type number}
+				    }),
+				    Renamed = Table.RenameColumns(Source, {
+				        {"sku_code", "SKU"}, {"product_name", "Product"}, {"product_line", "Product Line"}, {"unit", "Unit"},
+				        {"width_in", "Width (in)"}, {"length_ft", "Length (ft)"}, {"coverage_sqft", "Coverage (sq ft)"}
+				    })
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table

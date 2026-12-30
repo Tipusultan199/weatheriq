@@ -1,0 +1,126 @@
+/// Calendar from the first year with sales to the end of the year after the last month with sales.
+/// Period is relative to that last month, so the report needs no change when new data arrives.
+table Date
+	lineageTag: 045d44cc-23de-5c31-bdbb-7bf954ca4431
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: Short Date
+		lineageTag: 9f31394b-ad94-564f-b264-e57d735bb3e2
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Month
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 0aa48976-158a-5591-8ede-b34ca4bc2707
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Year Month'
+		dataType: string
+		lineageTag: b4899045-f10e-5310-abc0-af487508a7de
+		summarizeBy: none
+		sourceColumn: Year Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: string
+		lineageTag: cd588404-f451-5c09-9fcb-2db1707139fb
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: string
+		lineageTag: 1b796bcd-3a60-5047-bf25-149793ba974f
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Months Ago'
+		dataType: int64
+		isHidden
+		lineageTag: c531954e-0945-5410-95fb-1bcdcf41a7df
+		summarizeBy: none
+		sourceColumn: Months Ago
+
+		annotation SummarizationSetBy = Automatic
+
+	column Period
+		dataType: string
+		lineageTag: 1832f917-d8b7-5951-a51b-34f124868cf1
+		summarizeBy: none
+		sourceColumn: Period
+		sortByColumn: 'Period Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Period Order'
+		dataType: int64
+		isHidden
+		lineageTag: b8b182f0-f6d8-55ac-b492-dfe88255b20d
+		summarizeBy: none
+		sourceColumn: Period Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Has Sales'
+		dataType: boolean
+		isHidden
+		lineageTag: 14075d52-c49d-5dd9-ba61-437c7841a532
+		summarizeBy: none
+		sourceColumn: Has Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Date = m
+		mode: import
+		source =
+				// Calendar from the first year with sales to the end of the year after the last month with sales.
+				// Period is relative to that last month, so the report needs no change when new data arrives.
+				let
+				    FirstMonth = List.Min(Sales[month]),
+				    LastMonth = List.Max(Sales[month]),
+				    Start = #date(Date.Year(FirstMonth), 1, 1),
+				    End = #date(Date.Year(LastMonth) + 1, 12, 31),
+				    Days = List.Dates(Start, Duration.Days(End - Start) + 1, #duration(1, 0, 0, 0)),
+				    Dates = Table.FromColumns({Days}, type table [Date = date]),
+				    Month = Table.AddColumn(Dates, "Month", each Date.StartOfMonth([Date]), type date),
+				    YearMonth = Table.AddColumn(Month, "Year Month", each Date.ToText([Date], "yyyy-MM"), type text),
+				    Quarter = Table.AddColumn(YearMonth, "Quarter", each Text.From(Date.Year([Date])) & " Q" & Text.From(Date.QuarterOfYear([Date])), type text),
+				    Year = Table.AddColumn(Quarter, "Year", each Text.From(Date.Year([Date])), type text),
+				    MonthsAgo = Table.AddColumn(
+				        Year, "Months Ago", each 12 * (Date.Year(LastMonth) - Date.Year([Date])) + Date.Month(LastMonth) - Date.Month([Date]), Int64.Type
+				    ),
+				    Period = Table.AddColumn(
+				        MonthsAgo, "Period",
+				        each
+				            if [Months Ago] < -12 then "Later"
+				            else if [Months Ago] < 0 then "Next 12 months"
+				            else if [Months Ago] < 12 then "Last 12 months"
+				            else if [Months Ago] < 24 then "Prior 12 months"
+				            else "Earlier",
+				        type text
+				    ),
+				    PeriodOrder = Table.AddColumn(
+				        Period, "Period Order", each List.PositionOf({"Last 12 months", "Prior 12 months", "Earlier", "Next 12 months", "Later"}, [Period]), Int64.Type
+				    ),
+				    HasSales = Table.AddColumn(PeriodOrder, "Has Sales", each [Months Ago] >= 0, type logical)
+				in
+				    HasSales
+
+	annotation PBI_ResultType = Table

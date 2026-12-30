@@ -1,0 +1,33 @@
+/// US Census regions.
+table Region
+	lineageTag: 7eff55c2-38da-5232-9476-28ee5a592e9b
+
+	column region_id
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: 44f65e89-3e25-5d59-a376-6bb2ff8a3162
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: c472e197-185d-5bf2-8eb5-073ca1d1afda
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Region = m
+		mode: import
+		source =
+				// US Census regions.
+				let
+				    Source = ReadCsv("regions.csv", {{"region_id", Int64.Type}, {"region", type text}}),
+				    Renamed = Table.RenameColumns(Source, {{"region", "Region"}})
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table

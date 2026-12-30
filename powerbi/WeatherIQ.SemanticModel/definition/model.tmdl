@@ -1,0 +1,30 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder", "ReadCsv", "Key Figures", "Date", "Family", "Product", "Region", "Channel", "State", "Partner", "Sales", "Budget", "Rebate Statements", "Price Actions", "Forecast", "Forecast Total", "Price Change", "Waterfall Step", "Bridge Step"]
+
+ref table 'Key Figures'
+ref table Date
+ref table Family
+ref table Product
+ref table Region
+ref table Channel
+ref table State
+ref table Partner
+ref table Sales
+ref table Budget
+ref table 'Rebate Statements'
+ref table 'Price Actions'
+ref table Forecast
+ref table 'Forecast Total'
+ref table 'Price Change'
+ref table 'Waterfall Step'
+ref table 'Bridge Step'

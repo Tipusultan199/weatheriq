@@ -1,0 +1,51 @@
+state,state_name,region,division,population,population_2020,population_year,precip_normal_in
+AL,Alabama,South,East South Central,5214862,5025404,2026,55.2
+AK,Alaska,West,Pacific,734384,733386,2026,
+AZ,Arizona,West,Mountain,7641705,7158114,2026,12.6
+AR,Arkansas,South,West South Central,3124088,3011525,2026,49.6
+CA,California,West,Pacific,39190157,39555659,2026,22.4
+CO,Colorado,West,Mountain,6015054,5775335,2026,18.1
+CT,Connecticut,Northeast,New England,3686500,3607721,2026,46.9
+DE,Delaware,South,South Atlantic,1069295,989947,2026,43.4
+FL,Florida,South,South Atlantic,23663798,21538214,2026,53.6
+GA,Georgia,South,South Atlantic,11355196,10713744,2026,50.1
+HI,Hawaii,West,Pacific,1429505,1455263,2026,
+ID,Idaho,West,Mountain,2057203,1839106,2026,23.9
+IL,Illinois,Midwest,East North Central,12662091,12821731,2026,37.5
+IN,Indiana,Midwest,East North Central,6992737,6786577,2026,39.7
+IA,Iowa,Midwest,West North Central,3242990,3190565,2026,32.1
+KS,Kansas,Midwest,West North Central,2979590,2937862,2026,27.1
+KY,Kentucky,South,East South Central,4614998,4506305,2026,46.9
+LA,Louisiana,South,West South Central,4606282,4657884,2026,56.9
+ME,Maine,Northeast,New England,1414313,1363214,2026,42.0
+MD,Maryland,South,South Atlantic,6259376,6181628,2026,42.6
+MA,Massachusetts,Northeast,New England,7140516,7033138,2026,44.6
+MI,Michigan,Midwest,East North Central,10126665,10079360,2026,31.1
+MN,Minnesota,Midwest,West North Central,5844822,5706758,2026,26.0
+MS,Mississippi,South,East South Central,2948251,2961278,2026,55.5
+MO,Missouri,Midwest,West North Central,6278680,6154909,2026,40.5
+MT,Montana,West,Mountain,1149584,1084215,2026,18.6
+NE,Nebraska,Midwest,West North Central,2018881,1961976,2026,22.6
+NV,Nevada,West,Mountain,3291983,3105596,2026,10.3
+NH,New Hampshire,Northeast,New England,1419137,1377541,2026,43.4
+NJ,New Jersey,Northeast,Middle Atlantic,9543179,9289011,2026,45.0
+NM,New Mexico,West,Mountain,2113038,2117494,2026,14.0
+NY,New York,Northeast,Middle Atlantic,19900119,20203765,2026,40.3
+NC,North Carolina,South,South Atlantic,11290301,10441459,2026,49.3
+ND,North Dakota,Midwest,West North Central,801444,779093,2026,17.3
+OH,Ohio,Midwest,East North Central,11901242,11799455,2026,38.3
+OK,Oklahoma,South,West South Central,4133747,3959364,2026,33.8
+OR,Oregon,West,Pacific,4266309,4237256,2026,32.2
+PA,Pennsylvania,Northeast,Middle Atlantic,13048688,13002876,2026,42.0
+RI,Rhode Island,Northeast,New England,1116098,1097363,2026,45.1
+SC,South Carolina,South,South Atlantic,5636904,5118257,2026,47.9
+SD,South Dakota,Midwest,West North Central,941493,886657,2026,19.1
+TN,Tennessee,South,East South Central,7357735,6912313,2026,51.6
+TX,Texas,South,West South Central,31931417,29149489,2026,27.1
+UT,Utah,West,Mountain,3565806,3271620,2026,13.6
+VT,Vermont,Northeast,New England,641312,643068,2026,41.7
+VA,Virginia,South,South Atlantic,8889959,8631408,2026,42.9
+WA,Washington,West,Pacific,8023225,7707554,2026,42.0
+WV,West Virginia,South,South Atlantic,1762869,1793749,2026,44.7
+WI,Wisconsin,Midwest,East North Central,5977333,5894215,2026,31.3
+WY,Wyoming,West,Mountain,589138,576859,2026,15.9

@@ -1,0 +1,36 @@
+/// Steps from last year's to this year's gross profit, in the order of the chart.
+table 'Bridge Step'
+	lineageTag: eec60e7e-67bd-53a2-b044-432a60057355
+
+	column 'Bridge Step'
+		dataType: string
+		lineageTag: 0af8a567-7b39-5185-8f2d-45329c401557
+		summarizeBy: none
+		sourceColumn: Bridge Step
+		sortByColumn: 'Step Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Step Order'
+		dataType: int64
+		isHidden
+		lineageTag: beeeb075-29c1-5d8d-8541-029894b3c240
+		summarizeBy: none
+		sourceColumn: Step Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Bridge Step' = m
+		mode: import
+		source =
+				// Steps from last year's to this year's gross profit, in the order of the chart.
+				let
+				    Steps = {
+				        "Last year", "Volume", "Mix", "List price", "Standard discounts", "Special discounts", "Rebates and cash discounts", "Returns",
+				        "Material cost", "Conversion and overhead"
+				    },
+				    Source = Table.FromColumns({Steps, {1..List.Count(Steps)}}, type table [Bridge Step = text, Step Order = Int64.Type])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

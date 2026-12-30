@@ -1,0 +1,143 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "overview-changes",
+  "position": {
+    "x": 24,
+    "y": 180,
+    "width": 1232,
+    "height": 76,
+    "z": 600,
+    "tabOrder": 600
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Net Sales vs Last Year"
+                }
+              },
+              "queryRef": "Key Figures.Net Sales vs Last Year",
+              "nativeQueryRef": "Net Sales vs Last Year",
+              "displayName": "Net sales vs. last year"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Gross Profit vs Last Year"
+                }
+              },
+              "queryRef": "Key Figures.Gross Profit vs Last Year",
+              "nativeQueryRef": "Gross Profit vs Last Year",
+              "displayName": "Gross profit vs. last year"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Gross Margin Change"
+                }
+              },
+              "queryRef": "Key Figures.Gross Margin Change",
+              "nativeQueryRef": "Gross Margin Change",
+              "displayName": "Gross margin vs. last year"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Net Sales vs Budget"
+                }
+              },
+              "queryRef": "Key Figures.Net Sales vs Budget",
+              "nativeQueryRef": "Net Sales vs Budget",
+              "displayName": "Net sales vs. budget"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Figures"
+                    }
+                  },
+                  "Property": "Gross Profit vs Budget"
+                }
+              },
+              "queryRef": "Key Figures.Gross Profit vs Budget",
+              "nativeQueryRef": "Gross Profit vs Budget",
+              "displayName": "Gross profit vs. budget"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "layout": [
+        {
+          "properties": {
+            "orientation": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "columnCount": {
+              "expr": {
+                "Literal": {
+                  "Value": "5L"
+                }
+              }
+            },
+            "cellPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "8L"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Key figures: Net sales vs. last year, Gross profit vs. last year, Gross margin vs. last year, Net sales vs. budget, Gross profit vs. budget'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

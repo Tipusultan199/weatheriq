@@ -1,0 +1,6 @@
+channel_id,channel_name,description,special_limit
+1,Pro Dealer,Lumberyards and building material dealers,0.05
+2,Wholesale Distributor,Two-step distribution to installers and small dealers,0.05
+3,Home Center,National and regional retail accounts,0.02
+4,Direct Builder,"Production builders and commercial contractors, shipped direct",0.06
+5,E-commerce,Online resellers and marketplaces,0.03

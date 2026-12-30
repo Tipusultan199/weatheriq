@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weatheriq"
+version = "1.0.0"
+description = "Product marketing, pricing and commercial intelligence for weatherization products. Real market data, synthetic sales."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Tipu Sultan" }]
+dependencies = [
+  "fastapi>=0.115",
+  "lxml>=5",
+  "numpy>=2.0",
+  "pandas>=2.2",
+  "pg8000>=1.31",
+  "pyarrow>=17",
+  "pydantic>=2.9",
+  "python-pptx>=1.0.2",
+  "reportlab>=4.2",
+  "statsmodels>=0.14.4",
+  "uvicorn>=0.30",
+  "xlsxwriter>=3.2",
+]
+
+[project.optional-dependencies]
+forecast = ["prophet>=1.1.6", "xgboost>=2.1"]
+assistant = ["anthropic>=2.5,<3"]
+notebooks = ["ipykernel>=6.29", "matplotlib>=3.9", "nbclient>=0.10", "nbformat>=5.10", "scikit-learn>=1.5"]
+dev = ["httpx2>=2", "jsonschema>=4.17,<4.18", "openpyxl>=3.1", "playwright>=1.48", "pypdf>=5", "pytest>=8", "ruff==0.17.7"]
+
+[project.urls]
+Repository = "https://github.com/Tipusultan199/weatheriq"
+
+[tool.setuptools.packages.find]
+where = ["backend"]
+
+[tool.setuptools.package-data]
+weatheriq = ["**/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["backend"]
+addopts = "-q"
+
+[tool.ruff]
+src = ["backend", "."]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905", "E501", "E731", "E741"]
+
+[tool.ruff.lint.isort]
+combine-as-imports = true

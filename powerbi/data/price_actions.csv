@@ -1,0 +1,51 @@
+sku_id,decision,reason,list_price,price_change,new_price,sales_effect,contribution_effect,effect_low,effect_high
+1,Hold,Public shelf price is already 53% above other brands.,45.67,0,45.67,0,0,0,0
+2,Hold,Public shelf price is already 53% above other brands.,75.05,0,75.05,0,0,0,0
+3,Hold,Public shelf price is already 53% above other brands.,151.41,0,151.41,0,0,0,0
+4,Hold,Public shelf price is already 53% above other brands.,123.78,0,123.78,0,0,0,0
+5,Hold,Public shelf price is already 53% above other brands.,182.26,0,182.25,0,0,0,0
+6,Hold,Public shelf price is already 53% above other brands.,168.08,0,168.08,0,0,0,0
+7,Hold,Public shelf price is already 53% above other brands.,221.18,0,221.18,0,0,0,0
+8,Hold,Price-sensitive (elasticity -1.33); a rise would cost sales. Work on cost and discounts instead.,243.48,0,243.48,0,0,0,0
+9,Hold,Price-sensitive (elasticity -1.33); a rise would cost sales. Work on cost and discounts instead.,250.31,0,250.31,0,0,0,0
+10,Catch up,"Price-sensitive (elasticity -1.33), but the price has lagged its family by 6.9%.",184.77,0.02,188.47,-17659.38,31584.36,21345.61,33209.5
+11,Hold,Price-sensitive (elasticity -1.33); a rise would cost sales. Work on cost and discounts instead.,308.26,0,308.25,0,0,0,0
+12,Catch up,"Price-sensitive (elasticity -1.33), but the price has lagged its family by 2.2%.",109.84,0.02,112.03,-27377.61,41640.45,22171.8,44730.6
+13,Catch up,"Price-sensitive (elasticity -1.33), but the price has lagged its family by 8.2%.",153.11,0.02,156.17,-39525.56,70380.27,47315.18,74041.26
+14,Hold,Price-sensitive (elasticity -1.33); a rise would cost sales. Work on cost and discounts instead.,193.07,0,193.07,0,0,0,0
+15,Test first,Elasticity -0.73 may be above or below -1; test in one region before a national change.,206.49,0.03,212.69,112452.81,270187.8,197700.13,337027.66
+16,Test first,Elasticity -0.73 may be above or below -1; test in one region before a national change.,277.92,0.03,286.26,63144.5,153253.75,113363.45,190036.04
+17,Test first,Elasticity -0.73 may be above or below -1; test in one region before a national change.,285.95,0.03,294.53,64610.34,160102.53,120862.91,196284.83
+18,Test first,Elasticity -0.73 may be above or below -1; test in one region before a national change.,338.45,0.03,348.6,31147.38,75122.85,55186.38,93505.98
+19,Hold,Public shelf price is already 91% above other brands.,103.75,0,103.75,0,0,0,0
+20,Hold,Public shelf price is already 91% above other brands.,224.29,0,224.29,0,0,0,0
+21,Raise,Demand reacts little to price (elasticity -0.70) and the price has lagged its family.,37.15,0.05,39,76243.23,188227.67,157343.42,202205.01
+22,Raise,Demand reacts little to price (elasticity -0.70) and the price has lagged its family.,50.86,0.05,53.4,64606.22,153441.77,124331.67,166616.18
+23,Raise,Demand reacts little to price (elasticity -0.70).,72.51,0.03,74.69,24486.81,58083.88,47158.26,63004.58
+24,Raise,Demand reacts little to price (elasticity -0.70).,91.44,0.03,94.18,17341.09,40620.42,32643.18,44213.21
+25,Raise,Demand reacts little to price (elasticity -0.70) and the price has lagged its family.,44.46,0.05,46.68,15809.96,37957.82,31022.31,41096.63
+26,Raise,Demand reacts little to price (elasticity -0.70) and the price has lagged its family.,62.12,0.05,65.23,18615.6,43690.68,35025.63,47612.25
+27,Raise,Demand reacts little to price (elasticity -0.70).,83.57,0.03,86.08,8745.91,20131.23,15930.79,22023.03
+28,Raise,Demand reacts little to price (elasticity -0.70).,95.62,0.03,98.49,9894.18,22741.25,17969.36,24890.42
+29,Raise,Demand reacts little to price (elasticity -0.70).,107.03,0.03,110.24,10686.27,25412.08,20668.15,27548.65
+30,Raise,Demand reacts little to price (elasticity -0.70).,137.53,0.03,141.65,9224.36,22535.63,18740.61,24244.84
+31,Raise,Demand reacts little to price (elasticity -0.70).,195.22,0.03,201.07,9419.16,22058.89,17713.37,24016.03
+32,Raise,Demand reacts little to price (elasticity -0.53).,106.89,0.03,110.09,65489.88,103473.05,80313.75,126888.4
+33,Raise,Demand reacts little to price (elasticity -0.53).,160.54,0.03,165.36,66453.77,108529.71,87453.99,129838.44
+34,Hold,Public shelf price is already 58% above other brands.,19.16,0,19.16,0,0,0,0
+35,Catch up,"Price-sensitive (elasticity -1.72), but the price has lagged its family by 6.4%.",14.45,0.02,14.74,-79723.22,45402.34,13594.76,52941.71
+36,Hold,Price-sensitive (elasticity -1.72); a rise would cost sales. Work on cost and discounts instead.,16.63,0,16.62,0,0,0,0
+37,Hold,Price-sensitive (elasticity -1.72); a rise would cost sales. Work on cost and discounts instead.,20.65,0,20.65,0,0,0,0
+38,Hold,Price-sensitive (elasticity -1.72); a rise would cost sales. Work on cost and discounts instead.,10.59,0,10.59,0,0,0,0
+39,Catch up,"Price-sensitive (elasticity -1.72), but the price has lagged its family by 10.6%.",20.22,0.02,20.62,-15004.75,9884.62,4552.96,11148.39
+40,Hold,Price-sensitive (elasticity -1.57); a rise would cost sales. Work on cost and discounts instead.,87.56,0,87.56,0,0,0,0
+41,Hold,Price-sensitive (elasticity -1.57); a rise would cost sales. Work on cost and discounts instead.,108.83,0,108.83,0,0,0,0
+42,Catch up,"Price-sensitive (elasticity -1.57), but the price has lagged its family by 9.5%.",122.66,0.02,125.12,-33225.89,53014.51,50500.86,53985.98
+43,Catch up,"Price-sensitive (elasticity -1.57), but the price has lagged its family by 6.7%.",93.61,0.02,95.48,-31330.96,51516.21,49904.2,52139.22
+44,Hold,Price-sensitive (elasticity -1.57); a rise would cost sales. Work on cost and discounts instead.,70.29,0,70.29,0,0,0,0
+45,Raise,Demand reacts little to price (elasticity -0.61).,279.51,0.03,287.9,49783.64,100237.37,87542.93,109930
+46,Raise,Demand reacts little to price (elasticity -0.61).,21.38,0.03,22.02,27271.37,51945.83,43543.34,58361.42
+47,Raise,Demand reacts little to price (elasticity -0.61) and the price has lagged its family.,223.96,0.05,235.16,40732.36,84051.75,74435.02,91432.39
+48,Raise,Demand reacts little to price (elasticity -0.61).,140.53,0.03,144.74,25610.77,51521.02,44968.86,56523.81
+49,Raise,Demand reacts little to price (elasticity -0.61) and the price has lagged its family.,18.42,0.05,19.34,43158.92,82934.62,69766.67,93040.75
+50,Raise,Demand reacts little to price (elasticity -0.61).,273.64,0.03,281.84,25780.91,48848.49,40765.6,55020.04

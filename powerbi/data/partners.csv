@@ -1,0 +1,294 @@
+partner_id,partner,partner_type,state
+C0014,Northfield Crossing Builders,Direct account,CA
+C0131,Canyon Junction Home Improvement,Direct account,UT
+C0150,Bayfield Bridge Hardware & Home,Direct account,WY
+C0160,Clearfield Bluff General Contractors,Direct account,NC
+C0170,Slate Grove Builders,Direct account,AZ
+C0180,Willow Grove Hardware & Home,Direct account,CA
+C0202,Southport Creek Builders,Direct account,TX
+C0216,Harbor Bend General Contractors,Direct account,CA
+C0217,Beacon Glen Home Centers,Direct account,TX
+C0220,Valley Station Home Centers,Direct account,TX
+C0236,Bayfield Cove Home Improvement,Direct account,TX
+C0252,Bluewater Grove General Contractors,Direct account,NC
+C0263,Moss Crossing Construction,Direct account,ID
+C0288,Larkspur Park Hardware & Home,Direct account,NV
+C0301,Pinecrest Yard Home Centers,Direct account,PA
+C0305,Bayfield Terrace Homes,Direct account,WA
+C0307,Amber Ridge Home Centers,Direct account,OH
+C0309,Summit Park Hardware & Home,Direct account,MI
+C0316,Prairie Hollow Home Centers,Direct account,GA
+C0322,Highland Grove Home Centers,Direct account,WY
+C0327,Granite Point Construction,Direct account,WI
+C0332,Windrow Glen General Contractors,Direct account,TX
+C0365,Birch Bridge Home Improvement,Direct account,NC
+C0369,Southport Field Hardware & Home,Direct account,CO
+C0385,Prairie Bridge Homes,Direct account,OH
+C0401,Heron Junction Home Improvement,Direct account,TX
+C0403,Prairie Forge Construction,Direct account,TX
+C0410,Gable Hill Builders,Direct account,MN
+C0457,Moss Heights Homes,Direct account,NJ
+C0459,Amber Creek Hardware & Home,Direct account,TX
+C0467,Redstone Bluff Home Improvement,Direct account,KY
+C0472,Highland Gate Home Centers,Direct account,TX
+C0475,Aspen Bluff Home Centers,Direct account,NV
+C0481,Drift Forge Home Centers,Direct account,CA
+C0489,Sable Bend Hardware & Home,Direct account,WI
+C0508,Amber Bluff Home Centers,Direct account,OK
+C0546,Ember Terrace Builders,Direct account,TX
+C0562,Southport Glen Home Centers,Direct account,CA
+C0600,Pinecrest Park General Contractors,Direct account,AL
+C0603,Pinecrest Grove Hardware & Home,Direct account,NV
+C0610,Willow Mill Builders,Direct account,OK
+C0615,Sable Spring Construction,Direct account,GA
+C0644,Clearfield Spring Home Improvement,Direct account,NC
+C0646,Summit Pass Builders,Direct account,FL
+C0682,Heron Bend Home Centers,Direct account,FL
+C0705,Summit Field Hardware & Home,Direct account,OR
+C0725,Lakeview Trail Home Improvement,Direct account,OK
+C0726,Stonegate Ridge Hardware & Home,Direct account,CA
+C0738,Juniper Ridge Hardware & Home,Direct account,OR
+C0756,Amber Trail Hardware & Home,Direct account,HI
+C0783,Canyon Bend Hardware & Home,Direct account,TX
+C0786,Falcon Crossing Builders,Direct account,KY
+C0794,Bayfield Field Home Improvement,Direct account,TN
+C0803,Larkspur Crossing Home Improvement,Direct account,TX
+C0804,Quarry Pass Hardware & Home,Direct account,GA
+C0805,Eastgate Knoll Home Centers,Direct account,NC
+C0811,Sable Trail Construction,Direct account,MO
+C0826,Oakhurst Bluff Home Centers,Direct account,TX
+C0837,Timber Point Hardware & Home,Direct account,CO
+C0845,Westbrook Crossing Homes,Direct account,TX
+C0875,Millbrook Terrace Home Improvement,Direct account,ID
+C0881,Juniper Landing Home Improvement,Direct account,CA
+C0890,Larkspur Creek Builders,Direct account,OH
+C0903,Stonegate View Construction,Direct account,TX
+C0919,Beacon Junction Construction,Direct account,GA
+C0931,Moss Mill Home Centers,Direct account,FL
+C0932,Canyon Field Home Improvement,Direct account,TX
+C0944,Riverbend Field Home Improvement,Direct account,NJ
+C0949,Prairie Crossing Home Centers,Direct account,FL
+C0968,Timber Hollow Home Improvement,Direct account,UT
+C1040,Aspen Yard General Contractors,Direct account,NC
+C1050,Quarry Junction Hardware & Home,Direct account,SC
+C1069,Riverbend Glen Home Centers,Direct account,VA
+C1073,Ember Bend Home Improvement,Direct account,NY
+C1078,Lakeview Mill Home Centers,Direct account,GA
+C1085,Southport Forge Homes,Direct account,GA
+C1091,Ironwood Field Home Improvement,Direct account,TX
+C1092,Redstone Yard General Contractors,Direct account,CO
+C1099,Windrow Forge Construction,Direct account,NC
+C1106,Ironwood Hill Home Improvement,Direct account,TN
+C1119,Slate Knoll Hardware & Home,Direct account,TX
+C1123,Moss Wharf Construction,Direct account,IL
+C1142,Bluewater Creek Home Improvement,Direct account,AZ
+C1169,Sable Crossing Home Improvement,Direct account,TN
+C1179,Ridgeline View Hardware & Home,Direct account,TN
+C1197,Compass Hill Hardware & Home,Direct account,NC
+C1211,Cedar Landing Home Improvement,Direct account,IN
+C1224,Ridgeline Spring Hardware & Home,Direct account,IN
+C1262,Southport Heights Home Improvement,Direct account,NJ
+C1265,Orchard Park Home Improvement,Direct account,TX
+C1267,Ridgeline Field Construction,Direct account,NY
+C1348,Copper Heights General Contractors,Direct account,FL
+C1352,Lakeview Heights General Contractors,Direct account,NC
+C1356,Windrow Bend General Contractors,Direct account,MS
+C1401,Ember Knoll Hardware & Home,Direct account,IN
+C1406,Stonegate Grove Home Improvement,Direct account,ID
+C1442,Pinecrest Hill Home Improvement,Direct account,FL
+C1463,Keystone Pass Home Improvement,Direct account,VA
+C1482,Amber Hill Hardware & Home,Direct account,TX
+C1491,Harbor Bluff Hardware & Home,Direct account,VA
+C1502,Copper Trail Hardware & Home,Direct account,TX
+C1510,Meadow Crossing Home Improvement,Direct account,WA
+C1511,Glenwood Bluff General Contractors,Direct account,CA
+C1519,Slate Trail Home Improvement,Direct account,AL
+C1530,Ember Grove Home Centers,Direct account,TN
+C1534,Granite Creek Home Improvement,Direct account,WI
+C1542,Windrow Grove Home Centers,Direct account,NC
+C1567,Fairmont Reach General Contractors,Direct account,UT
+C1589,Copper Cove Hardware & Home,Direct account,PA
+C1616,Granite Station Homes,Direct account,GA
+C1620,Larkspur Cove Homes,Direct account,GA
+C1627,Drift Glen General Contractors,Direct account,FL
+C1646,Ironwood Landing Hardware & Home,Direct account,NM
+C1647,Sable Yard Home Centers,Direct account,FL
+C1655,Beacon Cove General Contractors,Direct account,OR
+C1669,Beacon Trail Builders,Direct account,GA
+C1671,Drift Wharf Home Centers,Direct account,AL
+C1682,Copper Wharf Hardware & Home,Direct account,NE
+C1683,Keystone Cove General Contractors,Direct account,VA
+C1685,Quarry Yard Hardware & Home,Direct account,TX
+C1698,Birch Station Home Centers,Direct account,WA
+C1703,Beacon Landing Hardware & Home,Direct account,TX
+C1721,Larkspur Trail Builders,Direct account,TX
+C1736,Bayfield Cove Hardware & Home,Direct account,CA
+C1750,Gable Pass Construction,Direct account,AZ
+C1751,Windrow Bridge Hardware & Home,Direct account,FL
+C1754,Copper Ridge Hardware & Home,Direct account,SD
+C1765,Compass Station Home Improvement,Direct account,WI
+C1766,Summit View Hardware & Home,Direct account,WA
+C1767,Prairie Junction Home Centers,Direct account,TN
+C1790,Larkspur Pass Hardware & Home,Direct account,AZ
+C1801,Pinecrest Yard Home Improvement,Direct account,FL
+C1806,Valley Point Home Centers,Direct account,OH
+C1819,Lakeview Landing Home Improvement,Direct account,LA
+C1845,Valley Park Home Centers,Direct account,CT
+C1889,Larkspur Bend Hardware & Home,Direct account,PA
+C1907,Clearfield Bend General Contractors,Direct account,MS
+C1914,Orchard Bridge Home Centers,Direct account,LA
+C1929,Amber Heights Builders,Direct account,NC
+C1947,Quarry Reach General Contractors,Direct account,AL
+C1955,Compass Terrace Hardware & Home,Direct account,MD
+C1973,Eastgate Park Builders,Direct account,TX
+C1988,Summit Bridge Hardware & Home,Direct account,PA
+D001,Willow Bridge Distribution,Distributor,AL
+D002,Heron Ridge Wholesale,Distributor,AL
+D003,Compass Trail Building Products,Distributor,AL
+D004,Cedar Gate Supply Partners,Distributor,AK
+D005,Sable Bend Distribution,Distributor,AZ
+D006,Southport Terrace Wholesale,Distributor,AZ
+D007,Aspen Terrace Building Products,Distributor,AR
+D008,Moss Creek Supply Partners,Distributor,AR
+D009,Orchard Creek Distribution,Distributor,CA
+D010,Millbrook Bluff Wholesale,Distributor,CA
+D011,Timber Glen Building Products,Distributor,CA
+D012,Redstone Point Supply Partners,Distributor,CA
+D013,Granite Field Distribution,Distributor,CA
+D014,Beacon Cove Wholesale,Distributor,CA
+D015,Valley Crossing Building Products,Distributor,CA
+D016,Meadow Mill Supply Partners,Distributor,CA
+D017,Sable Gate Distribution,Distributor,CA
+D018,Granite Knoll Wholesale,Distributor,CO
+D019,Birch Terrace Building Products,Distributor,CO
+D020,Riverbend Landing Supply Partners,Distributor,CO
+D021,Lakeview Gate Distribution,Distributor,CO
+D022,Moss Trail Wholesale,Distributor,CT
+D023,Aspen Bluff Building Products,Distributor,FL
+D024,Clearfield Hollow Supply Partners,Distributor,FL
+D025,Birch Trail Distribution,Distributor,FL
+D026,Windrow Heights Wholesale,Distributor,FL
+D027,Falcon Grove Building Products,Distributor,FL
+D028,Stonegate Ridge Supply Partners,Distributor,FL
+D029,Pinecrest Pass Distribution,Distributor,FL
+D030,Moss Hollow Wholesale,Distributor,FL
+D031,Birch Knoll Building Products,Distributor,FL
+D032,Slate Trail Supply Partners,Distributor,FL
+D033,Fairmont Mill Distribution,Distributor,FL
+D034,Lakeview Knoll Wholesale,Distributor,FL
+D035,Southport Gate Building Products,Distributor,FL
+D036,Quarry Grove Supply Partners,Distributor,FL
+D037,Sable Reach Distribution,Distributor,GA
+D038,Maple Park Wholesale,Distributor,GA
+D039,Birch Station Building Products,Distributor,GA
+D040,Timber Yard Supply Partners,Distributor,GA
+D041,Oakhurst Terrace Distribution,Distributor,GA
+D042,Moss Bridge Wholesale,Distributor,GA
+D043,Compass Heights Building Products,Distributor,GA
+D044,Harbor Terrace Supply Partners,Distributor,HI
+D045,Heron Bridge Distribution,Distributor,ID
+D046,Heron Heights Wholesale,Distributor,IL
+D047,Westbrook Ridge Building Products,Distributor,IL
+D048,Gable Crossing Supply Partners,Distributor,IN
+D049,Windrow Point Distribution,Distributor,IN
+D050,Gable Bridge Wholesale,Distributor,IN
+D051,Heron Pass Building Products,Distributor,IN
+D052,Windrow Forge Supply Partners,Distributor,IA
+D053,Maple Ridge Distribution,Distributor,IA
+D054,Drift Terrace Wholesale,Distributor,KS
+D055,Cedar Bend Building Products,Distributor,KS
+D056,Redstone Crossing Supply Partners,Distributor,KY
+D057,Windrow Creek Distribution,Distributor,KY
+D058,Drift Cove Wholesale,Distributor,LA
+D059,Oakhurst View Building Products,Distributor,LA
+D060,Ironwood Glen Supply Partners,Distributor,LA
+D061,Bluewater Junction Distribution,Distributor,ME
+D062,Orchard Wharf Wholesale,Distributor,MD
+D063,Ridgeline Junction Building Products,Distributor,MD
+D064,Keystone Junction Supply Partners,Distributor,MA
+D065,Millbrook Mill Distribution,Distributor,MA
+D066,Copper Wharf Wholesale,Distributor,MI
+D067,Glenwood Creek Building Products,Distributor,MI
+D068,Glenwood Spring Supply Partners,Distributor,MI
+D069,Willow Point Distribution,Distributor,MN
+D070,Pinecrest Station Wholesale,Distributor,MN
+D071,Clearfield Grove Building Products,Distributor,MN
+D072,Birch Spring Supply Partners,Distributor,MS
+D073,Ember Trail Distribution,Distributor,MS
+D074,Keystone Bend Wholesale,Distributor,MO
+D075,Heron Knoll Building Products,Distributor,MO
+D076,Larkspur Landing Supply Partners,Distributor,MO
+D077,Ember Field Distribution,Distributor,MT
+D078,Timber Bridge Wholesale,Distributor,NE
+D079,Aspen Knoll Building Products,Distributor,NE
+D080,Lakeview Junction Supply Partners,Distributor,NV
+D081,Sable Park Distribution,Distributor,NV
+D082,Westbrook Mill Wholesale,Distributor,NV
+D083,Moss Reach Building Products,Distributor,NH
+D084,Gable Point Supply Partners,Distributor,NJ
+D085,Cedar Reach Distribution,Distributor,NJ
+D086,Lakeview Terrace Wholesale,Distributor,NJ
+D087,Moss Landing Building Products,Distributor,NJ
+D088,Westbrook Bend Supply Partners,Distributor,NM
+D089,Meadow Gate Distribution,Distributor,NM
+D090,Birch Wharf Wholesale,Distributor,NY
+D091,Northfield Reach Building Products,Distributor,NY
+D092,Lakeview Bridge Supply Partners,Distributor,NY
+D093,Amber Bluff Distribution,Distributor,NC
+D094,Meadow Heights Wholesale,Distributor,NC
+D095,Beacon Bridge Building Products,Distributor,NC
+D096,Granite Wharf Supply Partners,Distributor,NC
+D097,Glenwood Pass Distribution,Distributor,NC
+D098,Willow Field Wholesale,Distributor,NC
+D099,Cedar Point Building Products,Distributor,NC
+D100,Prairie Reach Supply Partners,Distributor,NC
+D101,Cedar Bridge Distribution,Distributor,NC
+D102,Fairmont Bend Wholesale,Distributor,ND
+D103,Maple Field Building Products,Distributor,OH
+D104,Cedar Yard Supply Partners,Distributor,OH
+D105,Oakhurst Grove Distribution,Distributor,OH
+D106,Moss Heights Wholesale,Distributor,OH
+D107,Valley Field Building Products,Distributor,OK
+D108,Westbrook Yard Supply Partners,Distributor,OK
+D109,Granite Pass Distribution,Distributor,OR
+D110,Granite Station Wholesale,Distributor,OR
+D111,Prairie Creek Building Products,Distributor,PA
+D112,Highland Glen Supply Partners,Distributor,PA
+D113,Timber Cove Distribution,Distributor,PA
+D114,Summit Grove Wholesale,Distributor,RI
+D115,Amber Yard Building Products,Distributor,SC
+D116,Canyon Reach Supply Partners,Distributor,SC
+D117,Ironwood Point Distribution,Distributor,SD
+D118,Fairmont Grove Wholesale,Distributor,TN
+D119,Southport Junction Building Products,Distributor,TN
+D120,Southport View Supply Partners,Distributor,TX
+D121,Beacon Landing Distribution,Distributor,TX
+D122,Canyon Terrace Wholesale,Distributor,TX
+D123,Ember Reach Building Products,Distributor,TX
+D124,Pinecrest Park Supply Partners,Distributor,TX
+D125,Highland Gate Distribution,Distributor,TX
+D126,Orchard Park Wholesale,Distributor,TX
+D127,Clearfield Creek Building Products,Distributor,TX
+D128,Clearfield Bluff Supply Partners,Distributor,TX
+D129,Westbrook Trail Distribution,Distributor,TX
+D130,Ember Pass Wholesale,Distributor,TX
+D131,Orchard View Building Products,Distributor,TX
+D132,Summit Spring Supply Partners,Distributor,TX
+D133,Redstone Knoll Distribution,Distributor,TX
+D134,Bayfield Park Wholesale,Distributor,TX
+D135,Eastgate Bend Building Products,Distributor,TX
+D136,Cedar Junction Supply Partners,Distributor,UT
+D137,Redstone Spring Distribution,Distributor,VT
+D138,Southport Ridge Wholesale,Distributor,VA
+D139,Falcon Hill Building Products,Distributor,VA
+D140,Quarry Glen Supply Partners,Distributor,VA
+D141,Orchard Field Distribution,Distributor,VA
+D142,Orchard Glen Wholesale,Distributor,WA
+D143,Compass Grove Building Products,Distributor,WA
+D144,Juniper Point Supply Partners,Distributor,WA
+D145,Valley Bluff Distribution,Distributor,WA
+D146,Clearfield Crossing Wholesale,Distributor,WV
+D147,Windrow Field Building Products,Distributor,WI
+D148,Southport Forge Supply Partners,Distributor,WI
+D149,Meadow Yard Distribution,Distributor,WI
+D150,Bluewater Station Wholesale,Distributor,WY

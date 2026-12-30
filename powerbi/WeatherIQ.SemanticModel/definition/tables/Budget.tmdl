@@ -1,0 +1,74 @@
+/// Budget by month, product family and region.
+table Budget
+	isHidden
+	lineageTag: 9864ac99-903a-563c-8684-f261fc7c1494
+
+	column month
+		dataType: dateTime
+		isHidden
+		lineageTag: c37c5585-ffc1-5385-9864-ac9a57620b7b
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column family_id
+		dataType: int64
+		isHidden
+		lineageTag: 1fcee1ac-807c-55d8-a44b-f4c01fbb25b1
+		summarizeBy: none
+		sourceColumn: family_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column region_id
+		dataType: int64
+		isHidden
+		lineageTag: 7df89e4b-65cc-5f07-bb29-683c198e8f9f
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column net_sales
+		dataType: double
+		isHidden
+		lineageTag: a28a8d19-ad09-52cf-b50a-f34f9aed9705
+		summarizeBy: none
+		sourceColumn: net_sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column gross_profit
+		dataType: double
+		isHidden
+		lineageTag: e0433c35-ce32-51da-9b2e-416009469278
+		summarizeBy: none
+		sourceColumn: gross_profit
+
+		annotation SummarizationSetBy = Automatic
+
+	column units
+		dataType: int64
+		isHidden
+		lineageTag: fbb52231-3193-5878-937b-65d2be56a414
+		summarizeBy: none
+		sourceColumn: units
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Budget = m
+		mode: import
+		source =
+				// Budget by month, product family and region.
+				let
+				    Source = ReadCsv("budget.csv", {
+				        {"month", type date}, {"family_id", Int64.Type}, {"region_id", Int64.Type},
+				        {"net_sales", type number}, {"gross_profit", type number}, {"units", Int64.Type}
+				    })
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

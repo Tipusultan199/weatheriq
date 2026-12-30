@@ -1,0 +1,24 @@
+product_line,perms_method_a,perms_method_b,water_resistance_cm,water_note,uv_days,basis_weight_oz_yd2,air_note,warranty,install_method,spec_url,retrieved
+Tyvek HomeWrap,56,54,250,AATCC 127,120,1.8,<0.004 cfm/ft2 (ASTM E2178),10-year limited,Mechanically attached,https://www.dupont.com/products/tyvek-homewrap.html,2026-12-29
+Tyvek DrainWrap,36,50,210,AATCC 127; >98% drainage (E2273),120,2.1,0.004 cfm/ft2 (ASTM E2178),See DuPont warranty documents,Mechanically attached,https://www.dupont.com/products/tyvek-drainwrap.html,2026-12-29
+Tyvek StuccoWrap,36,50,210,AATCC 127; >98% drainage (E2273),120,2.1,0.004 cfm/ft2 (ASTM E2178),See DuPont warranty documents,Mechanically attached,https://www.dupont.com/products/tyvek-stuccowrap.html,2026-12-29
+Tyvek ThermaWrap LE,,68,210,AATCC 127,120,2.5,0.002 cfm/ft2 (ASTM E2178),See DuPont warranty documents,Mechanically attached,https://www.dupont.com/products/tyvek-thermawrap-le.html,2026-12-29
+Weathermate Plus,5,,,No leakage for more than 5 h at 55 cm; perms published as >5,120,,,10-year limited,Mechanically attached,https://www.dupont.com/products/weathermate-plus-housewrap.html,2026-12-29
+Tyvek CommercialWrap,23,28,280,AATCC 127; >90% drainage (E2273),270,2.7,0.001 cfm/ft2 (ASTM E2178),See DuPont warranty documents,Mechanically attached,https://www.dupont.com/products/tyvek-commercialwrap.html,2026-12-29
+Tyvek CommercialWrap D,,30,235,AATCC 127; >98% drainage (E2273),270,2.4,0.001 cfm/ft2 (ASTM E2178),See DuPont warranty documents,Mechanically attached,https://www.dupont.com/products/tyvek-commercialwrap-d.html,2026-12-29
+StraightFlash,,1,,No leakage at 718 Pa (ASTM E331); perms published as <1,270,,,See DuPont warranty documents,Self-adhered,https://www.dupont.com/products/dupont-straightflash.html,2026-12-29
+DuPont Flashing Tape,,1,,No leakage at 300 Pa (ASTM E331); perms published as <1,120,,,See DuPont warranty documents,Self-adhered,https://www.dupont.com/products/dupont-flashing-tape.html,2026-12-29
+MultiTemp Flashing,,1,,No leakage at 300 Pa; perms published as <1,,,,See DuPont warranty documents,Self-adhered,https://www.dupont.com/products/dupont-multitemp-flashing.html,2026-12-29
+DuraGard WD,0.3,,,See data sheet,270,,,See DuPont warranty documents,Self-adhered,https://www.dupont.com/products/duragard-wd.html,2026-12-29
+DuraGard CM,0.01,0.01,,Perms published as <0.01,,,,See DuPont warranty documents,Self-adhered,https://www.dupont.com/products/duragard-cm.html,2026-12-29
+FlexWrap,,1,,No leakage at 720 Pa (ASTM E331); perms published as <1,270,,,10-year limited,"Self-adhered, extendable",https://www.dupont.com/products/dupont-flexwrap.html,2026-12-29
+FlexWrap EZ,,1,,No leakage at 300 Pa (ASTM E331); perms published as <1,270,,,See DuPont warranty documents,"Self-adhered, extendable",https://www.dupont.com/products/dupont-flexwrap-ez.html,2026-12-29
+Tyvek Tape,,,,Peel adhesion >30 oz/in on steel,,,,See DuPont warranty documents,Self-adhered,https://www.dupont.com/products/tyvek-tape.html,2026-12-29
+Weathermate Construction Tape,,,,Peel adhesion >35 oz/in on steel,,,,See DuPont warranty documents,Self-adhered,https://www.dupont.com/products/weathermate-construction-tape.html,2026-12-29
+Styrofoam Brand Tape,,,,See data sheet,,,,See DuPont warranty documents,Self-adhered,https://www.dupont.com/products/styrofoam-brand-tape.html,2026-12-29
+Tyvek Protec,0.05,,,"Perms published as <0.05; liquid water transmission: pass (D4869, Protec 120)",,,,See DuPont warranty documents,Mechanically attached (roof),https://www.dupont.com/products/tyvek-protec-160.html,2026-12-29
+Tyvek Protec PSU,0.03,,,Perms published as <0.03; liquid water transmission: pass (D4869),180,,,See DuPont warranty documents,Self-adhered (roof),https://www.dupont.com/products/tyvek-protec-psu.html,2026-12-29
+Tyvek Roof Protector,0.05,,,Perms published as <0.05; liquid water transmission: pass (D4869),90,,,See DuPont warranty documents,Mechanically attached (roof),https://www.dupont.com/products/tyvek-roof-protector.html,2026-12-29
+Tyvek Fluid Applied,,22,1000,"AATCC 127, published as >1000 cm (WB+)",270,,0.0002 cfm/ft2 (ASTM E2178),10-year limited,Fluid applied,https://www.dupont.com/products/tyvek-fluid-applied-wb.html,2026-12-29
+Tyvek IntegrationWrap,1,1,500,"AATCC 127, published as >500 cm; perms published as <1",120,,,See DuPont warranty documents,Mechanically attached flashing,https://www.dupont.com/products/tyvek-integrationwrap.html,2026-12-29
+LiquidArmor,,3.1,,Perms at about 28 dry mils (LT),,,,See DuPont warranty documents,Fluid applied,https://www.dupont.com/products/liquidarmor-lt.html,2026-12-29

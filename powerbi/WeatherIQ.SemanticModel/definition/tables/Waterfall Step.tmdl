@@ -1,0 +1,36 @@
+/// Steps from list sales to contribution, in the order of the chart.
+table 'Waterfall Step'
+	lineageTag: 50059324-cb94-577f-b472-43dc268e95bf
+
+	column 'Waterfall Step'
+		dataType: string
+		lineageTag: d94f7893-a930-5251-935c-fb9b06213b17
+		summarizeBy: none
+		sourceColumn: Waterfall Step
+		sortByColumn: 'Step Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Step Order'
+		dataType: int64
+		isHidden
+		lineageTag: 1252d3b4-a78d-51fa-bbb5-752f33d96adc
+		summarizeBy: none
+		sourceColumn: Step Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Waterfall Step' = m
+		mode: import
+		source =
+				// Steps from list sales to contribution, in the order of the chart.
+				let
+				    Steps = {
+				        "List sales", "Trade discount", "Volume discount", "Promotions", "Special discounts", "Rebates", "Cash discounts", "Returns",
+				        "Material", "Conversion", "Plant overhead", "Freight", "Commission"
+				    },
+				    Source = Table.FromColumns({Steps, {1..List.Count(Steps)}}, type table [Waterfall Step = text, Step Order = Int64.Type])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

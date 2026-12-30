@@ -1,0 +1,50 @@
+/// Rebate partners: distributors and direct accounts. All names are invented.
+table Partner
+	lineageTag: 4ce6312b-e838-51f0-b7ad-2940497f7782
+
+	column partner_id
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: ff7a2257-2576-539d-8360-1668d8cafde9
+		summarizeBy: none
+		sourceColumn: partner_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Partner
+		dataType: string
+		lineageTag: d4fb8e8d-366d-5fca-9fab-f873e38d4888
+		summarizeBy: none
+		sourceColumn: Partner
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Partner Type'
+		dataType: string
+		lineageTag: 83c05e7d-86fe-581e-8982-f5ca8fa4cea5
+		summarizeBy: none
+		sourceColumn: Partner Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'State Code'
+		dataType: string
+		isHidden
+		lineageTag: f6227a8a-1ba2-5d8d-a298-4a07668276e4
+		summarizeBy: none
+		sourceColumn: State Code
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Partner = m
+		mode: import
+		source =
+				// Rebate partners: distributors and direct accounts. All names are invented.
+				let
+				    Source = ReadCsv("partners.csv", {{"partner_id", type text}, {"partner", type text}, {"partner_type", type text}, {"state", type text}}),
+				    Renamed = Table.RenameColumns(Source, {{"partner", "Partner"}, {"partner_type", "Partner Type"}, {"state", "State Code"}})
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table

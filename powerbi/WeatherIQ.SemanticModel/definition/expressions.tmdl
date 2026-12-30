@@ -1,0 +1,18 @@
+/// Folder with the CSV files, ending with a backslash. The only setting to change on a new computer.
+expression DataFolder = "C:\weatheriq\powerbi\data\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: d16a375a-440d-55b9-93f8-6ab33274d708
+
+	annotation PBI_ResultType = Text
+
+/// Reads one CSV file, uses its first row as headers and sets the column types (US number and date formats).
+expression ReadCsv =
+		(file as text, types as list) as table =>
+		let
+		    Source = Csv.Document(File.Contents(DataFolder & file), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+		    Typed = Table.TransformColumnTypes(Headers, types, "en-US")
+		in
+		    Typed
+	lineageTag: c837b902-fb9d-55ce-831d-809efd6fc5e0
+
+	annotation PBI_ResultType = Function

@@ -1,0 +1,67 @@
+brand,product,category,size,coverage_sqft,retailer,url,price_usd,usd_per_sqft,retrieved
+DuPont,Tyvek HomeWrap,Mechanically attached wrap,9 ft x 150 ft,1350,R.P. Lumber,https://shop.rplumber.com/search?q=tyvek,259.99,0.1926,2026-12-29
+DuPont,Tyvek HomeWrap,Mechanically attached wrap,9 ft x 150 ft,1350,True Value,https://www.truevalue.com/product/134396/dupont-tyvek-homewrap-9-ft-x-150-ft-house-wrap-134396/,269.99,0.2,2026-12-29
+DuPont,Tyvek HomeWrap,Mechanically attached wrap,9 ft x 150 ft,1350,Home Improvement Supply,https://homeimprovementsupply.com/p-7926-dupont-tyvek-homewrap-house-wrap.aspx,458.75,0.3398,2026-12-29
+DuPont,Tyvek HomeWrap,Mechanically attached wrap,10 ft x 150 ft,1500,R.P. Lumber,https://shop.rplumber.com/search?q=tyvek,299.99,0.2,2026-12-29
+DuPont,Tyvek HomeWrap,Mechanically attached wrap,9 ft x 100 ft,900,Home Improvement Supply,https://homeimprovementsupply.com/p-7926-dupont-tyvek-homewrap-house-wrap.aspx,325.12,0.3612,2026-12-29
+DuPont,Tyvek HomeWrap,Mechanically attached wrap,5 ft x 200 ft,1000,Home Improvement Supply,https://homeimprovementsupply.com/p-7926-dupont-tyvek-homewrap-house-wrap.aspx,239.57,0.2396,2026-12-29
+DuPont,Tyvek HomeWrap,Mechanically attached wrap,3 ft x 100 ft,300,Home Improvement Supply,https://homeimprovementsupply.com/p-7926-dupont-tyvek-homewrap-house-wrap.aspx,66.67,0.2222,2026-12-29
+DuPont,Tyvek HomeWrap,Mechanically attached wrap,3 ft x 165 ft,495,Home Improvement Supply,https://homeimprovementsupply.com/p-7926-dupont-tyvek-homewrap-house-wrap.aspx,112.05,0.2264,2026-12-29
+DuPont,Tyvek DrainWrap,Drainable wrap,9 ft x 125 ft,1125,Do it Best,https://www.doitbest.com/product/100549/dupont-tyvek-drainwrap-9-ft-x-125-ft-house-wrap-100549/,309.99,0.2755,2026-12-29
+DuPont,Tyvek StuccoWrap,Drainable wrap,5 ft x 200 ft,1000,Home Improvement Supply,https://homeimprovementsupply.com/p-9017-dupont-tyvek-stuccowrap-5-foot-x-200-foot.aspx,277.49,0.2775,2026-12-29
+DuPont,Tyvek CommercialWrap,Commercial wrap,5 ft x 200 ft,1000,Builders Warehouse,https://builderswarehouse.com/tyvek-commercial-wrap-5x200.html,245.0,0.245,2026-12-29
+DuPont,Tyvek CommercialWrap,Commercial wrap,5 ft x 200 ft,1000,Home Improvement Supply,https://homeimprovementsupply.com/p-9018-dupont-tyvek-commercial-wrap.aspx,324.62,0.3246,2026-12-29
+DuPont,Tyvek CommercialWrap,Commercial wrap,10 ft x 125 ft,1250,Home Improvement Supply,https://homeimprovementsupply.com/p-9018-dupont-tyvek-commercial-wrap.aspx,840.4,0.6723,2026-12-29
+DuPont,Tyvek CommercialWrap D,Commercial wrap,5 ft x 200 ft,1000,Home Improvement Supply,https://homeimprovementsupply.com/p-12348-dupont-tyvek-commercial-wrap-d.aspx,371.24,0.3712,2026-12-29
+DuPont,Tyvek CommercialWrap D,Commercial wrap,10 ft x 125 ft,1250,Home Improvement Supply,https://homeimprovementsupply.com/p-12348-dupont-tyvek-commercial-wrap-d.aspx,523.71,0.419,2026-12-29
+DuPont,StraightFlash,Flashing,4 in x 150 ft,50,Home Improvement Supply,https://homeimprovementsupply.com/p-7913-dupont-tyvek-straightflash.aspx,118.42,2.3684,2026-12-29
+DuPont,StraightFlash,Flashing,4 in x 150 ft,50,EMI Supply,https://www.emisupply.com/dup-tyflash4-dupont-straightflash-4-x-150,135.94,2.7188,2026-12-29
+DuPont,StraightFlash,Flashing,4 in x 150 ft,50,Benefast,https://benefast.com/product/dupont-tyflash4-tyvek-straightflash-flashing-4-x-150-1-roll/,178.0,3.56,2026-12-29
+DuPont,StraightFlash,Flashing,4 in x 150 ft,50,Dunn Lumber,https://www.dunnlumber.com/tyvek-dupont-straightflash-4-inches-x-150-feet-bwtyvsf150-tyvekstfl4.html,178.88,3.5776,2026-12-29
+DuPont,StraightFlash,Flashing,9 in x 125 ft,93.75,EMI Supply,https://www.emisupply.com/dup-tyflash9-dupont-straightflash-9-x-100,319.47,3.4077,2026-12-29
+DuPont,StraightFlash,Flashing,9 in x 125 ft,93.75,Benefast,https://benefast.com/product/dupont-tyflash9-tyvek-straightflash-flashing-9-x-125-1-roll/,322.0,3.4347,2026-12-29
+DuPont,DuPont Flashing Tape,Flashing,4 in x 75 ft,25,Builders Warehouse,https://builderswarehouse.com/dupont-tyvek-flashing-tape-4x75.html,43.4,1.736,2026-12-29
+DuPont,DuPont Flashing Tape,Flashing,4 in x 75 ft,25,Dunn Lumber,https://www.dunnlumber.com/tyvek-flashing-tape-4-inches-x-75-feet-bwtyvdf475-tyvekfltape475.html,64.88,2.5952,2026-12-29
+DuPont,DuPont Flashing Tape,Flashing,6 in x 75 ft,37.5,Home Improvement Supply,https://homeimprovementsupply.com/p-7910-dupont-tyvek-flashing-tape.aspx,62.35,1.6627,2026-12-29
+DuPont,DuPont Flashing Tape,Flashing,6 in x 75 ft,37.5,Dunn Lumber,https://www.dunnlumber.com/tyvek-flashing-tape-6-inches-x-75-feet-bwtyvdf675-tyvekfltape675.html,81.88,2.1835,2026-12-29
+DuPont,DuPont Flashing Tape,Flashing,12 in x 75 ft,75,Home Improvement Supply,https://homeimprovementsupply.com/p-7910-dupont-tyvek-flashing-tape.aspx,105.04,1.4005,2026-12-29
+DuPont,DuPont Flashing Tape,Flashing,12 in x 75 ft,75,Dunn Lumber,https://www.dunnlumber.com/tyvek-flashing-tape-12-inches-x-75-feet-bwtyvdf127-tyvekfltape1275.html,125.88,1.6784,2026-12-29
+DuPont,FlexWrap,Flexible flashing,6 in x 75 ft,37.5,Home Improvement Supply,https://homeimprovementsupply.com/p-7912-dupont-tyvek-flexwrap-nf.aspx,142.28,3.7941,2026-12-29
+DuPont,FlexWrap,Flexible flashing,9 in x 75 ft,56.25,Home Improvement Supply,https://homeimprovementsupply.com/p-7912-dupont-tyvek-flexwrap-nf.aspx,171.21,3.0437,2026-12-29
+DuPont,FlexWrap,Flexible flashing,9 in x 75 ft,56.25,Dunn Lumber,https://www.dunnlumber.com/tyvek-flexwrap-nf-flexible-flashing-9-inches-x-75-feet-roll-bwtyvfw09n-tyvekfl975nf.html,279.88,4.9756,2026-12-29
+DuPont,FlexWrap EZ,Flexible flashing,2.75 in x 15 ft,3.44,Home Improvement Supply,https://homeimprovementsupply.com/p-7911-dupont-tyvek-flexwrap-ez.aspx,21.43,6.2297,2026-12-29
+DuPont,FlexWrap EZ,Flexible flashing,2.75 in x 15 ft,3.44,Dunn Lumber,https://www.dunnlumber.com/tyvek-flexwrap-ez-flexible-flashing-2-3-4-inches-x-15-feet-bwtyvfwez3-tyvekflexez.html,29.88,8.686,2026-12-29
+DuPont,Tyvek Tape,Seam tape,1.88 in x 164 ft,25.66,Home Improvement Supply,https://homeimprovementsupply.com/p-7909-dupont-tyvek-tape.aspx,25.18,0.9813,2026-12-29
+DuPont,Tyvek Tape,Seam tape,2.82 in x 164 ft,38.49,Builders Warehouse,https://builderswarehouse.com/tyvek-tape-3x165.html,22.66,0.5887,2026-12-29
+DuPont,Tyvek Tape,Seam tape,2.82 in x 164 ft,38.49,Home Improvement Supply,https://homeimprovementsupply.com/p-7909-dupont-tyvek-tape.aspx,27.72,0.7202,2026-12-29
+DuPont,Tyvek Tape,Seam tape,2.82 in x 164 ft,38.49,Dunn Lumber,https://www.dunnlumber.com/tyvek-contractor-tape-3-inches-x-164-feet-tyvektape3.html,32.88,0.8542,2026-12-29
+DuPont,Tyvek Protec 120,Roofing underlayment,48 in x 250 ft,1000,Home Improvement Supply,https://homeimprovementsupply.com/p-7872-dupont-tyvek-protec-120-roof-underlayment.aspx,120.01,0.12,2026-12-29
+DuPont,Tyvek Protec 160,Roofing underlayment,48 in x 250 ft,1000,Home Improvement Supply,https://homeimprovementsupply.com/p-7873-dupont-tyvek-protec-160-roof-underlayment.aspx,144.33,0.1443,2026-12-29
+DuPont,Tyvek Protec 160,Roofing underlayment,48 in x 250 ft,1000,Dunn Lumber,https://www.dunnlumber.com/tyvek-protec-160-roofing-underlayment-48-inches-x-250-feet-covers-10-square-bwtyvrlp16-tyvekprotec160.html,211.88,0.2119,2026-12-29
+DuPont,Tyvek Protec 200,Roofing underlayment,48 in x 250 ft,1000,Home Improvement Supply,https://homeimprovementsupply.com/p-7874-dupont-tyvek-protec-200-roof-underlayment.aspx,185.24,0.1852,2026-12-29
+DuPont,Tyvek Protec PSU,Roofing underlayment,36 in x 67 ft,201,Home Improvement Supply,https://homeimprovementsupply.com/p-10793-dupont-tyvek-protec-psu-peel-and-stick-underlayment.aspx,136.75,0.6803,2026-12-29
+DuPont,Tyvek Roof Protector,Roofing underlayment,42 in x 286 ft,1001,Home Improvement Supply,https://homeimprovementsupply.com/p-7875-dupont-roof-protector-underlayment.aspx,89.28,0.0892,2026-12-29
+Henry,Blueskin VP100,Self-adhered membrane,48 in x 100 ft,400,Builders Warehouse,https://builderswarehouse.com/henry-he100gusa918-blueskin-vp100-self-adhered-weather-resistive-48x100.html,334.15,0.8354,2026-12-29
+Henry,Blueskin VP100,Self-adhered membrane,48 in x 100 ft,400,Shell Lumber,https://www.shelllumber.com/collections/vendors/products/blueskin-vp100-series-he100gusa918-air-barrier-membrane-100-ft-l-4-ft-w-blue-he100gusa918,412.38,1.031,2026-12-29
+Henry,Blueskin VP100,Self-adhered membrane,48 in x 100 ft,400,Dunn Lumber,https://www.dunnlumber.com/henry-blueskin-vp100-self-adhered-air-barrier-house-wrap-48-inches-x-100-feet-he100gusa918-henbsab48100.html,461.88,1.1547,2026-12-29
+Henry,WeatherSmart,Mechanically attached wrap,9 ft x 100 ft,900,Builders Warehouse,https://builderswarehouse.com/henry-he014ws790-weathersmart-fortifiber-house-wrap-9x100.html,205.71,0.2286,2026-12-29
+Henry,PlyDry Woven,Mechanically attached wrap,9 ft x 100 ft,900,Builders Warehouse,https://builderswarehouse.com/henry-fpd9100-ply-dry-woven-house-wrap-9x100.html,79.95,0.0888,2026-12-29
+Henry,Blueskin ZeroFlash,Flashing,4 in x 75 ft,25,Builders Warehouse,https://builderswarehouse.com/henry-blueskin-zero-flashing-4x75-roll.html,51.43,2.0572,2026-12-29
+Henry,Blueskin ZeroFlash,Flashing,6 in x 75 ft,37.5,Builders Warehouse,https://builderswarehouse.com/henry-blueskin-zero-flashing-6x75-roll.html,82.14,2.1904,2026-12-29
+Henry,Blueskin ZeroFlash,Flashing,9 in x 75 ft,56.25,Builders Warehouse,https://builderswarehouse.com/henry-blueskin-zero-flash-9x75-roll.html,129.29,2.2985,2026-12-29
+Benjamin Obdyke,HydroGap,Drainable wrap,5 ft x 100 ft,500,Builders Warehouse,https://builderswarehouse.com/siding/benjamin-obdyke-hydrogap-5x100.html,185.0,0.37,2026-12-29
+Benjamin Obdyke,HydroGap,Drainable wrap,9 ft x 100 ft,900,Builders Warehouse,https://builderswarehouse.com/benjamin-obdyke-hydrogap-9x100.html,316.61,0.3518,2026-12-29
+Benjamin Obdyke,HydroGap,Drainable wrap,9 ft x 100 ft,900,Dunn Lumber,https://www.dunnlumber.com/benjamin-obdyke-hydrogap-drainable-housewrap-9-x-100-bohg9100.html,428.89,0.4765,2026-12-29
+Benjamin Obdyke,HydroGap SA,Self-adhered membrane,4.75 ft x 80 ft,380,Builders Warehouse,https://builderswarehouse.com/benjamin-obdyke-hydrogap-sa-self-adhered-drainable-housewrap-4-75x80.html,512.45,1.3486,2026-12-29
+Benjamin Obdyke,HydroGap SA,Self-adhered membrane,4.75 ft x 80 ft,380,Dunn Lumber,https://www.dunnlumber.com/benjamin-obdyke-hydrogap-drainable-housewrap-4-75-x-80-bohgsa47580.html,665.86,1.7523,2026-12-29
+Benjamin Obdyke,BenWrap (FlatWrap HP),Mechanically attached wrap,9 ft x 100 ft,900,Builders Warehouse,https://builderswarehouse.com/benjamin-obdyke-benwrap-flatwrap-hp-housewrap-9x100-1.html,145.0,0.1611,2026-12-29
+Benjamin Obdyke,HydroFlash GP,Flashing,4 in x 82 ft,27.33,Builders Warehouse,https://builderswarehouse.com/benjamin-obdyke-hydroflash-flashing-tape-4x82.html,49.5,1.8112,2026-12-29
+Benjamin Obdyke,HydroFlash GP,Flashing,6 in x 82 ft,41,Builders Warehouse,https://builderswarehouse.com/benjamin-obdyke-hydroflash-flashing-tape-6x82.html,65.0,1.5854,2026-12-29
+Benjamin Obdyke,HydroFlash GP,Flashing,9 in x 82 ft,61.5,Builders Warehouse,https://builderswarehouse.com/benjamin-obdyke-hydroflash-flashing-tape-9x82.html,94.18,1.5314,2026-12-29
+Barricade,Barricade Wrap,Mechanically attached wrap,9 ft x 150 ft,1350,Super Arbor,https://superarbor.io/products/barricade-building-wrap-cross-woven-polyolefin-house-wrap-9-ft-x-150-ft-roll,177.36,0.1314,2026-12-29
+Huber ZIP System,ZIP System 7/16 wall sheathing,Integrated sheathing,4 ft x 8 ft panel,32,R.P. Lumber,https://shop.rplumber.com/c/building-materials/lumber-plywood/osb/p/zip-system-sheathing-4-x-8-x-716-wallroof,26.99,0.8434,2026-12-29
+Huber ZIP System,ZIP System flashing tape,Flashing,3.75 in x 90 ft,28.13,Builders Warehouse,https://builderswarehouse.com/huber-zip-system-flashing-tape-375x90.html,42.85,1.5233,2026-12-29
+Huber ZIP System,ZIP System flashing tape,Flashing,3.75 in x 90 ft,28.13,R.P. Lumber,https://shop.rplumber.com/search?q=zip%20tape,35.99,1.2794,2026-12-29
+Huber ZIP System,ZIP System flashing tape,Flashing,6 in x 75 ft,37.5,Builders Warehouse,https://builderswarehouse.com/huber-zip-system-flashing-tape-6x75.html,67.14,1.7904,2026-12-29
+Huber ZIP System,ZIP System stretch tape,Flexible flashing,6 in x 75 ft,37.5,Builders Warehouse,https://builderswarehouse.com/huber-zip-system-stretch-tape-6x75.html,185.83,4.9555,2026-12-29
+Huber ZIP System,ZIP System stretch tape,Flexible flashing,6 in x 75 ft,37.5,R.P. Lumber,https://shop.rplumber.com/search?q=zip%20tape,167.99,4.4797,2026-12-29

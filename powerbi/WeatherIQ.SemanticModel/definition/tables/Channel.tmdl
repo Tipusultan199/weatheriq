@@ -1,0 +1,50 @@
+/// Sales channels with the limit for special discounts.
+table Channel
+	lineageTag: 2cced5ad-f207-5adc-be9e-96794b71e495
+
+	column channel_id
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: ec999322-ecb4-505c-877d-4b0771a4a4ee
+		summarizeBy: none
+		sourceColumn: channel_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Channel
+		dataType: string
+		lineageTag: efe72d2b-f940-574b-a84b-29903558eeaf
+		summarizeBy: none
+		sourceColumn: Channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column Description
+		dataType: string
+		lineageTag: 08fff6a8-4d5b-5545-9e2c-3303be150e77
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Special Discount Limit'
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 06dd3f6e-02c5-531e-bb74-d47ba5b9ea56
+		summarizeBy: none
+		sourceColumn: Special Discount Limit
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Channel = m
+		mode: import
+		source =
+				// Sales channels with the limit for special discounts.
+				let
+				    Source = ReadCsv("channels.csv", {{"channel_id", Int64.Type}, {"channel_name", type text}, {"description", type text}, {"special_limit", Percentage.Type}}),
+				    Renamed = Table.RenameColumns(Source, {{"channel_name", "Channel"}, {"description", "Description"}, {"special_limit", "Special Discount Limit"}})
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table

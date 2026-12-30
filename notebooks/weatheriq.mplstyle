@@ -1,0 +1,29 @@
+# Same colors as the web application
+figure.facecolor: white
+figure.dpi: 110
+savefig.dpi: 110
+savefig.bbox: tight
+font.family: Arial, DejaVu Sans
+font.size: 10
+text.color: 10213A
+axes.edgecolor: B3BECB
+axes.labelcolor: 4C5B72
+axes.titlesize: 12
+axes.titleweight: bold
+axes.titlelocation: left
+axes.titlepad: 12
+axes.spines.top: False
+axes.spines.right: False
+axes.spines.left: False
+axes.grid: True
+axes.axisbelow: True
+axes.prop_cycle: cycler('color', ['00A19B', '27559C', 'E0891B', '8C5CC0', 'CF4D5E'])
+grid.color: E9EDF2
+grid.linewidth: 0.8
+xtick.color: B3BECB
+xtick.labelcolor: 4C5B72
+ytick.color: B3BECB
+ytick.labelcolor: 4C5B72
+ytick.major.size: 0
+lines.linewidth: 2
+legend.frameon: False

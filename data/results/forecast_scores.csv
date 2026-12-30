@@ -1,0 +1,109 @@
+split,model,family,mae,rmse,wape,bias,n
+validation,Average,Commercial Wraps,2161.93667,2481.75857,0.14648,0.14395,60
+validation,Average,Flexible Flashing,2046.26444,2887.77729,0.07569,-0.02864,60
+validation,Average,Fluid-Applied & Accessories,2627.63222,3277.57443,0.09113,0.03432,60
+validation,Average,Residential Wraps,3438.44611,4254.3003,0.05432,-0.01143,60
+validation,Average,Roofing Underlayments,871.24111,1071.86865,0.04023,0.00322,60
+validation,Average,Seam Tapes,5111.41056,6210.19663,0.05621,-0.0267,60
+validation,Average,Straight Flashing,3656.12889,4619.07434,0.07189,0.00463,60
+validation,Average,Total,10281.31667,13484.71104,0.03458,-0.0017,60
+validation,Prophet,Commercial Wraps,2249.14167,2502.10455,0.15239,0.15183,60
+validation,Prophet,Flexible Flashing,2111.90833,2924.05576,0.07812,-0.01264,60
+validation,Prophet,Fluid-Applied & Accessories,2266.89833,2926.05764,0.07862,0.00594,60
+validation,Prophet,Residential Wraps,4872.09,6194.64144,0.07698,-0.06037,60
+validation,Prophet,Roofing Underlayments,1101.92,1365.91487,0.05089,-0.02997,60
+validation,Prophet,Seam Tapes,10278.41667,11991.50953,0.11304,-0.09164,60
+validation,Prophet,Straight Flashing,5629.87667,6486.25987,0.1107,0.04455,60
+validation,Prophet,Total,16277.18167,20410.45007,0.05474,-0.02847,60
+validation,SARIMA,Commercial Wraps,1972.94833,2311.65889,0.13368,0.1277,60
+validation,SARIMA,Flexible Flashing,2353.75333,3204.20206,0.08706,-0.05581,60
+validation,SARIMA,Fluid-Applied & Accessories,3164.605,3863.86612,0.10975,0.05398,60
+validation,SARIMA,Residential Wraps,5676.72833,7195.66034,0.08969,0.04404,60
+validation,SARIMA,Roofing Underlayments,1014.52167,1194.11405,0.04685,0.01293,60
+validation,SARIMA,Seam Tapes,7241.61667,8774.5732,0.07964,0.02847,60
+validation,SARIMA,Straight Flashing,2956.31167,3902.42971,0.05813,-0.04481,60
+validation,SARIMA,Total,11188.93833,14011.78261,0.03763,0.01786,60
+validation,Seasonal naive,Commercial Wraps,1020.41667,1416.20969,0.06914,-0.03352,60
+validation,Seasonal naive,Flexible Flashing,3177.01667,4077.32644,0.11751,-0.03476,60
+validation,Seasonal naive,Fluid-Applied & Accessories,3722.53333,4691.0046,0.1291,-0.09421,60
+validation,Seasonal naive,Residential Wraps,5093.2,6479.45583,0.08047,-0.01431,60
+validation,Seasonal naive,Roofing Underlayments,1214.66667,1451.72959,0.05609,0.00124,60
+validation,Seasonal naive,Seam Tapes,5935.8,7338.99656,0.06528,-0.00868,60
+validation,Seasonal naive,Straight Flashing,4293.43333,5636.49814,0.08442,-0.03082,60
+validation,Seasonal naive,Total,13825.23333,21589.63302,0.04649,-0.02484,60
+validation,XGBoost,Commercial Wraps,2388.24333,2741.9605,0.16182,0.15233,60
+validation,XGBoost,Flexible Flashing,2643.35167,3387.26592,0.09777,-0.01747,60
+validation,XGBoost,Fluid-Applied & Accessories,2798.76667,3616.57433,0.09707,0.04303,60
+validation,XGBoost,Residential Wraps,3900.39333,5067.58302,0.06162,-0.01798,60
+validation,XGBoost,Roofing Underlayments,1224.38833,1489.70148,0.05654,0.02669,60
+validation,XGBoost,Seam Tapes,6339.41833,7933.0984,0.06972,-0.01693,60
+validation,XGBoost,Straight Flashing,4596.785,5482.73791,0.09038,0.01415,60
+validation,XGBoost,Total,15879.19333,20868.52027,0.0534,0.0055,60
+validation,XGBoost without indicators,Commercial Wraps,3119.98667,3408.81093,0.2114,0.2013,60
+validation,XGBoost without indicators,Flexible Flashing,2923.10333,3603.10073,0.10812,0.00726,60
+validation,XGBoost without indicators,Fluid-Applied & Accessories,3407.31833,4280.27725,0.11817,0.08374,60
+validation,XGBoost without indicators,Residential Wraps,4790.43833,6024.7689,0.07569,0.00724,60
+validation,XGBoost without indicators,Roofing Underlayments,1473.775,1764.36566,0.06806,0.04736,60
+validation,XGBoost without indicators,Seam Tapes,6772.18,8689.07711,0.07448,-0.00314,60
+validation,XGBoost without indicators,Straight Flashing,6008.77667,6920.92206,0.11815,0.05091,60
+validation,XGBoost without indicators,Total,21993.37167,26060.30944,0.07396,0.03151,60
+validation,Average,All families,2844.72286,3861.73982,0.06697,-0.0017,420
+validation,Prophet,All families,4072.8931,5969.92003,0.09588,-0.02847,420
+validation,SARIMA,All families,3482.92643,5013.77627,0.08199,0.01786,420
+validation,Seasonal naive,All families,3493.86667,4933.23443,0.08225,-0.02484,420
+validation,XGBoost,All families,3413.04952,4674.63675,0.08034,0.0055,420
+validation,XGBoost without indicators,All families,4070.7969,5421.29597,0.09583,0.03151,420
+test,Average,Commercial Wraps,910.59444,1139.50602,0.06125,0.03191,12
+test,Average,Flexible Flashing,1852.03056,1956.61441,0.07053,-0.01213,12
+test,Average,Fluid-Applied & Accessories,3083.03056,3664.09719,0.1034,0.07866,12
+test,Average,Residential Wraps,4680.525,5239.16002,0.08004,0.05667,12
+test,Average,Roofing Underlayments,1425.12222,1697.20626,0.06931,0.04126,12
+test,Average,Seam Tapes,3101.76389,3725.24016,0.03556,-0.02058,12
+test,Average,Straight Flashing,3596.95833,4325.84586,0.0782,0.0782,12
+test,Average,Total,9319.81944,12196.91774,0.03291,0.02989,12
+test,Prophet,Commercial Wraps,812.225,1075.38589,0.05463,0.02518,12
+test,Prophet,Flexible Flashing,2068.55,2412.26336,0.07878,0.03578,12
+test,Prophet,Fluid-Applied & Accessories,3586.06667,4337.66806,0.12027,0.10455,12
+test,Prophet,Residential Wraps,4604.70833,5278.36142,0.07874,0.06041,12
+test,Prophet,Roofing Underlayments,1354.08333,1614.46366,0.06586,0.03668,12
+test,Prophet,Seam Tapes,3003.91667,3606.18178,0.03444,0.0184,12
+test,Prophet,Straight Flashing,5810.65833,6439.42587,0.12633,0.12633,12
+test,Prophet,Total,16133.725,17810.12163,0.05697,0.05697,12
+test,SARIMA,Commercial Wraps,1138.75,1326.72606,0.07659,0.05172,12
+test,SARIMA,Flexible Flashing,1710.6,1935.1936,0.06515,-0.01254,12
+test,SARIMA,Fluid-Applied & Accessories,3569.975,4370.87266,0.11973,0.107,12
+test,SARIMA,Residential Wraps,4892.375,5585.49282,0.08366,0.06892,12
+test,SARIMA,Roofing Underlayments,1743.78333,1978.83941,0.08481,0.05657,12
+test,SARIMA,Seam Tapes,3524.65833,4336.30898,0.04041,-0.02844,12
+test,SARIMA,Straight Flashing,2431.225,3307.77911,0.05286,0.04825,12
+test,SARIMA,Total,9587.58333,12623.64234,0.03385,0.03023,12
+test,Seasonal naive,Commercial Wraps,779.0,1016.31368,0.0524,-0.01176,12
+test,Seasonal naive,Flexible Flashing,1639.5,1954.14257,0.06244,0.0026,12
+test,Seasonal naive,Fluid-Applied & Accessories,3256.91667,3767.91141,0.10923,-0.00863,12
+test,Seasonal naive,Residential Wraps,5453.75,6377.52359,0.09326,0.06462,12
+test,Seasonal naive,Roofing Underlayments,1942.75,2256.33207,0.09449,0.05264,12
+test,Seasonal naive,Seam Tapes,2965.91667,4983.7044,0.034,0.02381,12
+test,Seasonal naive,Straight Flashing,4015.66667,4600.08005,0.08731,0.08588,12
+test,Seasonal naive,Total,10524.33333,12921.99005,0.03716,0.03716,12
+test,XGBoost,Commercial Wraps,803.69167,1117.2869,0.05406,0.01884,12
+test,XGBoost,Flexible Flashing,2002.675,2463.68099,0.07627,-0.05962,12
+test,XGBoost,Fluid-Applied & Accessories,2318.46667,2667.05597,0.07776,0.02442,12
+test,XGBoost,Residential Wraps,4755.775,5292.49818,0.08133,0.04068,12
+test,XGBoost,Roofing Underlayments,1299.93333,1624.65041,0.06322,0.03053,12
+test,XGBoost,Seam Tapes,5178.7,5937.18759,0.05937,-0.05171,12
+test,XGBoost,Straight Flashing,2965.175,3602.61928,0.06447,0.06003,12
+test,XGBoost,Total,9198.3,10794.10485,0.03248,0.00247,12
+test,XGBoost without indicators,Commercial Wraps,894.825,1152.3355,0.06019,0.01284,12
+test,XGBoost without indicators,Flexible Flashing,2061.11667,2609.35082,0.0785,0.05394,12
+test,XGBoost without indicators,Fluid-Applied & Accessories,2652.83333,3091.70887,0.08897,0.05666,12
+test,XGBoost without indicators,Residential Wraps,4979.5,5432.22009,0.08515,0.04617,12
+test,XGBoost without indicators,Roofing Underlayments,1462.15833,1900.09726,0.07111,0.05046,12
+test,XGBoost without indicators,Seam Tapes,4021.69167,4977.80411,0.04611,0.03319,12
+test,XGBoost without indicators,Straight Flashing,4248.06667,4863.76545,0.09236,0.09236,12
+test,XGBoost without indicators,Total,14300.99167,18221.17187,0.0505,0.05006,12
+test,Average,All families,2664.28929,3411.57872,0.06585,0.02989,84
+test,Prophet,All families,3034.31548,3977.24201,0.075,0.05697,84
+test,SARIMA,All families,2715.90952,3575.07678,0.06713,0.03023,84
+test,Seasonal naive,All families,2864.78571,3978.70422,0.07081,0.03716,84
+test,XGBoost,All families,2760.63095,3651.0337,0.06824,0.00247,84
+test,XGBoost without indicators,All families,2902.88452,3765.43272,0.07175,0.05006,84

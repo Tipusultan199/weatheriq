@@ -1,0 +1,36 @@
+{
+ "champion": "Average",
+ "validation_origins": [
+  "2023-11",
+  "2024-02",
+  "2024-05",
+  "2024-08",
+  "2024-11"
+ ],
+ "test_months": [
+  "2025-12",
+  "2026-11"
+ ],
+ "validation_wape": {
+  "Seasonal naive": 0.0822,
+  "SARIMA": 0.082,
+  "Prophet": 0.0959,
+  "XGBoost": 0.0803,
+  "Average": 0.067,
+  "XGBoost without indicators": 0.0958
+ },
+ "test_wape": {
+  "Seasonal naive": 0.0708,
+  "SARIMA": 0.0671,
+  "Prophet": 0.075,
+  "XGBoost": 0.0682,
+  "Average": 0.0659,
+  "XGBoost without indicators": 0.0718
+ },
+ "test_coverage": {
+  "80": 0.823,
+  "95": 1.0
+ },
+ "test_wape_total": 0.0329,
+ "test_bias": 0.0299
+}

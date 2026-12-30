@@ -1,0 +1,74 @@
+/// The same forecast for all products together. Interval limits of families must not be added up.
+table 'Forecast Total'
+	isHidden
+	lineageTag: b330a53c-1f33-51b8-899a-573ee2f60d3d
+
+	column month
+		dataType: dateTime
+		isHidden
+		lineageTag: becf7e74-4bc7-5f83-b8f6-0cd6b833605e
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column units
+		dataType: int64
+		isHidden
+		lineageTag: cba197a8-0825-5f99-8e0d-235bf790bea1
+		summarizeBy: none
+		sourceColumn: units
+
+		annotation SummarizationSetBy = Automatic
+
+	column low_80
+		dataType: int64
+		isHidden
+		lineageTag: 99167074-5792-5ddf-97c6-7c82de0ddead
+		summarizeBy: none
+		sourceColumn: low_80
+
+		annotation SummarizationSetBy = Automatic
+
+	column high_80
+		dataType: int64
+		isHidden
+		lineageTag: ab788c70-9d64-5b14-94bf-d14b9501fbc9
+		summarizeBy: none
+		sourceColumn: high_80
+
+		annotation SummarizationSetBy = Automatic
+
+	column low_95
+		dataType: int64
+		isHidden
+		lineageTag: 4ad0307d-d0fe-5116-935d-3db369baa95f
+		summarizeBy: none
+		sourceColumn: low_95
+
+		annotation SummarizationSetBy = Automatic
+
+	column high_95
+		dataType: int64
+		isHidden
+		lineageTag: 25a5aa7e-a688-5120-8e58-5050915f1d70
+		summarizeBy: none
+		sourceColumn: high_95
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Forecast Total' = m
+		mode: import
+		source =
+				// The same forecast for all products together. Interval limits of families must not be added up.
+				let
+				    Source = ReadCsv("forecast_total.csv", {
+				        {"month", type date}, {"units", Int64.Type},
+				        {"low_80", Int64.Type}, {"high_80", Int64.Type}, {"low_95", Int64.Type}, {"high_95", Int64.Type}
+				    })
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

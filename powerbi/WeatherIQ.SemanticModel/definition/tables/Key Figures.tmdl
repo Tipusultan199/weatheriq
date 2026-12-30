@@ -1,0 +1,627 @@
+/// Home table of all measures. It has no data of its own.
+table 'Key Figures'
+	lineageTag: 9d2a41ed-925f-5586-b187-4ab81a76fb96
+
+	/// Sales at list price, before any discount.
+	measure 'List Sales' = SUM ( Sales[list_sales] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales
+		lineageTag: 8d5173f2-3a72-59cb-849b-2251c7a5cd3d
+
+	/// Trade discount, volume discount and promotions.
+	measure 'Standard Discounts' = SUM ( Sales[trade_discount] ) + SUM ( Sales[volume_discount] ) + SUM ( Sales[promotions] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales
+		lineageTag: 8a883fc4-2416-52a9-88c3-0a2a50238b2a
+
+	/// Special discounts granted on single orders.
+	measure 'Special Discounts' = SUM ( Sales[special_discount] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales
+		lineageTag: 9a1db6bd-5edc-542f-9a0b-47ede31463bd
+
+	/// List sales less all discounts on the invoice.
+	measure 'Invoiced Sales' = [List Sales] - [Standard Discounts] - [Special Discounts]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales
+		lineageTag: 14cfcfd0-02bb-58fa-83ff-6a3e9e38cdf6
+
+	/// Rebates booked with the sale.
+	measure Rebates = SUM ( Sales[rebates] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales
+		lineageTag: 519c024d-b9ca-52e3-8f27-d7ffa983acc1
+
+	/// Cash discounts for early payment.
+	measure 'Cash Discounts' = SUM ( Sales[cash_discounts] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales
+		lineageTag: 5fdc2dba-a104-53a6-8cab-36aa40080b88
+
+	/// Credits for returned goods, booked on the month of the sale.
+	measure Returns = SUM ( Sales[returns] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales
+		lineageTag: 64be54cb-be14-5f9b-a4e4-97b94e3ddd4e
+
+	/// Invoiced sales less rebates, cash discounts and returns.
+	measure 'Net Sales' = [Invoiced Sales] - [Rebates] - [Cash Discounts] - [Returns]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales
+		lineageTag: bca3dfc6-dc80-521e-a2c1-5a48e828b343
+
+	/// Units sold.
+	measure Units = SUM ( Sales[units] )
+		formatString: #,0
+		displayFolder: Sales
+		lineageTag: 115a9e52-1150-5e4d-bebf-379356894c01
+
+	/// Square feet covered by the units sold.
+	measure 'Area Sold' = SUMX ( Sales, Sales[units] * RELATED ( Product[Coverage (sq ft)] ) )
+		formatString: #,0
+		displayFolder: Sales
+		lineageTag: e2e3a414-c960-5648-bf54-66a6d653d608
+
+	/// Net sales per unit. It moves with the product mix as well as with prices.
+	measure 'Average Net Price' = DIVIDE ( [Net Sales], [Units] )
+		formatString: \$#,0.00
+		displayFolder: Sales
+		lineageTag: 6ab13c23-0247-5655-8b9c-3d169e819c89
+
+	/// Net sales per square foot.
+	measure 'Net Price per Sq Ft' = DIVIDE ( [Net Sales], [Area Sold] )
+		formatString: \$#,0.000
+		displayFolder: Sales
+		lineageTag: d538e7cc-0e42-50d8-bf7f-4f70f9b5ea79
+
+	/// Share of the list price that remains as net sales.
+	measure 'Price Realization' = DIVIDE ( [Net Sales], [List Sales] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Sales
+		lineageTag: 392935b1-f843-5af3-b722-7072dc1a41b5
+
+	/// Material cost of the units sold.
+	measure 'Material Cost' = SUM ( Sales[material_cost] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Profit
+		lineageTag: 8360da8b-a398-5875-8e2b-a6cc467acb3d
+
+	/// Conversion cost and plant overhead of the units sold.
+	measure 'Plant Cost' = SUM ( Sales[conversion_cost] ) + SUM ( Sales[plant_overhead] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Profit
+		lineageTag: 2894e1e8-ce54-55b9-bc49-e02add69c134
+
+	/// Material, conversion and plant overhead.
+	measure 'Cost of Goods Sold' = [Material Cost] + [Plant Cost]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Profit
+		lineageTag: 92e84a39-f6b1-5bfc-b259-89ea44b6d676
+
+	/// Net sales less cost of goods sold.
+	measure 'Gross Profit' = [Net Sales] - [Cost of Goods Sold]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Profit
+		lineageTag: 72f8a427-95ef-5c03-b2fd-bbc4c2e2e14c
+
+	/// Gross profit as a share of net sales.
+	measure 'Gross Margin' = DIVIDE ( [Gross Profit], [Net Sales] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Profit
+		lineageTag: 8ce8c4ad-93ca-5123-ac28-2db2da386b93
+
+	/// Outbound freight.
+	measure Freight = SUM ( Sales[freight] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Profit
+		lineageTag: 63d4fd79-00ac-547b-8e44-0c63d0eed618
+
+	/// Sales commission.
+	measure Commission = SUM ( Sales[commission] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Profit
+		lineageTag: 35cb6a75-7bd2-57e1-8524-2ecf5ada74bd
+
+	/// Gross profit less freight and commission.
+	measure Contribution = [Gross Profit] - [Freight] - [Commission]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Profit
+		lineageTag: 21b0c58a-a6bc-5793-9d97-0bc74b7e761c
+
+	/// Contribution as a share of net sales.
+	measure 'Contribution Margin' = DIVIDE ( [Contribution], [Net Sales] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Profit
+		lineageTag: 6b321456-8b2f-5f64-afec-19d813b1aadb
+
+	/// TRUE when the data cover the same period one year earlier. Without this check, "all years" would be compared with a shorter period.
+	measure Comparable =
+			VAR FirstMonth = CALCULATE ( MIN ( Sales[month] ), ALL ( Sales ) )
+			RETURN
+			    MIN ( 'Date'[Date] ) >= EDATE ( FirstMonth, 12 )
+		isHidden
+		displayFolder: Last year
+		lineageTag: dea38fa2-d483-59ea-bde7-4be1120a85ef
+
+	/// Net sales in the same months one year earlier. Months without sales yet are left out.
+	measure 'Net Sales Last Year' =
+			IF (
+			    [Comparable],
+			    CALCULATE ( [Net Sales], CALCULATETABLE ( DATEADD ( 'Date'[Date], -1, YEAR ), 'Date'[Has Sales] = TRUE () ) )
+			)
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Last year
+		lineageTag: 491075b7-695f-59cc-9dcb-89235a2c7056
+
+	/// Growth of net sales over the same months one year earlier.
+	measure 'Net Sales vs Last Year' = DIVIDE ( [Net Sales] - [Net Sales Last Year], [Net Sales Last Year] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Last year
+		lineageTag: 7ad6f6b9-a0df-5896-8de8-7de062869009
+
+	/// Gross profit in the same months one year earlier.
+	measure 'Gross Profit Last Year' =
+			IF (
+			    [Comparable],
+			    CALCULATE ( [Gross Profit], CALCULATETABLE ( DATEADD ( 'Date'[Date], -1, YEAR ), 'Date'[Has Sales] = TRUE () ) )
+			)
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Last year
+		lineageTag: 27181fa4-7d98-53cd-89d5-975f7a4f96ab
+
+	/// Growth of gross profit over the same months one year earlier.
+	measure 'Gross Profit vs Last Year' = DIVIDE ( [Gross Profit] - [Gross Profit Last Year], [Gross Profit Last Year] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Last year
+		lineageTag: 50208df3-e0a7-5f06-b6fc-7c272f1bc3ad
+
+	/// Gross margin in the same months one year earlier.
+	measure 'Gross Margin Last Year' = DIVIDE ( [Gross Profit Last Year], [Net Sales Last Year] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Last year
+		lineageTag: f938a667-b319-5ca0-af86-d78fcf2c5b13
+
+	/// Change of the gross margin in percentage points.
+	measure 'Gross Margin Change' = IF ( NOT ISBLANK ( [Gross Margin Last Year] ), ( [Gross Margin] - [Gross Margin Last Year] ) * 100 )
+		formatString: +0.0 "pts";-0.0 "pts";0.0 "pts"
+		displayFolder: Last year
+		lineageTag: 50769790-ca2d-5862-9ffc-4d93fb3e8bd2
+
+	/// Contribution in the same months one year earlier.
+	measure 'Contribution Last Year' =
+			IF (
+			    [Comparable],
+			    CALCULATE ( [Contribution], CALCULATETABLE ( DATEADD ( 'Date'[Date], -1, YEAR ), 'Date'[Has Sales] = TRUE () ) )
+			)
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Last year
+		lineageTag: 3a02f7e9-a31a-5c73-80e6-e13e7e4259e3
+
+	/// Growth of contribution over the same months one year earlier.
+	measure 'Contribution vs Last Year' = DIVIDE ( [Contribution] - [Contribution Last Year], [Contribution Last Year] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Last year
+		lineageTag: 45e2fb85-5ba5-559a-ba70-a1fc5379367f
+
+	/// Units in the same months one year earlier.
+	measure 'Units Last Year' =
+			IF (
+			    [Comparable],
+			    CALCULATE ( [Units], CALCULATETABLE ( DATEADD ( 'Date'[Date], -1, YEAR ), 'Date'[Has Sales] = TRUE () ) )
+			)
+		formatString: #,0
+		displayFolder: Last year
+		lineageTag: abe4863c-8862-5f26-9412-2202cd97bec2
+
+	/// Change of units over the same months one year earlier.
+	measure 'Units vs Last Year' = DIVIDE ( [Units] - [Units Last Year], [Units Last Year] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Last year
+		lineageTag: 6c618f8b-dd11-5b02-b56d-8303e607e32a
+
+	/// Net sales of the last month in the selection against the month before.
+	measure 'Net Sales vs Prior Month' =
+			VAR LastMonth = MAX ( Sales[month] )
+			VAR LastSales = CALCULATE ( [Net Sales], ALL ( 'Date' ), 'Date'[Month] = LastMonth )
+			VAR PriorSales = CALCULATE ( [Net Sales], ALL ( 'Date' ), 'Date'[Month] = EDATE ( LastMonth, -1 ) )
+			RETURN
+			    DIVIDE ( LastSales - PriorSales, PriorSales )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Trend
+		lineageTag: 7d852e41-5597-5b1b-a9bc-c727cea36459
+
+	/// Net sales since January 1.
+	measure 'Net Sales Year to Date' = TOTALYTD ( [Net Sales], 'Date'[Date] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Trend
+		lineageTag: 781962d3-8d29-5d15-a034-6d126f16fc6e
+
+	/// Net sales of the 12 months that end with the last month in the selection.
+	measure 'Net Sales Rolling 12 Months' =
+			VAR LastMonth = MAX ( Sales[month] )
+			RETURN
+			    IF ( NOT ISBLANK ( LastMonth ), CALCULATE ( [Net Sales], DATESINPERIOD ( 'Date'[Date], EOMONTH ( LastMonth, 0 ), -12, MONTH ) ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Trend
+		lineageTag: 4a4b2d7c-9ebd-59a9-9e20-e2d999c089cc
+
+	/// TRUE when the selection has a budget: budgets exist by month, family and region, not by product or channel.
+	measure 'Budget Exists' =
+			COUNTROWS ( Product ) = CALCULATE ( COUNTROWS ( Product ), ALL ( Product ), VALUES ( Family[Family] ) )
+			    && COUNTROWS ( Channel ) = COUNTROWS ( ALL ( Channel ) )
+		isHidden
+		displayFolder: Budget
+		lineageTag: 805057e8-7066-5fe0-ad00-6b18c4be66b5
+
+	/// Budgeted net sales. Blank by product or channel, because no such budget exists.
+	measure 'Budget Net Sales' = IF ( [Budget Exists], SUM ( Budget[net_sales] ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Budget
+		lineageTag: 16200bc8-feb4-5ef9-b71d-a68d265e0077
+
+	/// Budgeted gross profit. Blank by product or channel, because no such budget exists.
+	measure 'Budget Gross Profit' = IF ( [Budget Exists], SUM ( Budget[gross_profit] ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Budget
+		lineageTag: 5d6923b3-d3a1-5a79-9cbe-688cc2d42ab8
+
+	/// Net sales against budget.
+	measure 'Net Sales vs Budget' = DIVIDE ( [Net Sales] - [Budget Net Sales], [Budget Net Sales] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Budget
+		lineageTag: ac7024c0-890e-515b-a151-6d814bb3a8fc
+
+	/// Gross profit against budget.
+	measure 'Gross Profit vs Budget' = DIVIDE ( [Gross Profit] - [Budget Gross Profit], [Budget Gross Profit] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Budget
+		lineageTag: 81d535a0-c361-584b-83d8-9224fa2f477b
+
+	/// Special discounts as a share of list sales.
+	measure 'Special Discount Rate' = DIVIDE ( [Special Discounts], [List Sales] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Discount control
+		lineageTag: bf3eda3a-5e1b-5a25-8ec5-13e083b33ec4
+
+	/// Special discounts without an approval code, plus the part above the limit of the channel.
+	measure 'Unapproved Discounts' = SUM ( Sales[unapproved_discount] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Discount control
+		lineageTag: b1bf79b4-c53e-5d96-a87a-51a033ed2aaa
+
+	/// Unapproved discounts as a share of all special discounts.
+	measure 'Unapproved Share' = DIVIDE ( [Unapproved Discounts], [Special Discounts] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Discount control
+		lineageTag: 251c9d0c-b846-5e1a-a4c5-4ea7737677ef
+
+	/// Rebates as a share of invoiced sales.
+	measure 'Rebate Rate' = DIVIDE ( [Rebates], [Invoiced Sales] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Discount control
+		lineageTag: 3b851d18-31e4-5554-a52a-9a7c16b869e4
+
+	/// Sales that count toward a rebate.
+	measure 'Eligible Sales' = SUM ( 'Rebate Statements'[eligible_sales] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Rebate statements
+		lineageTag: b1869a4c-6b0c-5346-991d-bc50d0bfb229
+
+	/// Rebates accrued at the agreed tier.
+	measure 'Rebates Accrued' = SUM ( 'Rebate Statements'[accrued] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Rebate statements
+		lineageTag: 04ebe590-1166-5a14-bd98-2add889b74fa
+
+	/// Rebates earned at the tier the partner really reached.
+	measure 'Rebates Earned' = SUM ( 'Rebate Statements'[earned] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Rebate statements
+		lineageTag: 0296362c-0ac5-5cd8-bf1f-3dcba1f4b6f2
+
+	/// Rebates paid.
+	measure 'Rebates Paid' = SUM ( 'Rebate Statements'[paid] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Rebate statements
+		lineageTag: cd36bffd-7041-5ad3-96ee-e59d3f2f644a
+
+	/// Earned in quarters that are not paid yet.
+	measure 'Rebates Due' = CALCULATE ( [Rebates Earned] - [Rebates Paid], 'Rebate Statements'[Status] = "Open" )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Rebate statements
+		lineageTag: 317b6aa2-5f8b-5b93-9d02-0890ae7f8063
+
+	/// Paid above the earned amount in closed quarters, statement by statement.
+	measure 'Rebates Overpaid' = SUMX ( 'Rebate Statements', IF ( 'Rebate Statements'[Status] = "Paid" && 'Rebate Statements'[paid] > 'Rebate Statements'[earned], 'Rebate Statements'[paid] - 'Rebate Statements'[earned] ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Rebate statements
+		lineageTag: 3a59a8ec-5b19-5f01-b3e0-a9e6f2621381
+
+	/// Price waterfall from list sales to contribution. The total of all steps is the contribution.
+	measure 'Waterfall Value' =
+			SUMX (
+			    VALUES ( 'Waterfall Step'[Waterfall Step] ),
+			    SWITCH (
+			        'Waterfall Step'[Waterfall Step],
+			        "List sales", [List Sales],
+			        "Trade discount", - SUM ( Sales[trade_discount] ),
+			        "Volume discount", - SUM ( Sales[volume_discount] ),
+			        "Promotions", - SUM ( Sales[promotions] ),
+			        "Special discounts", - [Special Discounts],
+			        "Rebates", - [Rebates],
+			        "Cash discounts", - [Cash Discounts],
+			        "Returns", - [Returns],
+			        "Material", - [Material Cost],
+			        "Conversion", - SUM ( Sales[conversion_cost] ),
+			        "Plant overhead", - SUM ( Sales[plant_overhead] ),
+			        "Freight", - [Freight],
+			        "Commission", - [Commission]
+			    )
+			)
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Charts
+		lineageTag: 31ae0d28-e5ac-5324-8737-d1f7948da5ec
+
+	/// Profit effect of selling more or fewer units, at last year's average profit per unit.
+	measure 'Volume Effect' = ( [Units] - [Units Last Year] ) * DIVIDE ( [Gross Profit Last Year], [Units Last Year] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Profit bridge
+		lineageTag: a82cab49-c99b-5049-931d-62fb4ef96e77
+
+	/// Profit effect of a different mix of products, regions and channels, at last year's profit per unit. New combinations count here.
+	measure 'Mix Effect' =
+			VAR AllUnits = [Units]
+			VAR AllUnitsLastYear = [Units Last Year]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( AllUnitsLastYear ),
+			        SUMX (
+			            CROSSJOIN ( VALUES ( Product[SKU] ), VALUES ( Region[Region] ), VALUES ( Channel[Channel] ) ),
+			            VAR UnitsLastYear = [Units Last Year]
+			            RETURN
+			                IF (
+			                    ISBLANK ( UnitsLastYear ),
+			                    [Gross Profit],
+			                    ( [Units] - UnitsLastYear * AllUnits / AllUnitsLastYear ) * DIVIDE ( [Gross Profit Last Year], UnitsLastYear )
+			                )
+			        )
+			    )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Profit bridge
+		lineageTag: 3c36a162-0a37-5054-8034-bebaade6dc9e
+
+	/// Amount behind a price or cost step of the bridge. Discounts and costs are negative.
+	measure 'Bridge Amount' =
+			SWITCH (
+			    IF ( HASONEVALUE ( 'Bridge Step'[Bridge Step] ), VALUES ( 'Bridge Step'[Bridge Step] ) ),
+			    "List price", [List Sales],
+			    "Standard discounts", - [Standard Discounts],
+			    "Special discounts", - [Special Discounts],
+			    "Rebates and cash discounts", - [Rebates] - [Cash Discounts],
+			    "Returns", - [Returns],
+			    "Material cost", - [Material Cost],
+			    "Conversion and overhead", - [Plant Cost]
+			)
+		formatString: \$#,0;(\$#,0);\$#,0
+		isHidden
+		displayFolder: Profit bridge
+		lineageTag: eb5496e8-b474-52cf-a466-fb6b900aff32
+
+	/// Change of a price or cost per unit, times this year's units, for products sold in both years.
+	measure 'Rate Effect' =
+			VAR LastYear = CALCULATETABLE ( DATEADD ( 'Date'[Date], -1, YEAR ), 'Date'[Has Sales] = TRUE () )
+			RETURN
+			    SUMX (
+			        CROSSJOIN ( VALUES ( Product[SKU] ), VALUES ( Region[Region] ), VALUES ( Channel[Channel] ) ),
+			        VAR UnitsSold = [Units]
+			        VAR UnitsLastYear = CALCULATE ( [Units], LastYear )
+			        RETURN
+			            IF ( UnitsSold > 0 && UnitsLastYear > 0, [Bridge Amount] - CALCULATE ( [Bridge Amount], LastYear ) * UnitsSold / UnitsLastYear )
+			    )
+		formatString: \$#,0;(\$#,0);\$#,0
+		isHidden
+		displayFolder: Profit bridge
+		lineageTag: d33c89d1-d0a8-5377-8076-d37738ed1096
+
+	/// Price-volume-mix bridge from last year's to this year's gross profit. The total of all steps is this year's gross profit.
+	measure 'Bridge Value' =
+			IF (
+			    [Comparable],
+			    SUMX (
+			        VALUES ( 'Bridge Step'[Bridge Step] ),
+			        SWITCH (
+			            'Bridge Step'[Bridge Step],
+			            "Last year", [Gross Profit Last Year],
+			            "Volume", [Volume Effect],
+			            "Mix", [Mix Effect],
+			            [Rate Effect]
+			        )
+			    )
+			)
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Charts
+		lineageTag: 8f7db4a9-8e82-5b2e-ab26-3c5fd7e25c38
+
+	/// Estimated price elasticity of one product family: the change in volume, in percent, when the price rises 1%.
+	measure Elasticity = IF ( HASONEVALUE ( Family[Family] ), MAX ( Family[Price Elasticity] ) )
+		formatString: #,0.00
+		displayFolder: Price what-if
+		lineageTag: 055a7e48-0918-53bc-a60f-bee43efb1384
+
+	/// Price change chosen in the slicer, otherwise 0%.
+	measure 'Selected Price Change' = IF ( HASONEVALUE ( 'Price Change'[Price Change] ), VALUES ( 'Price Change'[Price Change] ), 0 )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Price what-if
+		lineageTag: e5f48f98-6986-5af2-91fb-ef03b9499a3e
+
+	/// Units after the price change, with the estimated elasticity of each family.
+	measure 'Simulated Units' =
+			VAR Change = [Selected Price Change]
+			RETURN
+			    SUMX ( Family, [Units] * POWER ( 1 + Change, Family[Price Elasticity] ) )
+		formatString: #,0
+		displayFolder: Price what-if
+		lineageTag: 0b9b53eb-f263-5226-9537-fa62cdd5fd27
+
+	/// Net sales after the price change. Discount rates stay the same.
+	measure 'Simulated Net Sales' =
+			VAR Change = [Selected Price Change]
+			RETURN
+			    SUMX ( Family, [Net Sales] * ( 1 + Change ) * POWER ( 1 + Change, Family[Price Elasticity] ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Price what-if
+		lineageTag: 812a373f-4e22-50b5-8d5c-349dadfeabb8
+
+	/// Contribution after the price change. Unit costs and freight per unit stay the same, commission follows sales.
+	measure 'Simulated Contribution' =
+			VAR Change = [Selected Price Change]
+			RETURN
+			    SUMX (
+			        Family,
+			        ( ( [Net Sales] - [Commission] ) * ( 1 + Change ) - [Cost of Goods Sold] - [Freight] ) * POWER ( 1 + Change, Family[Price Elasticity] )
+			    )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Price what-if
+		lineageTag: fb270206-8b1d-55dd-9336-d419e3346f9f
+
+	/// Change of the contribution caused by the price change.
+	measure 'Contribution Effect of Price' = [Simulated Contribution] - [Contribution]
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Price what-if
+		lineageTag: c96c9549-18f7-5f51-b183-bff23de35c3c
+
+	/// Products with a recommended price increase.
+	measure 'Products to Reprice' = CALCULATE ( COUNTROWS ( 'Price Actions' ), 'Price Actions'[Decision] = "Raise" || 'Price Actions'[Decision] = "Catch up" )
+		formatString: #,0
+		displayFolder: Price actions
+		lineageTag: da9a8323-fe0e-53b5-aa5f-5af52e3b2bf8
+
+	/// Expected contribution effect of the recommended price increases in one year.
+	measure 'Yearly Price Effect' =
+			CALCULATE (
+			    SUM ( 'Price Actions'[contribution_effect] ),
+			    'Price Actions'[Decision] = "Raise" || 'Price Actions'[Decision] = "Catch up"
+			)
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Price actions
+		lineageTag: 41aa341d-cdb3-5b0e-839f-a3fb94471577
+
+	/// Recommended list price change. Shown for single products only.
+	measure 'Recommended Price Change' = IF ( HASONEVALUE ( 'Price Actions'[sku_id] ), SUM ( 'Price Actions'[price_change] ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Price actions
+		lineageTag: 9a27e73b-2e5d-5354-ba76-551450fa7532
+
+	/// Expected contribution effect of the listed price change in one year.
+	measure 'Expected Price Effect' = SUM ( 'Price Actions'[contribution_effect] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Price actions
+		lineageTag: 0020444d-4810-51a9-a521-9be5bf5cfc6e
+
+	/// Housing units with a building permit in the last 12 months (Census Bureau).
+	measure Permits = SUM ( State[permits_12m] )
+		formatString: #,0
+		displayFolder: Market
+		lineageTag: 47ccdf38-7991-5507-ba00-90a106b770d5
+
+	/// Building permits against the 12 months before.
+	measure 'Permit Growth' = DIVIDE ( SUM ( State[permits_12m] ) - SUM ( State[permits_prior_12m] ), SUM ( State[permits_prior_12m] ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Market
+		lineageTag: bbe80583-ad7d-57b8-b9f9-64e8152234c2
+
+	/// Distributors with a branch in the state.
+	measure Distributors = SUM ( State[distributors] )
+		formatString: #,0
+		displayFolder: Market
+		lineageTag: d77bb14c-9432-5d08-948a-08bdee0b929d
+
+	/// Building permits per distributor: a high number points to thin coverage.
+	measure 'Permits per Distributor' = DIVIDE ( [Permits], [Distributors] )
+		formatString: #,0
+		displayFolder: Market
+		lineageTag: 03362338-ae6e-5d52-97cd-65e5f6d1983d
+
+	/// Sales against what the state would buy at the national average per permit. 1.00 is average.
+	measure 'Penetration Index' = DIVIDE ( SUM ( State[net_sales_12m] ), SUM ( State[average_sales_12m] ) )
+		formatString: #,0.00
+		displayFolder: Market
+		lineageTag: 758032ed-aae8-5719-9964-415b609bc206
+
+	/// Extra yearly sales if states below average reached the national average per permit.
+	measure 'Sales Potential' = SUM ( State[headroom] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Market
+		lineageTag: 4a3943cd-f859-5e9a-b8f5-a2ff2a833283
+
+	/// Forecast units for the next 12 months.
+	measure 'Forecast Units' = SUM ( Forecast[units] )
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: 30c0abc0-3e51-551c-b0b8-a9e44454561f
+
+	/// Lower limit of the 80% interval. Shown for single months, for one family or for all products.
+	measure 'Forecast Low 80%' =
+			IF (
+			    HASONEVALUE ( 'Date'[Month] ),
+			    IF (
+			        COUNTROWS ( Family ) = COUNTROWS ( ALL ( Family ) ),
+			        SUM ( 'Forecast Total'[low_80] ),
+			        IF ( HASONEVALUE ( Family[Family] ), SUM ( Forecast[low_80] ) )
+			    )
+			)
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: 8bc5629f-8961-5f7f-a2b8-2a6753a2fed4
+
+	/// Upper limit of the 80% interval. Shown for single months, for one family or for all products.
+	measure 'Forecast High 80%' =
+			IF (
+			    HASONEVALUE ( 'Date'[Month] ),
+			    IF (
+			        COUNTROWS ( Family ) = COUNTROWS ( ALL ( Family ) ),
+			        SUM ( 'Forecast Total'[high_80] ),
+			        IF ( HASONEVALUE ( Family[Family] ), SUM ( Forecast[high_80] ) )
+			    )
+			)
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: a3727309-334c-574b-aabb-5b019d38f336
+
+	/// Units sold in the last 12 months with data, whatever period is selected.
+	measure 'Units Last 12 Months' = CALCULATE ( [Units], ALL ( 'Date' ), 'Date'[Period] = "Last 12 months" )
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: c26c1119-5505-5b6a-a5df-df54dbd723d4
+
+	/// Forecast for the next 12 months, whatever period is selected.
+	measure 'Forecast Next 12 Months' = CALCULATE ( [Forecast Units], ALL ( 'Date' ) )
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: 0147a3f3-6ae0-5efa-8d78-62a150bb25bb
+
+	/// Forecast for the next 12 months against the last 12 months.
+	measure 'Forecast Growth' = DIVIDE ( [Forecast Next 12 Months] - [Units Last 12 Months], [Units Last 12 Months] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Forecast
+		lineageTag: 12b288ff-934a-50a6-af7a-445fac3f5407
+
+	column Note
+		dataType: string
+		isHidden
+		lineageTag: 6fabf086-b0d2-5bce-a792-7370fa2ad754
+		summarizeBy: none
+		sourceColumn: Note
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Key Figures' = m
+		mode: import
+		source =
+				// Home table of all measures. It has no data of its own.
+				let
+				    Source = #table(type table [Note = text], {{"All measures live in this table."}})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+# Generated data (rebuild with: python -m weatheriq generate)
+data/raw/
+data/generated/
+# Frontend
+node_modules/
+frontend/dist/
+frontend/dist-demo/
+# Power BI keeps these per computer
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+# Local settings
+.env
+.vscode/
+.idea/
+*.log
+~$*

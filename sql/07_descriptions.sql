@@ -1,0 +1,404 @@
+-- Descriptions of all tables and columns, stored in the database: psql shows them with \d+, and
+-- `python tools/data_dictionary.py` turns them into docs/data_dictionary.md. A test fails if one is missing.
+-- The tables of 05_models.sql and 06_forecast.sql carry their descriptions there.
+
+COMMENT ON SCHEMA market IS 'Real public data. Every row can be traced to a public page or file.';
+COMMENT ON SCHEMA core IS 'Synthetic commercial data and estimated list prices and costs. No real DuPont figures.';
+COMMENT ON SCHEMA mart IS 'Metrics and model results, calculated from market and core. All pages, files and the assistant read from here.';
+COMMENT ON SCHEMA app IS 'Work state that users change in the application.';
+COMMENT ON SCHEMA audit IS 'Data sources and the results of the data checks.';
+
+-- market ------------------------------------------------------------------------------------------
+COMMENT ON TABLE market.states IS 'One row per US state with its region, population and rainfall.';
+COMMENT ON COLUMN market.states.state IS 'Postal code of the state';
+COMMENT ON COLUMN market.states.state_name IS 'Name of the state';
+COMMENT ON COLUMN market.states.fips IS 'Two-digit FIPS code, joins the map';
+COMMENT ON COLUMN market.states.region IS 'Census region: Northeast, Midwest, South or West';
+COMMENT ON COLUMN market.states.division IS 'Census division (nine)';
+COMMENT ON COLUMN market.states.population IS 'Residents, Census estimate for 2026';
+COMMENT ON COLUMN market.states.precip_normal_in IS 'Mean yearly precipitation 1901-2000 in inches, NOAA; no value for Alaska and Hawaii';
+
+COMMENT ON TABLE market.permits IS 'New homes authorized by building permits, by state and month. Census Bureau, not seasonally adjusted.';
+COMMENT ON COLUMN market.permits.month IS 'First day of the month';
+COMMENT ON COLUMN market.permits.state IS 'Postal code of the state';
+COMMENT ON COLUMN market.permits.units_1 IS 'Homes in single-family buildings';
+COMMENT ON COLUMN market.permits.units_2to4 IS 'Homes in buildings with two to four units';
+COMMENT ON COLUMN market.permits.units_5plus IS 'Homes in buildings with five or more units';
+COMMENT ON COLUMN market.permits.value_1_kusd IS 'Construction value of single-family homes, thousand USD';
+COMMENT ON COLUMN market.permits.value_total_kusd IS 'Construction value of all authorized homes, thousand USD';
+
+COMMENT ON TABLE market.series IS 'Catalog of the national time series in market.macro.';
+COMMENT ON COLUMN market.series.series_id IS 'Code of the series at its publisher; C30_ codes are short names for Census construction spending';
+COMMENT ON COLUMN market.series.name IS 'Name of the series';
+COMMENT ON COLUMN market.series.source IS 'Publisher';
+COMMENT ON COLUMN market.series.unit IS 'Unit of the values';
+COMMENT ON COLUMN market.series.seasonally_adjusted IS 'True if the publisher removed the season';
+COMMENT ON COLUMN market.series.release_lag_months IS 'Months between the reported month and its first publication; the forecast uses a value only after this delay';
+COMMENT ON COLUMN market.series.url IS 'Page of the series';
+COMMENT ON COLUMN market.series.last_month IS 'Newest month in this data set';
+COMMENT ON COLUMN market.series.retrieved IS 'Day of the download';
+
+COMMENT ON TABLE market.macro IS 'Monthly values of the national time series.';
+COMMENT ON COLUMN market.macro.series_id IS 'Code of the series, see market.series';
+COMMENT ON COLUMN market.macro.month IS 'First day of the month';
+COMMENT ON COLUMN market.macro.value IS 'Published value in the unit of the series; revised values replace the first ones';
+
+COMMENT ON TABLE market.product_specs IS 'Published specifications of the DuPont product lines in the portfolio.';
+COMMENT ON COLUMN market.product_specs.product_line IS 'Product line, joins core.products';
+COMMENT ON COLUMN market.product_specs.perms_method_a IS 'Water vapor permeance in US perms, ASTM E96 method A';
+COMMENT ON COLUMN market.product_specs.perms_method_b IS 'Water vapor permeance in US perms, ASTM E96 method B';
+COMMENT ON COLUMN market.product_specs.water_resistance_cm IS 'Hydrostatic head in centimeters of water';
+COMMENT ON COLUMN market.product_specs.water_note IS 'Test method or published note on water resistance';
+COMMENT ON COLUMN market.product_specs.uv_days IS 'Days the product may stay exposed to sunlight';
+COMMENT ON COLUMN market.product_specs.basis_weight_oz_yd2 IS 'Weight in ounces per square yard';
+COMMENT ON COLUMN market.product_specs.air_note IS 'Published air penetration value with its test method';
+COMMENT ON COLUMN market.product_specs.warranty IS 'Published warranty, or where to find it if the page gives no clear term';
+COMMENT ON COLUMN market.product_specs.install_method IS 'How the product is fastened';
+COMMENT ON COLUMN market.product_specs.spec_url IS 'Page with the specification';
+COMMENT ON COLUMN market.product_specs.retrieved IS 'Day the page was read';
+
+COMMENT ON TABLE market.competitor_specs IS 'Published specifications of competing wraps and sheathing systems next to the DuPont wraps.';
+COMMENT ON COLUMN market.competitor_specs.brand IS 'Manufacturer or brand';
+COMMENT ON COLUMN market.competitor_specs.product IS 'Product name';
+COMMENT ON COLUMN market.competitor_specs.category IS 'Group for the comparison, for example mechanically attached or drainable wrap';
+COMMENT ON COLUMN market.competitor_specs.perms IS 'Water vapor permeance in US perms';
+COMMENT ON COLUMN market.competitor_specs.perms_note IS 'Test method or limit of the published permeance';
+COMMENT ON COLUMN market.competitor_specs.water_resistance_cm IS 'Hydrostatic head in centimeters of water, if published';
+COMMENT ON COLUMN market.competitor_specs.water_note IS 'Test method or published note on water resistance';
+COMMENT ON COLUMN market.competitor_specs.uv_days IS 'Days the product may stay exposed to sunlight';
+COMMENT ON COLUMN market.competitor_specs.warranty IS 'Published warranty';
+COMMENT ON COLUMN market.competitor_specs.warranty_years IS 'Length of the warranty in years, if published';
+COMMENT ON COLUMN market.competitor_specs.install_method IS 'How the product is fastened';
+COMMENT ON COLUMN market.competitor_specs.labor_note IS 'What the installation needs';
+COMMENT ON COLUMN market.competitor_specs.distribution_note IS 'Sales channels named on public pages';
+COMMENT ON COLUMN market.competitor_specs.spec_url IS 'Page with the specification';
+COMMENT ON COLUMN market.competitor_specs.retrieved IS 'Day the page was read';
+
+COMMENT ON TABLE market.retail_prices IS 'Public prices of single retailer listings on one day. Not a price history and not a price to distributors.';
+COMMENT ON COLUMN market.retail_prices.brand IS 'Brand on the listing';
+COMMENT ON COLUMN market.retail_prices.product IS 'Product on the listing';
+COMMENT ON COLUMN market.retail_prices.category IS 'Group for the comparison';
+COMMENT ON COLUMN market.retail_prices.size IS 'Package size on the listing';
+COMMENT ON COLUMN market.retail_prices.coverage_sqft IS 'Square feet per package, calculated from the size';
+COMMENT ON COLUMN market.retail_prices.retailer IS 'Seller';
+COMMENT ON COLUMN market.retail_prices.url IS 'Page of the listing';
+COMMENT ON COLUMN market.retail_prices.price_usd IS 'Shelf price per package in USD, before tax and shipping';
+COMMENT ON COLUMN market.retail_prices.usd_per_sqft IS 'Shelf price per square foot';
+COMMENT ON COLUMN market.retail_prices.retrieved IS 'Day the page was read';
+
+COMMENT ON TABLE market.page_findings IS 'Differences found on public product pages, each with the quoted text, to be confirmed by the owner of the page.';
+COMMENT ON COLUMN market.page_findings.finding_id IS 'Number of the finding';
+COMMENT ON COLUMN market.page_findings.product IS 'Product of the page';
+COMMENT ON COLUMN market.page_findings.page_url IS 'Page that was read';
+COMMENT ON COLUMN market.page_findings.check_type IS 'Kind of difference, for example label or conflicting value';
+COMMENT ON COLUMN market.page_findings.quoted_text IS 'Text on the page';
+COMMENT ON COLUMN market.page_findings.observation IS 'What does not fit';
+COMMENT ON COLUMN market.page_findings.suggested_action IS 'Proposed next step';
+COMMENT ON COLUMN market.page_findings.retrieved IS 'Day the page was read';
+
+-- core --------------------------------------------------------------------------------------------
+COMMENT ON TABLE core.channels IS 'The five sales channels.';
+COMMENT ON COLUMN core.channels.channel_id IS 'Number of the channel';
+COMMENT ON COLUMN core.channels.channel_name IS 'Name of the channel';
+COMMENT ON COLUMN core.channels.description IS 'Who buys through the channel';
+
+COMMENT ON TABLE core.distribution_centers IS 'The five invented distribution centers.';
+COMMENT ON COLUMN core.distribution_centers.dc IS 'Code of the distribution center';
+COMMENT ON COLUMN core.distribution_centers.location IS 'City and state';
+
+COMMENT ON TABLE core.products IS 'The 50 products. Names and sizes are public; item codes are invented.';
+COMMENT ON COLUMN core.products.sku_id IS 'Number of the product';
+COMMENT ON COLUMN core.products.sku_code IS 'Item code: product line, width and length';
+COMMENT ON COLUMN core.products.product_name IS 'Product name with its size';
+COMMENT ON COLUMN core.products.product_line IS 'Product line, joins market.product_specs';
+COMMENT ON COLUMN core.products.family IS 'One of seven product families';
+COMMENT ON COLUMN core.products.width_in IS 'Width in inches';
+COMMENT ON COLUMN core.products.length_ft IS 'Length in feet';
+COMMENT ON COLUMN core.products.unit IS 'Sales unit: roll, pail, cartridge or sausage';
+COMMENT ON COLUMN core.products.coverage_sqft IS 'Square feet covered by one sales unit';
+COMMENT ON COLUMN core.products.weight_lb IS 'Weight of one sales unit in pounds';
+COMMENT ON COLUMN core.products.retail_anchor_usd IS 'Retail price in 2026 that anchors the synthetic list price';
+COMMENT ON COLUMN core.products.price_basis IS 'public: read from a retailer page. estimated: derived from a similar product';
+COMMENT ON COLUMN core.products.spec_url IS 'Public product page';
+
+COMMENT ON TABLE core.legacy_products IS 'Four invented discontinued items that still appear in some listings.';
+COMMENT ON COLUMN core.legacy_products.sku_code IS 'Old item code';
+COMMENT ON COLUMN core.legacy_products.product_name IS 'Name of the discontinued item';
+COMMENT ON COLUMN core.legacy_products.replaced_by IS 'Item code of the successor';
+COMMENT ON COLUMN core.legacy_products.discontinued_on IS 'Last day of sale';
+
+COMMENT ON TABLE core.distributors IS 'The 150 invented distributors.';
+COMMENT ON COLUMN core.distributors.distributor_id IS 'Number of the distributor';
+COMMENT ON COLUMN core.distributors.distributor_name IS 'Invented name';
+COMMENT ON COLUMN core.distributors.state IS 'State of the distributor';
+COMMENT ON COLUMN core.distributors.dc IS 'Distribution center that supplies it';
+COMMENT ON COLUMN core.distributors.agreement_tier IS 'Rebate tier in the agreement';
+
+COMMENT ON TABLE core.customers IS 'The 2,000 invented customers.';
+COMMENT ON COLUMN core.customers.customer_id IS 'Number of the customer';
+COMMENT ON COLUMN core.customers.customer_name IS 'Invented name';
+COMMENT ON COLUMN core.customers.customer_type IS 'Lumberyard, specialty installer, retail account, production builder, commercial contractor or online reseller';
+COMMENT ON COLUMN core.customers.channel_id IS 'Sales channel';
+COMMENT ON COLUMN core.customers.state IS 'State of the customer';
+COMMENT ON COLUMN core.customers.trade_discount IS 'Agreed standard discount as a share of the list price';
+COMMENT ON COLUMN core.customers.cash_discount IS 'Discount for early payment as a share of invoiced sales';
+COMMENT ON COLUMN core.customers.distributor_id IS 'Distributor that serves the customer; empty for direct accounts';
+COMMENT ON COLUMN core.customers.customer_since IS 'First month as a customer';
+COMMENT ON COLUMN core.customers.active IS 'False if the customer has stopped buying';
+
+COMMENT ON TABLE core.campaigns IS 'The 40 invented marketing campaigns.';
+COMMENT ON COLUMN core.campaigns.campaign_id IS 'Number of the campaign';
+COMMENT ON COLUMN core.campaigns.campaign_name IS 'Name with product family, region and start';
+COMMENT ON COLUMN core.campaigns.campaign_type IS 'One of six types, for example contractor training or price promotion';
+COMMENT ON COLUMN core.campaigns.family IS 'Promoted product family';
+COMMENT ON COLUMN core.campaigns.region IS 'Region of the campaign';
+COMMENT ON COLUMN core.campaigns.start_month IS 'First month';
+COMMENT ON COLUMN core.campaigns.end_month IS 'Last month';
+COMMENT ON COLUMN core.campaigns.budget_usd IS 'Approved budget in USD';
+COMMENT ON COLUMN core.campaigns.actual_spend_usd IS 'Money spent in USD';
+COMMENT ON COLUMN core.campaigns.leads IS 'Contacts won by the campaign';
+COMMENT ON COLUMN core.campaigns.promo_discount IS 'Price reduction during the campaign as a share of the list price';
+
+COMMENT ON TABLE core.discount_policy IS 'Highest special discount that a sales manager may approve, by channel.';
+COMMENT ON COLUMN core.discount_policy.channel_id IS 'Sales channel';
+COMMENT ON COLUMN core.discount_policy.special_limit IS 'Limit as a share of gross sales';
+
+COMMENT ON TABLE core.rebate_tiers IS 'Rebate program for distributors.';
+COMMENT ON COLUMN core.rebate_tiers.tier IS 'Name of the tier';
+COMMENT ON COLUMN core.rebate_tiers.min_yearly_sales IS 'Eligible sales per year needed for the tier, USD';
+COMMENT ON COLUMN core.rebate_tiers.rebate_rate IS 'Rebate as a share of eligible sales';
+
+COMMENT ON TABLE core.price_list IS 'Estimated list price and unit cost by product, region and month. List price = retail anchor x 0.72; costs follow real price indices.';
+COMMENT ON COLUMN core.price_list.month IS 'First day of the month';
+COMMENT ON COLUMN core.price_list.sku_id IS 'Product';
+COMMENT ON COLUMN core.price_list.region IS 'Census region';
+COMMENT ON COLUMN core.price_list.list_price IS 'List price per sales unit, USD';
+COMMENT ON COLUMN core.price_list.unit_cost IS 'Material, conversion and overhead cost per sales unit, USD';
+
+COMMENT ON TABLE core.order_lines IS 'The 500,000 synthetic sales transactions. One row is one product on one order.';
+COMMENT ON COLUMN core.order_lines.line_id IS 'Number of the order line';
+COMMENT ON COLUMN core.order_lines.order_id IS 'Order; an order has one or more lines';
+COMMENT ON COLUMN core.order_lines.line_no IS 'Position on the order';
+COMMENT ON COLUMN core.order_lines.order_date IS 'Day of the order';
+COMMENT ON COLUMN core.order_lines.customer_id IS 'Customer';
+COMMENT ON COLUMN core.order_lines.distributor_id IS 'Distributor; empty for direct sales';
+COMMENT ON COLUMN core.order_lines.sku_id IS 'Product';
+COMMENT ON COLUMN core.order_lines.channel_id IS 'Sales channel';
+COMMENT ON COLUMN core.order_lines.dc IS 'Distribution center that shipped the line';
+COMMENT ON COLUMN core.order_lines.quantity IS 'Sales units';
+COMMENT ON COLUMN core.order_lines.list_price IS 'List price per unit on the order date, USD';
+COMMENT ON COLUMN core.order_lines.gross_sales IS 'Quantity x list price, USD';
+COMMENT ON COLUMN core.order_lines.trade_discount IS 'Standard discount, USD';
+COMMENT ON COLUMN core.order_lines.volume_discount IS 'Discount for large orders, USD';
+COMMENT ON COLUMN core.order_lines.promo_discount IS 'Campaign discount, USD';
+COMMENT ON COLUMN core.order_lines.special_discount IS 'Discount granted for this order only, USD';
+COMMENT ON COLUMN core.order_lines.special_discount_pct IS 'Special discount as a share of gross sales';
+COMMENT ON COLUMN core.order_lines.approval_code IS 'Approval of the special discount; empty if nobody approved it';
+COMMENT ON COLUMN core.order_lines.invoiced_sales IS 'Gross sales less the four discounts, USD';
+COMMENT ON COLUMN core.order_lines.rebate IS 'Rebate accrued for the line, USD';
+COMMENT ON COLUMN core.order_lines.cash_discount IS 'Discount for early payment, USD';
+COMMENT ON COLUMN core.order_lines.material_cost IS 'Material cost, USD';
+COMMENT ON COLUMN core.order_lines.conversion_cost IS 'Production cost without material, USD';
+COMMENT ON COLUMN core.order_lines.overhead_cost IS 'Plant overhead, USD';
+COMMENT ON COLUMN core.order_lines.freight_cost IS 'Outbound freight, USD';
+COMMENT ON COLUMN core.order_lines.commission IS 'Sales commission, USD';
+COMMENT ON COLUMN core.order_lines.rush_order IS 'True if the order was shipped with express freight';
+
+COMMENT ON TABLE core.returns IS 'Returned goods. At most one return per order line.';
+COMMENT ON COLUMN core.returns.return_id IS 'Number of the return';
+COMMENT ON COLUMN core.returns.line_id IS 'Order line';
+COMMENT ON COLUMN core.returns.return_date IS 'Day of the return';
+COMMENT ON COLUMN core.returns.quantity IS 'Units returned';
+COMMENT ON COLUMN core.returns.reason IS 'One of five reasons';
+COMMENT ON COLUMN core.returns.credit IS 'Credit note, USD';
+
+COMMENT ON TABLE core.rebates IS 'Rebate statements by partner and quarter.';
+COMMENT ON COLUMN core.rebates.rebate_id IS 'Number of the statement';
+COMMENT ON COLUMN core.rebates.partner_type IS 'D for distributor, C for customer with an account program';
+COMMENT ON COLUMN core.rebates.partner_id IS 'Number of the distributor or customer';
+COMMENT ON COLUMN core.rebates.eligible_sales IS 'Sales that count for the rebate, USD';
+COMMENT ON COLUMN core.rebates.accrued IS 'Amount booked with the orders, USD';
+COMMENT ON COLUMN core.rebates.agreement_tier IS 'Tier in the agreement';
+COMMENT ON COLUMN core.rebates.earned_tier IS 'Tier reached with the yearly rate of sales over the last four quarters';
+COMMENT ON COLUMN core.rebates.earned IS 'Rebate at the earned tier, with a bonus for strong growth, USD';
+COMMENT ON COLUMN core.rebates.paid IS 'Amount paid, USD';
+COMMENT ON COLUMN core.rebates.status IS 'Paid or Open';
+COMMENT ON COLUMN core.rebates.quarter_start IS 'First day of the quarter';
+
+COMMENT ON TABLE core.inventory IS 'Stock movements by month, distribution center and product.';
+COMMENT ON COLUMN core.inventory.month IS 'First day of the month';
+COMMENT ON COLUMN core.inventory.dc IS 'Distribution center';
+COMMENT ON COLUMN core.inventory.sku_id IS 'Product';
+COMMENT ON COLUMN core.inventory.opening_units IS 'Units at the start of the month';
+COMMENT ON COLUMN core.inventory.received_units IS 'Units received from the plant';
+COMMENT ON COLUMN core.inventory.expedited_units IS 'Units brought in by express delivery to avoid a stockout';
+COMMENT ON COLUMN core.inventory.shipped_units IS 'Units shipped to customers';
+COMMENT ON COLUMN core.inventory.closing_units IS 'Units at the end of the month';
+COMMENT ON COLUMN core.inventory.lead_time_days IS 'Days from order to delivery';
+
+COMMENT ON TABLE core.budget IS 'Budget by month, product family and region.';
+COMMENT ON COLUMN core.budget.month IS 'First day of the month';
+COMMENT ON COLUMN core.budget.family IS 'Product family';
+COMMENT ON COLUMN core.budget.region IS 'Census region';
+COMMENT ON COLUMN core.budget.net_sales IS 'Planned net sales, USD';
+COMMENT ON COLUMN core.budget.gross_profit IS 'Planned gross profit, USD';
+COMMENT ON COLUMN core.budget.units IS 'Planned units';
+
+COMMENT ON TABLE core.listings IS 'Product records in five invented systems, with planted errors for the product data checks.';
+COMMENT ON COLUMN core.listings.listing_id IS 'Number of the record';
+COMMENT ON COLUMN core.listings.system IS 'ERP item master, product website, distributor portal, retailer feed or sales catalog';
+COMMENT ON COLUMN core.listings.sku_code IS 'Item code in the system';
+COMMENT ON COLUMN core.listings.product_name IS 'Product name in the system';
+COMMENT ON COLUMN core.listings.status IS 'Status of the listing';
+COMMENT ON COLUMN core.listings.width_value IS 'Width in the unit of the next column';
+COMMENT ON COLUMN core.listings.width_unit IS 'Unit of the width';
+COMMENT ON COLUMN core.listings.length_value IS 'Length in the unit of the next column';
+COMMENT ON COLUMN core.listings.length_unit IS 'Unit of the length';
+COMMENT ON COLUMN core.listings.perm_rating IS 'Water vapor permeance in US perms';
+COMMENT ON COLUMN core.listings.weight_lb IS 'Weight in pounds';
+COMMENT ON COLUMN core.listings.uv_days IS 'Days of sunlight exposure';
+COMMENT ON COLUMN core.listings.warranty IS 'Warranty text';
+COMMENT ON COLUMN core.listings.price_usd IS 'Listed price, USD';
+COMMENT ON COLUMN core.listings.distributor IS 'Distributor named in the listing';
+COMMENT ON COLUMN core.listings.image_url IS 'Product picture; empty if it is missing';
+COMMENT ON COLUMN core.listings.updated_on IS 'Day of the last change';
+
+-- mart: views on sales and stock -------------------------------------------------------------------
+COMMENT ON MATERIALIZED VIEW mart.sales_line IS 'Every order line with all price, cost and profit steps. The one place where the metrics are defined.';
+COMMENT ON COLUMN mart.sales_line.line_id IS 'Order line';
+COMMENT ON COLUMN mart.sales_line.order_id IS 'Order';
+COMMENT ON COLUMN mart.sales_line.order_date IS 'Day of the order';
+COMMENT ON COLUMN mart.sales_line.month IS 'First day of the month';
+COMMENT ON COLUMN mart.sales_line.customer_id IS 'Customer';
+COMMENT ON COLUMN mart.sales_line.distributor_id IS 'Distributor; empty for direct sales';
+COMMENT ON COLUMN mart.sales_line.sku_id IS 'Product';
+COMMENT ON COLUMN mart.sales_line.sku_code IS 'Item code';
+COMMENT ON COLUMN mart.sales_line.family IS 'Product family';
+COMMENT ON COLUMN mart.sales_line.product_line IS 'Product line';
+COMMENT ON COLUMN mart.sales_line.channel_id IS 'Number of the sales channel';
+COMMENT ON COLUMN mart.sales_line.channel IS 'Name of the sales channel';
+COMMENT ON COLUMN mart.sales_line.state IS 'State of the customer';
+COMMENT ON COLUMN mart.sales_line.region IS 'Census region';
+COMMENT ON COLUMN mart.sales_line.division IS 'Census division';
+COMMENT ON COLUMN mart.sales_line.dc IS 'Distribution center';
+COMMENT ON COLUMN mart.sales_line.units IS 'Sales units';
+COMMENT ON COLUMN mart.sales_line.sqft IS 'Square feet of product';
+COMMENT ON COLUMN mart.sales_line.gross_sales IS 'Units x list price, USD';
+COMMENT ON COLUMN mart.sales_line.trade_discount IS 'Standard discount, USD';
+COMMENT ON COLUMN mart.sales_line.volume_discount IS 'Discount for large orders, USD';
+COMMENT ON COLUMN mart.sales_line.promo_discount IS 'Campaign discount, USD';
+COMMENT ON COLUMN mart.sales_line.special_discount IS 'Discount granted for this order only, USD';
+COMMENT ON COLUMN mart.sales_line.leakage IS 'Special discount without approval, or the part above the limit of the channel, USD';
+COMMENT ON COLUMN mart.sales_line.invoiced_sales IS 'Gross sales less trade, volume, campaign and special discounts, USD';
+COMMENT ON COLUMN mart.sales_line.rebate IS 'Accrued rebate, USD';
+COMMENT ON COLUMN mart.sales_line.cash_discount IS 'Discount for early payment, USD';
+COMMENT ON COLUMN mart.sales_line.returns IS 'Credit for returned goods, booked on the original line, USD';
+COMMENT ON COLUMN mart.sales_line.net_sales IS 'Invoiced sales less rebate, cash discount and returns, USD';
+COMMENT ON COLUMN mart.sales_line.material_cost IS 'Material cost, USD';
+COMMENT ON COLUMN mart.sales_line.conversion_cost IS 'Production cost without material, USD';
+COMMENT ON COLUMN mart.sales_line.overhead_cost IS 'Plant overhead, USD';
+COMMENT ON COLUMN mart.sales_line.cogs IS 'Cost of goods sold: material, conversion and overhead, USD';
+COMMENT ON COLUMN mart.sales_line.gross_profit IS 'Net sales less cost of goods sold, USD';
+COMMENT ON COLUMN mart.sales_line.freight_cost IS 'Outbound freight, USD';
+COMMENT ON COLUMN mart.sales_line.commission IS 'Sales commission, USD';
+COMMENT ON COLUMN mart.sales_line.contribution IS 'Gross profit less freight and commission, USD';
+COMMENT ON COLUMN mart.sales_line.rush_order IS 'True if shipped with express freight';
+
+COMMENT ON MATERIALIZED VIEW mart.sales_cube IS 'The sales lines added up by month, product, channel and state. Source of the dashboard, Excel and Power BI.';
+COMMENT ON COLUMN mart.sales_cube.month IS 'First day of the month';
+COMMENT ON COLUMN mart.sales_cube.sku_id IS 'Product';
+COMMENT ON COLUMN mart.sales_cube.sku_code IS 'Item code';
+COMMENT ON COLUMN mart.sales_cube.family IS 'Product family';
+COMMENT ON COLUMN mart.sales_cube.product_line IS 'Product line';
+COMMENT ON COLUMN mart.sales_cube.channel IS 'Sales channel';
+COMMENT ON COLUMN mart.sales_cube.state IS 'State of the customer';
+COMMENT ON COLUMN mart.sales_cube.region IS 'Census region';
+COMMENT ON COLUMN mart.sales_cube.lines IS 'Number of order lines';
+COMMENT ON COLUMN mart.sales_cube.orders IS 'Number of orders in the cell; do not add up over products';
+COMMENT ON COLUMN mart.sales_cube.units IS 'Sales units';
+COMMENT ON COLUMN mart.sales_cube.sqft IS 'Square feet of product';
+COMMENT ON COLUMN mart.sales_cube.gross_sales IS 'Units x list price, USD';
+COMMENT ON COLUMN mart.sales_cube.trade_discount IS 'Standard discount, USD';
+COMMENT ON COLUMN mart.sales_cube.volume_discount IS 'Discount for large orders, USD';
+COMMENT ON COLUMN mart.sales_cube.promo_discount IS 'Campaign discount, USD';
+COMMENT ON COLUMN mart.sales_cube.special_discount IS 'Discount granted for single orders, USD';
+COMMENT ON COLUMN mart.sales_cube.leakage IS 'Special discount without approval, or the part above the limit, USD';
+COMMENT ON COLUMN mart.sales_cube.invoiced_sales IS 'Gross sales less the four discounts, USD';
+COMMENT ON COLUMN mart.sales_cube.rebate IS 'Accrued rebate, USD';
+COMMENT ON COLUMN mart.sales_cube.cash_discount IS 'Discount for early payment, USD';
+COMMENT ON COLUMN mart.sales_cube.returns IS 'Credit for returned goods, USD';
+COMMENT ON COLUMN mart.sales_cube.net_sales IS 'Invoiced sales less rebate, cash discount and returns, USD';
+COMMENT ON COLUMN mart.sales_cube.material_cost IS 'Material cost, USD';
+COMMENT ON COLUMN mart.sales_cube.conversion_cost IS 'Production cost without material, USD';
+COMMENT ON COLUMN mart.sales_cube.overhead_cost IS 'Plant overhead, USD';
+COMMENT ON COLUMN mart.sales_cube.cogs IS 'Cost of goods sold, USD';
+COMMENT ON COLUMN mart.sales_cube.gross_profit IS 'Net sales less cost of goods sold, USD';
+COMMENT ON COLUMN mart.sales_cube.freight_cost IS 'Outbound freight, USD';
+COMMENT ON COLUMN mart.sales_cube.commission IS 'Sales commission, USD';
+COMMENT ON COLUMN mart.sales_cube.contribution IS 'Gross profit less freight and commission, USD';
+
+COMMENT ON VIEW mart.inventory_status IS 'Stock at the end of the last month with safety stock and reorder point.';
+COMMENT ON COLUMN mart.inventory_status.month IS 'Last month in the data';
+COMMENT ON COLUMN mart.inventory_status.dc IS 'Distribution center';
+COMMENT ON COLUMN mart.inventory_status.location IS 'City and state of the distribution center';
+COMMENT ON COLUMN mart.inventory_status.sku_id IS 'Product';
+COMMENT ON COLUMN mart.inventory_status.sku_code IS 'Item code';
+COMMENT ON COLUMN mart.inventory_status.product_name IS 'Product name';
+COMMENT ON COLUMN mart.inventory_status.family IS 'Product family';
+COMMENT ON COLUMN mart.inventory_status.closing_units IS 'Units in stock';
+COMMENT ON COLUMN mart.inventory_status.lead_time_days IS 'Days from order to delivery';
+COMMENT ON COLUMN mart.inventory_status.avg_3m IS 'Mean monthly shipments of the last three months';
+COMMENT ON COLUMN mart.inventory_status.sd_12m IS 'Standard deviation of monthly shipments, last 12 months';
+COMMENT ON COLUMN mart.inventory_status.expedited_12m IS 'Units brought in by express delivery, last 12 months';
+COMMENT ON COLUMN mart.inventory_status.days_of_supply IS 'Days until the stock is used up at the current pace';
+COMMENT ON COLUMN mart.inventory_status.safety_stock IS '1.65 standard deviations over the lead time (95% service level)';
+COMMENT ON COLUMN mart.inventory_status.reorder_point IS 'Shipments during the lead time plus safety stock';
+COMMENT ON COLUMN mart.inventory_status.stock_value IS 'Units in stock x unit cost, USD';
+
+-- app and audit ------------------------------------------------------------------------------------
+COMMENT ON TABLE app.listing_issues IS 'Errors found by the product data checks, with the state of their correction.';
+COMMENT ON COLUMN app.listing_issues.issue_id IS 'Number of the issue';
+COMMENT ON COLUMN app.listing_issues.listing_id IS 'Record with the error';
+COMMENT ON COLUMN app.listing_issues.system IS 'System that holds the record';
+COMMENT ON COLUMN app.listing_issues.sku_code IS 'Item code';
+COMMENT ON COLUMN app.listing_issues.issue IS 'Kind of error';
+COMMENT ON COLUMN app.listing_issues.field IS 'Field with the error';
+COMMENT ON COLUMN app.listing_issues.severity IS 'High, Medium or Low';
+COMMENT ON COLUMN app.listing_issues.found IS 'Value in the system';
+COMMENT ON COLUMN app.listing_issues.expected IS 'Value in the product master or data sheet';
+COMMENT ON COLUMN app.listing_issues.action IS 'Proposed correction';
+COMMENT ON COLUMN app.listing_issues.owner IS 'Responsible team';
+COMMENT ON COLUMN app.listing_issues.status IS 'Open, In review, Corrected or Dismissed';
+COMMENT ON COLUMN app.listing_issues.note IS 'Note of the person who worked on it';
+COMMENT ON COLUMN app.listing_issues.updated_at IS 'Time of the last change';
+
+COMMENT ON TABLE app.launch_tasks IS 'Launch plan of the hypothetical product EcoShield.';
+COMMENT ON COLUMN app.launch_tasks.task_id IS 'Number of the task';
+COMMENT ON COLUMN app.launch_tasks.phase IS 'Phase of the launch';
+COMMENT ON COLUMN app.launch_tasks.task IS 'Task or gate';
+COMMENT ON COLUMN app.launch_tasks.department IS 'Responsible department';
+COMMENT ON COLUMN app.launch_tasks.start_date IS 'Planned start';
+COMMENT ON COLUMN app.launch_tasks.due_date IS 'Planned end';
+COMMENT ON COLUMN app.launch_tasks.depends_on IS 'Tasks that must be finished first';
+COMMENT ON COLUMN app.launch_tasks.is_gate IS 'True for a decision gate';
+COMMENT ON COLUMN app.launch_tasks.progress IS 'Progress in percent';
+COMMENT ON COLUMN app.launch_tasks.note IS 'Note of the owner';
+COMMENT ON COLUMN app.launch_tasks.updated_at IS 'Time of the last change';
+
+COMMENT ON TABLE audit.sources IS 'Where each data set comes from, and whether it is real, estimated or synthetic.';
+COMMENT ON COLUMN audit.sources.dataset IS 'Data set';
+COMMENT ON COLUMN audit.sources.provider IS 'Publisher, or the program that generates it';
+COMMENT ON COLUMN audit.sources.kind IS 'Real, Estimated or Synthetic';
+COMMENT ON COLUMN audit.sources.url IS 'Public address or document';
+COMMENT ON COLUMN audit.sources.rows_loaded IS 'Number of rows in the database';
+COMMENT ON COLUMN audit.sources.last_period IS 'Newest period';
+COMMENT ON COLUMN audit.sources.retrieved IS 'Day of the download';
+COMMENT ON COLUMN audit.sources.used_for IS 'What the project uses it for';
+
+COMMENT ON TABLE audit.checks IS 'Results of the data checks of the last pipeline run.';
+COMMENT ON COLUMN audit.checks.check_id IS 'Number of the check';
+COMMENT ON COLUMN audit.checks.area IS 'Subject';
+COMMENT ON COLUMN audit.checks.check_name IS 'What is checked';
+COMMENT ON COLUMN audit.checks.passed IS 'True if the check found no problem';
+COMMENT ON COLUMN audit.checks.detail IS 'Numbers behind the result';
+COMMENT ON COLUMN audit.checks.checked_at IS 'Time of the check';

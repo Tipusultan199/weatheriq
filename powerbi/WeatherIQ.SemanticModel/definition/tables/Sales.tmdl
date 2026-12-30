@@ -1,0 +1,198 @@
+/// Sales by month, product, region and channel in US dollars.
+/// Discounts, costs and returns are positive numbers; the measures subtract them.
+/// Decimal numbers instead of the currency type: that type would round prices per unit to four digits.
+table Sales
+	isHidden
+	lineageTag: 40a04106-074e-5c51-8b05-4504f39a74d7
+
+	column month
+		dataType: dateTime
+		isHidden
+		lineageTag: e283be28-884e-5fc2-bcee-272f90ced214
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column sku_id
+		dataType: int64
+		isHidden
+		lineageTag: b09375d4-59a1-5c63-8a99-140cdb2aa8b8
+		summarizeBy: none
+		sourceColumn: sku_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column region_id
+		dataType: int64
+		isHidden
+		lineageTag: a736ac85-3b9b-5c65-b337-448d5382f3c5
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel_id
+		dataType: int64
+		isHidden
+		lineageTag: 0797928f-9b42-5c8c-8c33-8df355258f11
+		summarizeBy: none
+		sourceColumn: channel_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column units
+		dataType: int64
+		isHidden
+		lineageTag: c166451a-8db4-5e0d-84f2-0364825d2770
+		summarizeBy: none
+		sourceColumn: units
+
+		annotation SummarizationSetBy = Automatic
+
+	column list_sales
+		dataType: double
+		isHidden
+		lineageTag: 04bf1609-ebca-536e-9428-ae70649f4578
+		summarizeBy: none
+		sourceColumn: list_sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column trade_discount
+		dataType: double
+		isHidden
+		lineageTag: 2b83e348-f354-5210-a866-c65851d32708
+		summarizeBy: none
+		sourceColumn: trade_discount
+
+		annotation SummarizationSetBy = Automatic
+
+	column volume_discount
+		dataType: double
+		isHidden
+		lineageTag: af1d0685-3387-5415-ad95-3fb5131feb16
+		summarizeBy: none
+		sourceColumn: volume_discount
+
+		annotation SummarizationSetBy = Automatic
+
+	column promotions
+		dataType: double
+		isHidden
+		lineageTag: 63893bfa-e14b-5472-8cef-0eac78ae5dc6
+		summarizeBy: none
+		sourceColumn: promotions
+
+		annotation SummarizationSetBy = Automatic
+
+	column special_discount
+		dataType: double
+		isHidden
+		lineageTag: 1c4fbfff-a7eb-56e5-996b-6c1c0c8295b8
+		summarizeBy: none
+		sourceColumn: special_discount
+
+		annotation SummarizationSetBy = Automatic
+
+	column unapproved_discount
+		dataType: double
+		isHidden
+		lineageTag: 284dfa74-a1f5-515a-bd92-b28dd2e90e6a
+		summarizeBy: none
+		sourceColumn: unapproved_discount
+
+		annotation SummarizationSetBy = Automatic
+
+	column rebates
+		dataType: double
+		isHidden
+		lineageTag: b70d37f7-caa6-551c-94b4-66abfe3b15f3
+		summarizeBy: none
+		sourceColumn: rebates
+
+		annotation SummarizationSetBy = Automatic
+
+	column cash_discounts
+		dataType: double
+		isHidden
+		lineageTag: 4fd4c877-96ce-566c-a75d-7d905f62037b
+		summarizeBy: none
+		sourceColumn: cash_discounts
+
+		annotation SummarizationSetBy = Automatic
+
+	column returns
+		dataType: double
+		isHidden
+		lineageTag: 4a13d92b-6bfa-511e-8498-9db297051707
+		summarizeBy: none
+		sourceColumn: returns
+
+		annotation SummarizationSetBy = Automatic
+
+	column material_cost
+		dataType: double
+		isHidden
+		lineageTag: 900a5fd5-d605-5226-a523-aa6305916dca
+		summarizeBy: none
+		sourceColumn: material_cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column conversion_cost
+		dataType: double
+		isHidden
+		lineageTag: fd890dd5-c3ed-5ddd-8a91-1f7a765136f7
+		summarizeBy: none
+		sourceColumn: conversion_cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column plant_overhead
+		dataType: double
+		isHidden
+		lineageTag: 40ae98ac-cc03-5755-9a74-2ce6250e6f31
+		summarizeBy: none
+		sourceColumn: plant_overhead
+
+		annotation SummarizationSetBy = Automatic
+
+	column freight
+		dataType: double
+		isHidden
+		lineageTag: 866c4300-c6fd-5f86-9a56-5b8ce16aff11
+		summarizeBy: none
+		sourceColumn: freight
+
+		annotation SummarizationSetBy = Automatic
+
+	column commission
+		dataType: double
+		isHidden
+		lineageTag: 3ebec6be-dcbe-5416-bac2-04d6ee19e2bd
+		summarizeBy: none
+		sourceColumn: commission
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Sales = m
+		mode: import
+		source =
+				// Sales by month, product, region and channel in US dollars.
+				// Discounts, costs and returns are positive numbers; the measures subtract them.
+				// Decimal numbers instead of the currency type: that type would round prices per unit to four digits.
+				let
+				    Keys = {{"month", type date}, {"sku_id", Int64.Type}, {"region_id", Int64.Type}, {"channel_id", Int64.Type}, {"units", Int64.Type}},
+				    AmountNames = {
+				        "list_sales", "trade_discount", "volume_discount", "promotions", "special_discount", "unapproved_discount", "rebates",
+				        "cash_discounts", "returns", "material_cost", "conversion_cost", "plant_overhead", "freight", "commission"
+				    },
+				    Amounts = List.Transform(AmountNames, each {_, type number}),
+				    Source = ReadCsv("sales.csv", Keys & Amounts)
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
