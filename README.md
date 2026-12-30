@@ -143,4 +143,6 @@ The default model is Claude Opus 5.6, which needs an account with 30-day data re
 
 ---
 
+Portfolio project by Tipu Sultan.
+
 Tyvek®, FlexWrap™ and StraightFlash™ are trademarks of affiliates of DuPont de Nemours, Inc. [Disclaimer](DISCLAIMER.md) · [MIT license](LICENSE)
