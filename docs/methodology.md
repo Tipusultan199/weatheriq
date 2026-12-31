@@ -240,8 +240,8 @@ suggested action, as questions for the owner of the page, not as errors.
 - **Specifications are compared as published.** Test methods differ between brands; the tables name the method.
 - **Elasticity comes from normal price rounds.** It says little about large jumps, and nothing about the answer of
   competitors.
-- **Prophet** was fitted with the L-BFGS optimizer in a WebAssembly build of its model. The native library can differ in
-  the last digits.
+- **Prophet and XGBoost** ran from WebAssembly builds. With the native packages the forecast differs by 0.2%
+  ([comparison](quality_assurance.md#8-fresh-installation)).
 - **State weights and price limits are judgment** and should be set with the people who know the market.
 
 With real data, the first steps would be: load orders and price agreements in the same structure, repeat the 19 data

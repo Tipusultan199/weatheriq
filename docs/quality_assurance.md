@@ -146,6 +146,11 @@ PostgreSQL 19 server. It installs the pinned packages for Python 3.12 and 3.13, 
 nothing, runs all tests, and starts the Docker version. The first run, on December 31, 2026, passed without a correction.
 [A second workflow](../.github/workflows/demo.yml) records the live demo, tests it in a browser and publishes it.
 
+[The monthly workflow](../.github/workflows/monthly.yml) downloaded the public data again and trained all models with the
+native packages. The saved forecasts come from WebAssembly builds of Prophet and XGBoost. Both runs start from the same
+demand, choose the same method and differ by 0.2% in the forecast. The error in the test year is 6.5% there and 6.6%
+here. XGBoost differs most, by 1.4%.
+
 What makes it repeatable: a fixed seed, pinned versions (`constraints.txt`, `package-lock.json`), saved public data in
 `data/real`, and saved forecasts in `data/results`.
 
@@ -167,5 +172,4 @@ A few examples, all corrected:
 
 - **Power BI Desktop** was not available. The report pages are valid files, but nobody has opened them yet.
 - **A real language model** has not been called. The connection was tested with a simulated one.
-- **Prophet and XGBoost** ran from WebAssembly builds. The native packages can differ in the last digits.
 - **Real users** have not tried the application.
