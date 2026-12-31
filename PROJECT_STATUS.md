@@ -1,6 +1,6 @@
 # Project status
 
-Last update: December 30, 2026. Data up to November 2026.
+Last update: December 31, 2026. Data up to November 2026.
 
 ## Done
 
@@ -23,7 +23,6 @@ Last update: December 30, 2026. Data up to November 2026.
 
 | Task | Needs |
 | --- | --- |
-| First run of GitHub Actions and Docker | Repository on GitHub |
 | Open `powerbi/WeatherIQ.pbip` once and correct visuals if needed | Power BI Desktop |
 | Try the assistant with Claude | API access |
 

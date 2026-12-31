@@ -6,18 +6,21 @@
 
 Recorded are all periods without a filter, every single filter for the last 12 months, all products, the customers of the
 customer page, and the answers to the suggested questions. `frontend/src/lib/demo.ts` reads these files.
+`.github/workflows/demo.yml` does all this after a change and publishes the result.
 """
 
 from __future__ import annotations
 
 import json
 import re
+import shutil
 import sys
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
-DEMO = Path(__file__).resolve().parents[1] / "frontend" / "dist-demo"
+ROOT = Path(__file__).resolve().parents[1]
+DEMO = ROOT / "frontend" / "dist-demo"
 FILTERED = ("overview", "sales", "products", "profitability", "customers")
 FIXED = (
     "meta",
@@ -81,6 +84,7 @@ def main(url: str) -> None:
     (DEMO / "files" / "index.json").write_text(json.dumps(files), encoding="utf-8")
     for f in files:
         (DEMO / "files" / f["name"]).write_bytes(ask(f"deliverables/{f['name']}"))
+    shutil.copy(ROOT / "docs" / "social-preview.png", DEMO / "preview.png")
     everything = [f for f in DEMO.rglob("*") if f.is_file()]
     print(f"{len(everything)} files, {sum(f.stat().st_size for f in everything) / 1e6:.1f} MB in {DEMO}")
 

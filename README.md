@@ -5,7 +5,9 @@
 [![tests](https://github.com/Tipusultan199/weatheriq/actions/workflows/ci.yml/badge.svg)](https://github.com/Tipusultan199/weatheriq/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-00726d)](LICENSE)
 
-![Executive overview with key figures, monthly sales against budget, and what changed](docs/screenshots/01-executive-overview.png)
+**[Open the live demo](https://tipusultan199.github.io/weatheriq/)** (all 13 pages, nothing to install) · [Slides](deliverables/weatheriq_executive_presentation.pptx) · [Pictures](docs/screenshots.md)
+
+[![Executive overview with key figures, monthly sales against budget, and what changed](docs/screenshots/01-executive-overview.png)](https://tipusultan199.github.io/weatheriq/)
 
 > **What is real here.** Building permits, housing starts, producer prices, product specifications and shelf prices are public data. Sales, costs, customers and rebates are **synthetic**, because companies do not publish them. Nothing in this project shows DuPont's results, and DuPont is not connected with it. [Disclaimer](DISCLAIMER.md)
 
@@ -65,6 +67,8 @@ The answers come from the built-in assistant and use the synthetic business. A t
 [Quality assurance](docs/quality_assurance.md) lists all checks, their results, and what was not tested. [Methodology](docs/methodology.md) explains each calculation, and the [data dictionary](docs/data_dictionary.md) every column.
 
 ## Start it
+
+The [live demo](https://tipusultan199.github.io/weatheriq/) shows recorded answers. The full version calculates every filter, scenario and question from its database.
 
 **With Docker.** The first start creates the data and takes a few minutes.
 

@@ -18,7 +18,7 @@ import { month } from '../lib/format'
 import { useTheme } from '../lib/theme'
 import type { Meta } from '../lib/types'
 import { PAGES } from '../pages'
-import { cx, ErrorBox, Loading, Select } from './ui'
+import { cx, ErrorBox, Loading, Out, Select } from './ui'
 
 function Logo() {
   return (
@@ -320,7 +320,7 @@ export function Layout() {
         {DEMO && (
           <p className="mb-5 rounded-lg bg-soft px-3.5 py-2 text-[12.5px] text-ink2">
             Online demo with recorded answers. Filters work one at a time, for the last 12 months. Edits stay in this
-            browser tab.
+            browser tab. <Out href="https://github.com/Tipusultan199/weatheriq">Code and documents on GitHub</Out>
           </p>
         )}
         {page && (

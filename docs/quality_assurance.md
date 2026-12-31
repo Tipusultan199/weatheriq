@@ -1,6 +1,6 @@
 # Quality assurance
 
-What was checked, what came out, and how to repeat it. Results are from December 30, 2026, with public data up to
+What was checked, what came out, and how to repeat it. Results are from December 30 and 31, 2026, with public data up to
 November 2026.
 
 1. [Summary](#1-summary)
@@ -27,7 +27,7 @@ November 2026.
 | Do filters, buttons, navigation and exports work? | Browser tests on every page | 122 passed |
 | Broken layouts or console errors? | Every page on a desktop, light and dark, and on a phone | None |
 | Can the assistant invent numbers? | Every number in an answer compared with the query results | None found |
-| Does it start from nothing? | Copy without generated files, new database | Passed |
+| Does it start from nothing? | Copy without generated files, new database; Docker on a new machine | Passed |
 
 ```bash
 python -m pytest --ignore=tests/e2e      # formulas, data, database, API, assistant, documents, Power BI
@@ -139,8 +139,12 @@ documents say so.
 
 A Git copy without generated files, web pages and database was built with the commands of the [README](../README.md),
 and all tests passed on it. All documents had the same content as the ones in this repository. The Python packages were
-already on the computer, in the pinned versions. [GitHub Actions](../.github/workflows/ci.yml) also installs them. It
-repeats all steps on every change with Python 3.12 and 3.13, and starts the Docker version once from nothing.
+already on the computer, in the pinned versions.
+
+[GitHub Actions](../.github/workflows/ci.yml) repeats this after every change, on a new Linux computer with a normal
+PostgreSQL 19 server. It installs the pinned packages for Python 3.12 and 3.13, builds data, database and documents from
+nothing, runs all tests, and starts the Docker version. The first run, on December 31, 2026, passed without a correction.
+[A second workflow](../.github/workflows/demo.yml) records the live demo, tests it in a browser and publishes it.
 
 What makes it repeatable: a fixed seed, pinned versions (`constraints.txt`, `package-lock.json`), saved public data in
 `data/real`, and saved forecasts in `data/results`.
@@ -162,9 +166,6 @@ A few examples, all corrected:
 ## 10. Not tested
 
 - **Power BI Desktop** was not available. The report pages are valid files, but nobody has opened them yet.
-- **Docker and GitHub Actions** could not run on the development computer. The first run on GitHub tests both.
 - **A real language model** has not been called. The connection was tested with a simulated one.
-- **PostgreSQL** ran as version 19 compiled to WebAssembly. Only the time limit for slow queries could not be tested
-  there; GitHub Actions tests it with the normal server.
 - **Prophet and XGBoost** ran from WebAssembly builds. The native packages can differ in the last digits.
 - **Real users** have not tried the application.
